@@ -11,6 +11,9 @@ const Study = (() => {
   let initialCount = 0;
   let doneCount = 0;
   let flipped = false;
+  let extraNew = 0;         // extra new cards granted beyond today's limit
+  let unseenLeft = 0;       // unseen cards in the selection not taken into this session
+  const MORE_NEW = 20;
 
   const $ = (id) => document.getElementById(id);
 
@@ -25,6 +28,7 @@ const Study = (() => {
   /* ---------- queue building ---------- */
 
   async function buildQueue(m) {
+    unseenLeft = 0;
     let cards;
     if (sourceCards) {
       cards = sourceCards;
@@ -47,8 +51,10 @@ const Study = (() => {
     }
     learning.sort((a, b) => Store.getRec(a.id).due - Store.getRec(b.id).due);
     review.sort((a, b) => Store.getRec(a.id).due - Store.getRec(b.id).due);
-    const newAllowance = Math.max(0, (Store.getSettings().newPerDay || 20) - Store.newIntroducedToday());
-    return [...learning, ...review, ...shuffle(fresh).slice(0, newAllowance)];
+    // extraNew: "Learn N more new cards" on top of today's limit (not saved)
+    const take = Math.min(fresh.length, Store.newAllowance() + extraNew);
+    unseenLeft = sourceCards ? 0 : fresh.length - take;
+    return [...learning, ...review, ...shuffle(fresh).slice(0, take)];
   }
 
   /* ---------- rendering ---------- */
@@ -250,9 +256,15 @@ const Study = (() => {
       $("study-card").hidden = true;
       $("study-actions").hidden = true;
       $("study-done").hidden = false;
+      const more = mode === "review" && !sourceCards && unseenLeft > 0;
       $("study-done-msg").textContent =
         sourceCards ? "Bookmark review complete." :
-        mode === "cram" ? "Cram round complete." : "No more cards due right now. Well done!";
+        mode === "cram" ? "Cram round complete." :
+        more ? `No more cards due right now. Well done! You have reached today's limit of ${Store.newPerDay()} new cards; ${unseenLeft} unseen card${unseenLeft === 1 ? "" : "s"} left in the selected decks.`
+        : "No more cards due right now. Well done!";
+      const btn = $("btn-study-more");
+      btn.hidden = !more;
+      btn.textContent = `+ Learn ${Math.min(MORE_NEW, unseenLeft)} more new card${Math.min(MORE_NEW, unseenLeft) === 1 ? "" : "s"}`;
       return;
     }
     $("study-card").hidden = false;
@@ -300,12 +312,23 @@ const Study = (() => {
   }
 
   /* start(mode, cards?) — cards overrides the selected-deck source (bookmark review) */
-  async function start(m, cards) {
+  async function start(m, cards, more) {
     mode = m;
     sourceCards = Array.isArray(cards) ? cards : null;
+    extraNew = more ? MORE_NEW : 0;
     queue = await buildQueue(m);
     initialCount = queue.length;
     doneCount = 0;
+    if (!initialCount && m === "review" && !sourceCards && unseenLeft > 0) {
+      // nothing due, but today's new-card limit is used up: offer more
+      const n = Math.min(MORE_NEW, unseenLeft);
+      const yes = await App.modal("Today's new cards are done",
+        `Nothing is due, and you have learned today's ${Store.newPerDay()} new cards. ` +
+        `Learn ${n} more new card${n === 1 ? "" : "s"} now? (You can change the daily limit in Settings.)`,
+        { okLabel: `Learn ${n} more` });
+      if (!yes) return false;
+      return start(m, cards, true);
+    }
     if (!initialCount) {
       App.showNotice(m === "review"
         ? "Nothing due right now in the selected decks. Try Cram, or come back later."
@@ -327,5 +350,8 @@ const Study = (() => {
   function isFlipped() { return flipped; }
   function currentCard() { return current; }
 
-  return { start, flip, gradeCurrent, exit, isFlipped, currentCard, pluralLine, hintNode };
+  /* "+ Learn 20 more new cards" on the finished screen */
+  function learnMore() { return start("review", null, true); }
+
+  return { start, learnMore, flip, gradeCurrent, exit, isFlipped, currentCard, pluralLine, hintNode };
 })();

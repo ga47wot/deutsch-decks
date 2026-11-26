@@ -117,7 +117,9 @@ everything else is optional and displayed when present.
 
 - `dd.progress.v1` — `{ [cardId]: {st, step, ef, ivl, due, reps, lapses, last} }`
   (also holds sentence-practice records under `SP-…` ids)
-- `dd.settings.v1` — direction, rate, voiceURI, selectedDecks, newPerDay, theme,
+- `dd.settings.v1` — direction, rate, voiceURI, selectedDecks, newPerDay
+  (number; Settings → Study offers 10/20/30/50/100, `9999` = "No limit"; read it
+  only via `Store.newPerDay()` / `Store.newAllowance()`), theme,
   practiceLevel (1–6), practiceThemes (ids; empty = all), speakAnswer
 - `dd.customDecks.v1` — manually imported decks
 - `dd.newCount.v1` — per-day new-card counter
@@ -192,3 +194,8 @@ and the site URL is unchanged.
     at the same sentence; "Mastered" hides a sentence and "Bring back" restores
     it; every accepted answer of every item checks as
     correct; works offline.
+17. New cards per day (Settings → Study): the choice persists across reload and
+    changes Home's "New today" and the header badge. With today's limit used up,
+    Review asks "Learn 20 more?" instead of "Nothing due", and the finished
+    screen shows "+ Learn N more new cards" while unseen cards remain. The
+    extra cards are a one-off; they don't change the setting.

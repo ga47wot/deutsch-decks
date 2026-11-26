@@ -122,6 +122,17 @@ const Store = (() => {
     const count = newIntroducedToday() + 1;
     writeJSON(KEYS.newCount, { date: todayStr(), count });
   }
+  /* New cards still allowed today. settings.newPerDay is a plain number;
+   * NO_LIMIT (9999, above the total card count) is the "No limit" choice. */
+  const NO_LIMIT = 9999;
+  function newPerDay() {
+    const n = Number(settings.newPerDay);
+    return n > 0 ? n : DEFAULT_SETTINGS.newPerDay;
+  }
+  function newAllowance() {
+    const n = newPerDay();
+    return n >= NO_LIMIT ? Infinity : Math.max(0, n - newIntroducedToday());
+  }
 
   // ---- backup ----
   function exportAll() {
@@ -153,7 +164,7 @@ const Store = (() => {
     getBookmarks, isBookmarked, toggleBookmark, setBookmarks,
     getPracticeDone, isPracticeDone, setPracticeDone, addPracticeDone, removePracticeDone,
     getPracticeSession, savePracticeSession, clearPracticeSession,
-    newIntroducedToday, bumpNewIntroduced,
+    newIntroducedToday, bumpNewIntroduced, newPerDay, newAllowance, NO_LIMIT,
     exportAll, resetAll,
   };
 })();

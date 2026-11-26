@@ -2,7 +2,7 @@
 "use strict";
 
 const App = (() => {
-  const VERSION = "1.6.0";
+  const VERSION = "1.6.1";
   const $ = (id) => document.getElementById(id);
 
   /* ================= modal ================= */
@@ -114,8 +114,7 @@ const App = (() => {
     try {
       const { stats } = await selectedStats();
       const badge = $("header-due");
-      const newAllowance = Math.max(0, (Store.getSettings().newPerDay || 20) - Store.newIntroducedToday());
-      const n = stats.due + Math.min(stats.unseen, newAllowance);
+      const n = stats.due + Math.min(stats.unseen, Store.newAllowance());
       badge.textContent = n + " due";
       badge.hidden = n === 0;
     } catch { /* ignore */ }
@@ -138,9 +137,8 @@ const App = (() => {
     row.innerHTML = "";
     if (!sel.length) return;
     const { stats } = await selectedStats();
-    const newAllowance = Math.max(0, (Store.getSettings().newPerDay || 20) - Store.newIntroducedToday());
     const chips = [
-      ["Due", stats.due], ["New today", Math.min(stats.unseen, newAllowance)],
+      ["Due", stats.due], ["New today", Math.min(stats.unseen, Store.newAllowance())],
       ["Unseen", stats.unseen], ["Learning", stats.learning],
       ["Mature", stats.mature], ["Total", stats.total],
     ];
@@ -498,12 +496,27 @@ const App = (() => {
     if (current && voices.some(v => v.voiceURI === current)) sel.value = current;
   }
 
+  function renderNewPerDay() {
+    const sel = $("newperday-select");
+    const n = String(Store.newPerDay());
+    if (![...sel.options].some(o => o.value === n)) sel.add(new Option(n, n));
+    sel.value = n;
+    const today = Store.newIntroducedToday();
+    $("newperday-note").textContent =
+      `New cards learned today: ${today}. ` +
+      (Store.newPerDay() >= Store.NO_LIMIT
+        ? "No limit: Review gives you every unseen card in the selected decks."
+        : `Review adds up to ${Store.newPerDay()} new cards a day.`) +
+      " Each new card comes back for reviews over the next weeks, so more new cards today means more reviews later.";
+  }
+
   function renderSettings() {
     renderVoices();
     const s = Store.getSettings();
     $("theme-select").value = s.theme || "system";
     $("rate-slider").value = s.rate;
     $("rate-value").textContent = s.rate.toFixed(2).replace(/0$/, "");
+    renderNewPerDay();
     const rs = $("reset-deck-select");
     rs.innerHTML = "";
     for (const d of Decks.all()) rs.add(new Option(d.title, d.id));
@@ -675,6 +688,9 @@ const App = (() => {
     }
     $("study-exit").addEventListener("click", () => switchScreen("home"));
     $("btn-study-home").addEventListener("click", () => switchScreen("home"));
+    $("btn-study-more").addEventListener("click", async () => {
+      if (!(await Study.learnMore())) switchScreen("home");
+    });
 
     $("btn-select-all").addEventListener("click", () => selectAll(true));
     $("btn-select-none").addEventListener("click", () => selectAll(false));
@@ -690,6 +706,11 @@ const App = (() => {
     $("theme-select").addEventListener("change", (e) => {
       Store.saveSettings({ theme: e.target.value });
       applyTheme(e.target.value);
+    });
+    $("newperday-select").addEventListener("change", (e) => {
+      Store.saveSettings({ newPerDay: Number(e.target.value) });
+      renderNewPerDay();
+      updateDueBadge();
     });
     $("voice-select").addEventListener("change", (e) => Store.saveSettings({ voiceURI: e.target.value || null }));
     $("rate-slider").addEventListener("input", (e) => {
