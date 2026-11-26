@@ -8,14 +8,17 @@
     "de": "der Anfänger",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Anfänger",
     "en": "beginner",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Dieser Kurs ist für Anfänger.",
     "s1_en": "This course is for beginners.",
+    "s1_hint": "für Anfänger: für always takes Akkusativ (plural without article, so no ending to see).",
     "s2_de": "Als Anfänger sollte man langsam trainieren.",
     "s2_en": "As a beginner you should train slowly.",
+    "s2_hint": "sollte man langsam trainieren: sollte (Konjunktiv II of sollen) gives advice — infinitive (trainieren) at the end.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "die Arbeitszeit",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Arbeitszeiten",
     "en": "working hours",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Meine Arbeitszeit ist von acht bis fünf.",
     "s1_en": "My working hours are from eight to five.",
+    "s1_hint": "von acht bis fünf: von … bis for a time span (from … to) — clock times without an article.",
     "s2_de": "Nach der Arbeitszeit gehe ich ins Fitnessstudio.",
     "s2_en": "After working hours I go to the gym.",
+    "s2_hint": "Nach der Arbeitszeit: nach always takes Dativ (die → der) — here nach = after (time). · ins Fitnessstudio: in + Akkusativ (ins = in das) — movement into a building (wohin?).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "die Ernährung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Ernährungen",
     "en": "nutrition",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Gesunde Ernährung ist sehr wichtig.",
     "s1_en": "Healthy nutrition is very important.",
+    "s1_hint": "Gesunde Ernährung: adjective ending -e — feminine noun without article (Nominativ).",
     "s2_de": "Ich möchte meine Ernährung ändern.",
     "s2_en": "I'd like to change my diet.",
+    "s2_hint": "möchte meine Ernährung ändern: möchten works like a modal verb — the infinitive (ändern) goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "die Entspannung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Entspannungen",
     "en": "relaxation",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Yoga ist gut für die Entspannung.",
     "s1_en": "Yoga is good for relaxation.",
+    "s1_hint": "für die Entspannung: gut für + Akkusativ (good for) — für always takes Akkusativ (feminine die stays die).",
     "s2_de": "Nach dem Training brauche ich Entspannung.",
     "s2_en": "After training I need relaxation.",
+    "s2_hint": "Nach dem Training: nach always takes Dativ (das Training → dem Training) — here nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "die Erfahrung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Erfahrungen",
     "en": "experience",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Sie hat viel Erfahrung mit Yoga.",
     "s1_en": "She has a lot of experience with yoga.",
+    "s1_hint": "mit Yoga: Erfahrung mit + Dativ (experience with) — mit always takes Dativ; no article here.",
     "s2_de": "Ich habe keine Erfahrung mit diesem Sport.",
     "s2_en": "I have no experience with this sport.",
+    "s2_hint": "mit diesem Sport: Erfahrung mit + Dativ — mit always takes Dativ (dieser Sport → diesem Sport).",
     "sent_source": "claude"
   },
   {
@@ -103,12 +118,14 @@
     "de": "der Fitnesstrainer",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Fitnesstrainer",
     "en": "fitness instructor",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Der Fitnesstrainer zeigt mir die Geräte.",
     "s1_en": "The fitness instructor shows me the machines.",
+    "s1_hint": "zeigt mir die Geräte: mir is Dativ (the person you show something to), die Geräte is Akkusativ (the thing shown).",
     "s2_de": "Unser Fitnesstrainer ist sehr erfahren.",
     "s2_en": "Our fitness instructor is very experienced.",
     "sent_source": "claude"
@@ -122,14 +139,17 @@
     "de": "das Fitnessgerät",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Fitnessgeräte",
     "en": "gym machine",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Dieses Fitnessgerät ist für die Beine.",
     "s1_en": "This gym machine is for the legs.",
+    "s1_hint": "für die Beine: für always takes Akkusativ (plural die stays die).",
     "s2_de": "Im Studio gibt es viele neue Fitnessgeräte.",
     "s2_en": "At the gym there are many new machines.",
+    "s2_hint": "Im Studio: in + Dativ (im = in dem) — position (wo?), inside. · viele neue Fitnessgeräte: es gibt takes Akkusativ; adjective ending -e in the plural without article.",
     "sent_source": "claude"
   },
   {
@@ -141,6 +161,7 @@
     "de": "das Gehalt",
     "article": "das",
     "plural": "¨er",
+    "plural_full": "die Gehälter",
     "en": "salary",
     "type": "word",
     "topic": "Wichtige Nomen",
@@ -149,6 +170,7 @@
     "s1_en": "Unfortunately my salary isn't very high.",
     "s2_de": "Mit dem neuen Job bekomme ich ein besseres Gehalt.",
     "s2_en": "With the new job I get a better salary.",
+    "s2_hint": "Mit dem neuen Job: mit always takes Dativ (der Job → dem neuen Job; the adjective ends in -en). · ein besseres Gehalt: besser is the comparative of gut; ending -es for a neuter noun after ein.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +182,17 @@
     "de": "die Gymnastik",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "gymnastics",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Meine Oma macht jeden Morgen Gymnastik.",
     "s1_en": "My grandma does gymnastics every morning.",
+    "s1_hint": "jeden Morgen: a time expression without preposition is Akkusativ (der Morgen → jeden Morgen).",
     "s2_de": "Gymnastik ist gut für den Rücken.",
     "s2_en": "Gymnastics is good for the back.",
+    "s2_hint": "für den Rücken: gut für + Akkusativ (good for) — für always takes Akkusativ (der Rücken → den Rücken).",
     "sent_source": "claude"
   },
   {
@@ -179,14 +204,17 @@
     "de": "die Laufgruppe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Laufgruppen",
     "en": "running group",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Ich bin seit Mai in einer Laufgruppe.",
     "s1_en": "I've been in a running group since May.",
+    "s1_hint": "seit Mai: seit + Dativ — started in the past and still going on. · in einer Laufgruppe: in + Dativ — position (wo?): being a member of a group (eine → einer).",
     "s2_de": "Unsere Laufgruppe trifft sich am Dienstag.",
     "s2_en": "Our running group meets on Tuesday.",
+    "s2_hint": "am Dienstag: an + Dativ for days and dates (am = an dem). · trifft sich: reflexive verb sich treffen.",
     "sent_source": "claude"
   },
   {
@@ -198,6 +226,7 @@
     "de": "die Mannschaft",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Mannschaften",
     "en": "team",
     "type": "word",
     "topic": "Wichtige Nomen",
@@ -206,6 +235,7 @@
     "s1_en": "Our team won yesterday.",
     "s2_de": "Er spielt in einer Mannschaft mit elf Spielern.",
     "s2_en": "He plays in a team with eleven players.",
+    "s2_hint": "in einer Mannschaft: in + Dativ — position (wo?): being part of a team (eine → einer). · mit elf Spielern: mit always takes Dativ; Dativ plural adds -n (Spieler → Spielern).",
     "sent_source": "claude"
   },
   {
@@ -217,14 +247,17 @@
     "de": "der Ratschlag",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Ratschläge",
     "en": "advice / tip",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Der Trainer gibt mir einen guten Ratschlag.",
     "s1_en": "The trainer gives me good advice.",
+    "s1_hint": "gibt mir einen guten Ratschlag: mir is Dativ (the person), einen guten Ratschlag is Akkusativ masculine (the thing given).",
     "s2_de": "Hast du einen Ratschlag für Anfänger?",
     "s2_en": "Do you have advice for beginners?",
+    "s2_hint": "einen Ratschlag: Akkusativ masculine (der Ratschlag → einen Ratschlag). · für Anfänger: für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -236,12 +269,14 @@
     "de": "der Senior",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Senioren",
     "en": "old person (60+)",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Es gibt einen Gymnastikkurs für Senioren.",
     "s1_en": "There's a gymnastics course for seniors.",
+    "s1_hint": "einen Gymnastikkurs: es gibt takes Akkusativ (der Kurs → einen Kurs). · für Senioren: für always takes Akkusativ.",
     "s2_de": "Viele Senioren machen hier Sport.",
     "s2_en": "Many seniors do sport here.",
     "sent_source": "claude"
@@ -255,6 +290,7 @@
     "de": "die Speise",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Speisen",
     "en": "dish",
     "type": "word",
     "topic": "Wichtige Nomen",
@@ -263,6 +299,7 @@
     "s1_en": "This dish is very healthy.",
     "s2_de": "Auf der Karte stehen viele leckere Speisen.",
     "s2_en": "There are many tasty dishes on the menu.",
+    "s2_hint": "Auf der Karte: auf + Dativ — position (wo?) with stehen: written on the menu (die Karte → der Karte).",
     "sent_source": "claude"
   },
   {
@@ -274,14 +311,17 @@
     "de": "die Sportart",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Sportarten",
     "en": "type of sport",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Welche Sportart magst du am liebsten?",
     "s1_en": "Which type of sport do you like best?",
+    "s1_hint": "am liebsten: superlative of gern (like best) — a fixed form with am, not a place.",
     "s2_de": "Schwimmen ist eine gesunde Sportart.",
     "s2_en": "Swimming is a healthy type of sport.",
+    "s2_hint": "eine gesunde Sportart: adjective ending -e after eine — feminine Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +333,17 @@
     "de": "die Art",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Arten",
     "en": "type",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Diese Art von Training ist neu für mich.",
     "s1_en": "This type of training is new for me.",
+    "s1_hint": "von Training: Art von + Dativ (a kind of) — von always takes Dativ. · für mich: für always takes Akkusativ (ich → mich).",
     "s2_de": "Es gibt viele Arten von Yoga.",
     "s2_en": "There are many types of yoga.",
+    "s2_hint": "von Yoga: Arten von + Dativ (kinds of) — von always takes Dativ; no article here.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +355,17 @@
     "de": "der Sportverein",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Sportvereine",
     "en": "sports club",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Mein Sohn ist in einem Sportverein.",
     "s1_en": "My son is in a sports club.",
+    "s1_hint": "in einem Sportverein: in + Dativ — position (wo?): being a member of a club (ein → einem).",
     "s2_de": "Der Sportverein sucht neue Mitglieder.",
     "s2_en": "The sports club is looking for new members.",
+    "s2_hint": "neue Mitglieder: adjective ending -e — plural without article, Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -331,14 +377,17 @@
     "de": "der Verein",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Vereine",
     "en": "club / association",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Unser Verein ist über 100 Jahre alt.",
     "s1_en": "Our club is over 100 years old.",
+    "s1_hint": "über 100 Jahre: über with a number means more than — here it is not a preposition of place and changes no case.",
     "s2_de": "In Deutschland gibt es sehr viele Vereine.",
     "s2_en": "In Germany there are very many clubs.",
+    "s2_hint": "In Deutschland: in for being in a country (wo?) — no article, so no case ending to see.",
     "sent_source": "claude"
   },
   {
@@ -350,14 +399,17 @@
     "de": "der Tipp",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Tipps",
     "en": "tip / advice",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Danke für den Tipp!",
     "s1_en": "Thanks for the tip!",
+    "s1_hint": "für den Tipp: danke für + Akkusativ is a fixed pair (der Tipp → den Tipp).",
     "s2_de": "Der Trainer hat mir ein paar Tipps gegeben.",
     "s2_en": "The trainer gave me a few tips.",
+    "s2_hint": "hat mir ein paar Tipps gegeben: mir is Dativ (the person who gets something), ein paar Tipps is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -369,14 +421,17 @@
     "de": "das Training",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Trainings",
     "en": "practice / training",
     "type": "word",
     "topic": "Wichtige Nomen",
     "en_source": "book",
     "s1_de": "Das Training beginnt um sieben.",
     "s1_en": "Training starts at seven.",
+    "s1_hint": "um sieben: um + Akkusativ for clock times.",
     "s2_de": "Nach dem Training bin ich immer müde.",
     "s2_en": "After training I'm always tired.",
+    "s2_hint": "Nach dem Training: nach always takes Dativ (das Training → dem Training) — here nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -394,8 +449,10 @@
     "en_source": "book",
     "s1_de": "Ich hätte gern mehr Freizeit.",
     "s1_en": "I would like to have more free time.",
+    "s1_hint": "hätte gern: Konjunktiv II of haben — a wish (I would like to have).",
     "s2_de": "Hättet ihr gern einen Hund?",
     "s2_en": "Would you like to have a dog?",
+    "s2_hint": "Hättet ihr gern: Konjunktiv II of haben (would you like to have). · einen Hund: Akkusativ masculine (der Hund → einen Hund).",
     "sent_source": "claude"
   },
   {
@@ -413,8 +470,10 @@
     "en_source": "book",
     "s1_de": "Ich wäre jetzt gern am Meer.",
     "s1_en": "I would like to be at the sea now.",
+    "s1_hint": "am Meer: an + Dativ (am = an dem) — position (wo?); an for being at the water's edge. · wäre: Konjunktiv II of sein — a wish (I would like to be).",
     "s2_de": "Das wäre eine gute Idee!",
     "s2_en": "That would be a good idea!",
+    "s2_hint": "Das wäre: Konjunktiv II of sein (that would be).",
     "sent_source": "claude"
   },
   {
@@ -432,8 +491,10 @@
     "en_source": "book",
     "s1_de": "Ich würde gern mehr Sport machen.",
     "s1_en": "I would like to do more sport.",
+    "s1_hint": "würde gern mehr Sport machen: würde + infinitive at the end = Konjunktiv II (would like to do).",
     "s2_de": "Würdest du gern in einem Verein spielen?",
     "s2_en": "Would you like to play in a club?",
+    "s2_hint": "in einem Verein: in + Dativ — position (wo?): being a member of a club (ein → einem). · Würdest du gern: würde + infinitive at the end (spielen) = Konjunktiv II.",
     "sent_source": "claude"
   },
   {
@@ -451,8 +512,10 @@
     "en_source": "book",
     "s1_de": "Wir könnten am Wochenende wandern gehen.",
     "s1_en": "We could go hiking at the weekend.",
+    "s1_hint": "am Wochenende: an + Dativ (am = an dem) — am for days, dates and the weekend. · könnten: Konjunktiv II of können — a suggestion (we could); infinitive at the end.",
     "s2_de": "Könnten Sie mir einen Tipp geben?",
     "s2_en": "Could you give me a tip?",
+    "s2_hint": "Könnten Sie mir einen Tipp geben: Konjunktiv II of können — a polite request; mir is Dativ, einen Tipp is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -470,8 +533,10 @@
     "en_source": "book",
     "s1_de": "Du solltest mehr Wasser trinken.",
     "s1_en": "You should drink more water.",
+    "s1_hint": "solltest mehr Wasser trinken: sollte (Konjunktiv II of sollen) gives advice — infinitive (trinken) at the end.",
     "s2_de": "Wir sollten früher ins Bett gehen.",
     "s2_en": "We should go to bed earlier.",
+    "s2_hint": "ins Bett: in + Akkusativ (ins = in das) — movement to a place (wohin?). · sollten: Konjunktiv II of sollen — advice (we should); infinitive at the end.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +554,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte fünf Kilo abnehmen.",
     "s1_en": "I'd like to lose five kilos.",
+    "s1_hint": "möchte fünf Kilo abnehmen: after möchte the separable verb stands at the end as one word (abnehmen).",
     "s2_de": "Er hat mit gesunder Ernährung abgenommen.",
     "s2_en": "He lost weight with healthy nutrition.",
+    "s2_hint": "mit gesunder Ernährung: mit always takes Dativ — without an article the adjective shows the case (feminine Dativ -er).",
     "sent_source": "claude"
   },
   {
@@ -508,8 +575,10 @@
     "en_source": "book",
     "s1_de": "Im Winter nehme ich immer etwas zu.",
     "s1_en": "In winter I always gain a bit of weight.",
+    "s1_hint": "Im Winter: in + Dativ for months and seasons (im = in dem). · zu: prefix of the separable verb zunehmen at the end, not a preposition.",
     "s2_de": "Er war krank und möchte jetzt wieder zunehmen.",
     "s2_en": "He was ill and now wants to gain weight again.",
+    "s2_hint": "möchte jetzt wieder zunehmen: after möchte the separable verb stands at the end as one word; zu is its prefix, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +596,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte meine Ernährung ändern.",
     "s1_en": "I'd like to change my diet.",
+    "s1_hint": "möchte meine Ernährung ändern: möchten works like a modal verb — the infinitive (ändern) goes to the end.",
     "s2_de": "Wir haben den Plan geändert.",
     "s2_en": "We changed the plan.",
+    "s2_hint": "den Plan: Akkusativ masculine (der Plan → den Plan).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +617,10 @@
     "en_source": "book",
     "s1_de": "Ich hasse frühes Aufstehen.",
     "s1_en": "I hate getting up early.",
+    "s1_hint": "frühes Aufstehen: a verb used as a noun is neuter (das Aufstehen); adjective ending -es without article.",
     "s2_de": "Er hasst Joggen im Regen.",
     "s2_en": "He hates jogging in the rain.",
+    "s2_hint": "im Regen: in + Dativ (im = in dem) — position (wo?): out in the rain.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +638,10 @@
     "en_source": "book",
     "s1_de": "Ich nutze die Fitnessgeräte im Park.",
     "s1_en": "I use the fitness machines in the park.",
+    "s1_hint": "im Park: in + Dativ (im = in dem) — position (wo?): the machines are in the park.",
     "s2_de": "Du kannst mein Fahrrad gern nutzen.",
     "s2_en": "You're welcome to use my bike.",
+    "s2_hint": "kannst mein Fahrrad gern nutzen: modal verb in position 2, infinitive (nutzen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +659,10 @@
     "en_source": "book",
     "s1_de": "Das Training findet am Montag statt.",
     "s1_en": "The training takes place on Monday.",
+    "s1_hint": "am Montag: an + Dativ for days and dates (am = an dem). · statt: prefix of the separable verb stattfinden at the end — not the preposition statt.",
     "s2_de": "Der Kurs findet im Sportverein statt.",
     "s2_en": "The course takes place at the sports club.",
+    "s2_hint": "im Sportverein: in + Dativ (im = in dem) — position (wo?). · statt: prefix of the separable verb stattfinden at the end — not the preposition statt.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +680,10 @@
     "en_source": "book",
     "s1_de": "Ich teste das Fitnessstudio eine Woche.",
     "s1_en": "I'm trialling the gym for a week.",
+    "s1_hint": "eine Woche: a length of time without preposition is Akkusativ.",
     "s2_de": "Wir haben das neue Gerät getestet.",
     "s2_en": "We tested the new machine.",
+    "s2_hint": "das neue Gerät: adjective ending -e after das — neuter Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +701,10 @@
     "en_source": "book",
     "s1_de": "Ich trainiere dreimal pro Woche.",
     "s1_en": "I train three times a week.",
+    "s1_hint": "pro Woche: pro = per — used without an article.",
     "s2_de": "Die Mannschaft trainiert jeden Abend.",
     "s2_en": "The team trains every evening.",
+    "s2_hint": "jeden Abend: a time expression without preposition is Akkusativ (der Abend → jeden Abend).",
     "sent_source": "claude"
   },
   {
@@ -641,8 +722,10 @@
     "en_source": "book",
     "s1_de": "Der Trainer zeigt uns die Übungen.",
     "s1_en": "The trainer shows us the exercises.",
+    "s1_hint": "zeigt uns die Übungen: uns is Dativ (the person you show something to), die Übungen is Akkusativ (the thing shown).",
     "s2_de": "Kannst du mir das Gerät zeigen?",
     "s2_en": "Can you show me the machine?",
+    "s2_hint": "Kannst du mir das Gerät zeigen: mir is Dativ (ich → mir), das Gerät is Akkusativ; the infinitive goes to the end after the modal verb.",
     "sent_source": "claude"
   },
   {
@@ -662,6 +745,7 @@
     "s1_en": "The training was very exhausting today.",
     "s2_de": "Joggen bei Hitze ist anstrengend.",
     "s2_en": "Jogging in the heat is exhausting.",
+    "s2_hint": "bei Hitze: bei always takes Dativ — here bei = in certain weather or conditions (bei Regen, bei Hitze).",
     "sent_source": "claude"
   },
   {
@@ -679,8 +763,10 @@
     "en_source": "book",
     "s1_de": "Nach dem Sport bin ich müde.",
     "s1_en": "After sport I'm tired.",
+    "s1_hint": "Nach dem Sport: nach always takes Dativ (der Sport → dem Sport) — here nach = after (time).",
     "s2_de": "Ich bin heute zu müde für das Training.",
     "s2_en": "I'm too tired for training today.",
+    "s2_hint": "zu müde: zu before an adjective means too — not the preposition zu. · für das Training: für always takes Akkusativ (neuter das stays das).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +784,10 @@
     "en_source": "book",
     "s1_de": "Ich komme auf jeden Fall zum Training.",
     "s1_en": "I'm definitely coming to training.",
+    "s1_hint": "auf jeden Fall: fixed expression (definitely) — auf + Akkusativ (der Fall → jeden Fall). · zum Training: zu + Dativ (zum = zu dem) — zu for going to an activity.",
     "s2_de": "Du solltest auf jeden Fall mehr trinken.",
     "s2_en": "You should definitely drink more.",
+    "s2_hint": "auf jeden Fall: fixed expression (definitely) — auf + Akkusativ (der Fall → jeden Fall). · solltest: Konjunktiv II of sollen — advice; infinitive (trinken) at the end.",
     "sent_source": "claude"
   },
   {
@@ -719,6 +807,7 @@
     "s1_en": "Our trainer is very experienced.",
     "s2_de": "Er ist ein erfahrener Spieler.",
     "s2_en": "He's an experienced player.",
+    "s2_hint": "ein erfahrener Spieler: adjective ending -er after ein — masculine Nominativ (after sein).",
     "sent_source": "claude"
   },
   {
@@ -736,8 +825,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte wieder fit werden.",
     "s1_en": "I'd like to get fit again.",
+    "s1_hint": "möchte wieder fit werden: möchten works like a modal verb — the infinitive (werden) goes to the end.",
     "s2_de": "Meine Oma ist mit 80 noch sehr fit.",
     "s2_en": "My grandma is still very fit at 80.",
+    "s2_hint": "mit 80: mit + age = at the age of — mit always takes Dativ.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +846,10 @@
     "en_source": "book",
     "s1_de": "Der Trainer gibt mir persönliche Tipps.",
     "s1_en": "The trainer gives me personal tips.",
+    "s1_hint": "gibt mir persönliche Tipps: mir is Dativ (the person), persönliche Tipps is Akkusativ plural (ending -e without article).",
     "s2_de": "Ich finde persönlich Yoga am besten.",
     "s2_en": "Personally I find yoga the best.",
+    "s2_hint": "am besten: superlative of gut (best) — a fixed form with am, not a place.",
     "sent_source": "claude"
   },
   {
@@ -776,6 +869,7 @@
     "s1_en": "I cook my food myself.",
     "s2_de": "Du kannst die Übung selbst testen.",
     "s2_en": "You can test the exercise yourself.",
+    "s2_hint": "kannst die Übung selbst testen: modal verb in position 2, infinitive (testen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +887,10 @@
     "en_source": "book",
     "s1_de": "Ich trainiere mehrmals pro Woche.",
     "s1_en": "I train several times a week.",
+    "s1_hint": "pro Woche: pro = per — used without an article.",
     "s2_de": "Wir haben mehrmals angerufen.",
     "s2_en": "We called several times.",
+    "s2_hint": "angerufen: participle of the separable verb anrufen — ge- goes between prefix and verb.",
     "sent_source": "claude"
   },
   {
@@ -814,6 +910,7 @@
     "s1_en": "The training lasts one hour at most.",
     "s2_de": "Ich trinke höchstens einen Kaffee pro Tag.",
     "s2_en": "I drink at most one coffee a day.",
+    "s2_hint": "einen Kaffee: Akkusativ masculine (der Kaffee → einen Kaffee). · pro Tag: pro = per — used without an article.",
     "sent_source": "claude"
   },
   {
@@ -831,6 +928,7 @@
     "en_source": "book",
     "s1_de": "Man sollte mindestens zwei Liter Wasser trinken.",
     "s1_en": "You should drink at least two litres of water.",
+    "s1_hint": "sollte mindestens zwei Liter Wasser trinken: sollte (Konjunktiv II of sollen) gives advice — infinitive (trinken) at the end.",
     "s2_de": "Der Kurs dauert mindestens drei Monate.",
     "s2_en": "The course lasts at least three months.",
     "sent_source": "claude"

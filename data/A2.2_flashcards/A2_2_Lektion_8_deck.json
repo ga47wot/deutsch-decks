@@ -8,14 +8,17 @@
     "de": "der Absender",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Absender",
     "en": "sender",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Auf dem Paket steht kein Absender.",
     "s1_en": "There's no sender on the parcel.",
+    "s1_hint": "Auf dem Paket: auf + Dativ — position (wo?): written on the surface (das Paket → dem Paket).",
     "s2_de": "Wer ist der Absender von diesem Päckchen?",
     "s2_en": "Who is the sender of this small parcel?",
+    "s2_hint": "von diesem Päckchen: von always takes Dativ (dieses → diesem) — von instead of the Genitiv (the sender of this parcel).",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Empfänger",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Empfänger",
     "en": "recipient",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Der Empfänger war leider nicht zu Hause.",
     "s1_en": "Unfortunately the recipient wasn't at home.",
+    "s1_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "s2_de": "Bitte schreiben Sie den Empfänger hier auf.",
     "s2_en": "Please write the recipient here.",
+    "s2_hint": "den Empfänger: Akkusativ masculine (der → den); auf at the end is the prefix of aufschreiben, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Einkaufswagen",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Einkaufswagen",
     "en": "shopping cart",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Mein Einkaufswagen im Onlineshop ist schon voll.",
     "s1_en": "My shopping cart in the online shop is already full.",
+    "s1_hint": "im Onlineshop: in + Dativ — position (wo?), no movement (im = in dem).",
     "s2_de": "Leg die Sachen bitte in den Einkaufswagen.",
     "s2_en": "Please put the things in the shopping cart.",
+    "s2_hint": "in den Einkaufswagen: in + Akkusativ — movement to a place (wohin?) with legen (der Einkaufswagen → den Einkaufswagen).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "das Formular",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Formulare",
     "en": "form",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Bitte füllen Sie dieses Formular aus.",
     "s1_en": "Please fill out this form.",
+    "s1_hint": "aus: prefix of the separable verb ausfüllen here, not the preposition aus — it goes to the end.",
     "s2_de": "Das Formular muss man auch unterschreiben.",
     "s2_en": "You also have to sign the form.",
+    "s2_hint": "unterschreiben: with the modal verb muss the infinitive goes to the end; unterschreiben is not separable.",
     "sent_source": "claude"
   },
   {
@@ -84,6 +96,7 @@
     "de": "der Käufer",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Käufer",
     "en": "buyer",
     "type": "word",
     "topic": "Bestellung und Versand",
@@ -92,6 +105,7 @@
     "s1_en": "The buyer pays the shipping costs.",
     "s2_de": "Es gibt viele Käufer für dieses Produkt.",
     "s2_en": "There are many buyers for this product.",
+    "s2_hint": "für dieses Produkt: für always takes Akkusativ (neuter dieses stays dieses).",
     "sent_source": "claude"
   },
   {
@@ -103,14 +117,17 @@
     "de": "der Kunde",
     "article": "der",
     "plural": "-n",
+    "plural_full": "die Kunden",
     "en": "customer",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Der Kunde wartet schon auf sein Paket.",
     "s1_en": "The customer is already waiting for his parcel.",
+    "s1_hint": "auf sein Paket: warten auf + Akkusativ is a fixed pair (not für).",
     "s2_de": "Wir haben sehr zufriedene Kunden.",
     "s2_en": "We have very satisfied customers.",
+    "s2_hint": "sehr zufriedene Kunden: adjective ending -e in the plural when there is no article.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +139,17 @@
     "de": "der Karton",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Kartons",
     "en": "cardboard box",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Die Geschenke sind in einem großen Karton.",
     "s1_en": "The presents are in a big cardboard box.",
+    "s1_hint": "in einem großen Karton: in + Dativ — position (wo?), inside something (ein → einem); the adjective takes -en.",
     "s2_de": "Hast du noch einen leeren Karton?",
     "s2_en": "Do you still have an empty cardboard box?",
+    "s2_hint": "einen leeren Karton: Akkusativ masculine (der Karton → einen Karton); the adjective takes -en.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +161,17 @@
     "de": "der Lieferwagen",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Lieferwagen",
     "en": "delivery van",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Der Lieferwagen steht schon vor dem Haus.",
     "s1_en": "The delivery van is already in front of the house.",
+    "s1_hint": "vor dem Haus: vor + Dativ — position (wo?), in front of the building (das Haus → dem Haus).",
     "s2_de": "Er transportiert Pakete mit einem Lieferwagen.",
     "s2_en": "He transports parcels with a delivery van.",
+    "s2_hint": "mit einem Lieferwagen: mit always takes Dativ (ein → einem).",
     "sent_source": "claude"
   },
   {
@@ -160,14 +183,17 @@
     "de": "der Nachbar",
     "article": "der",
     "plural": "-n",
+    "plural_full": "die Nachbarn",
     "en": "neighbor",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Mein Nachbar hat das Paket angenommen.",
     "s1_en": "My neighbour accepted the parcel.",
+    "s1_hint": "angenommen: participle of the separable verb annehmen — ge goes between prefix and verb (an-ge-nommen).",
     "s2_de": "Frag doch mal den Nachbarn nebenan.",
     "s2_en": "Just ask the neighbour next door.",
+    "s2_hint": "den Nachbarn: Akkusativ masculine — fragen takes Akkusativ; Nachbar adds -n outside the Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -179,12 +205,14 @@
     "de": "der Onlineshop",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Onlineshops",
     "en": "online shop",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Ich bestelle fast alles im Onlineshop.",
     "s1_en": "I order almost everything in the online shop.",
+    "s1_hint": "im Onlineshop: in + Dativ — position (wo?): where you order (im = in dem).",
     "s2_de": "Dieser Onlineshop liefert sehr schnell.",
     "s2_en": "This online shop delivers very quickly.",
     "sent_source": "claude"
@@ -198,14 +226,17 @@
     "de": "das Paket",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Pakete",
     "en": "parcel / package",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Das Paket ist heute Morgen gekommen.",
     "s1_en": "The parcel came this morning.",
+    "s1_hint": "ist heute Morgen gekommen: Perfekt with sein — kommen is a verb of movement.",
     "s2_de": "Ich muss noch ein Paket abholen.",
     "s2_en": "I still have to pick up a parcel.",
+    "s2_hint": "abholen: with a modal verb (muss) the separable verb stays in one piece as an infinitive at the end.",
     "sent_source": "claude"
   },
   {
@@ -217,14 +248,17 @@
     "de": "das Päckchen",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Päckchen",
     "en": "small parcel / package",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Ich habe dir ein Päckchen geschickt.",
     "s1_en": "I sent you a small parcel.",
+    "s1_hint": "dir ein Päckchen: schicken takes Dativ for the person (dir) and Akkusativ for the thing (ein Päckchen).",
     "s2_de": "Das Päckchen ist kleiner als ein Paket.",
     "s2_en": "The small parcel is smaller than a parcel.",
+    "s2_hint": "kleiner als: comparative + als (klein → kleiner).",
     "sent_source": "claude"
   },
   {
@@ -236,14 +270,17 @@
     "de": "das Ding",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Dinge",
     "en": "thing",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Was ist das für ein Ding?",
     "s1_en": "What kind of thing is that?",
+    "s1_hint": "für ein Ding: was für ein = what kind of — für does not set the case here; ein Ding is Nominativ.",
     "s2_de": "Im Karton sind lauter alte Dinge.",
     "s2_en": "There are nothing but old things in the box.",
+    "s2_hint": "Im Karton: in + Dativ — position (wo?), inside something (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -255,14 +292,17 @@
     "de": "die Sache",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Sachen",
     "en": "thing / item / matter",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Meine Sachen sind noch im Karton.",
     "s1_en": "My things are still in the box.",
+    "s1_hint": "im Karton: in + Dativ — position (wo?), inside something (im = in dem).",
     "s2_de": "Diese Sache ist mir sehr wichtig.",
     "s2_en": "This matter is very important to me.",
+    "s2_hint": "mir: Dativ of the person with wichtig (important to me) — ich → mir.",
     "sent_source": "claude"
   },
   {
@@ -274,14 +314,17 @@
     "de": "der Schalter",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Schalter",
     "en": "counter (at a bank etc.)",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Gehen Sie bitte zu Schalter drei.",
     "s1_en": "Please go to counter three.",
+    "s1_hint": "zu Schalter drei: zu always takes Dativ — zu for going to a counter or a person (no article with a number, so no ending shows).",
     "s2_de": "Am Schalter war heute keine Schlange.",
     "s2_en": "There was no queue at the counter today.",
+    "s2_hint": "Am Schalter: an + Dativ — position (wo?), at the counter (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -293,14 +336,17 @@
     "de": "die Unterschrift",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Unterschriften",
     "en": "signature",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Hier fehlt noch Ihre Unterschrift.",
     "s1_en": "Your signature is still missing here.",
+    "s1_hint": "fehlt: with fehlen the thing that is missing (Ihre Unterschrift) is the subject, so the verb agrees with it.",
     "s2_de": "Ohne Unterschrift ist das Formular nicht gültig.",
     "s2_en": "Without a signature the form isn't valid.",
+    "s2_hint": "Ohne Unterschrift: ohne always takes Akkusativ; no article here, so no ending shows.",
     "sent_source": "claude"
   },
   {
@@ -312,6 +358,7 @@
     "de": "die Versandkosten",
     "article": "die",
     "plural": "Plural",
+    "plural_full": "(plural only)",
     "en": "shipping costs",
     "type": "word",
     "topic": "Bestellung und Versand",
@@ -320,6 +367,7 @@
     "s1_en": "How high are the shipping costs?",
     "s2_de": "Ab 50 Euro gibt es keine Versandkosten.",
     "s2_en": "From 50 euros there are no shipping costs.",
+    "s2_hint": "Ab 50 Euro: ab = from an amount or time upwards; it takes Dativ, but numbers show no ending.",
     "sent_source": "claude"
   },
   {
@@ -331,14 +379,17 @@
     "de": "der Versand",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "shipping / shipment",
     "type": "word",
     "topic": "Bestellung und Versand",
     "en_source": "book",
     "s1_de": "Der Versand dauert etwa drei Tage.",
     "s1_en": "Shipping takes about three days.",
+    "s1_hint": "drei Tage: a duration without a preposition is in the Akkusativ.",
     "s2_de": "Der Versand ist bei diesem Shop kostenlos.",
     "s2_en": "Shipping is free at this shop.",
+    "s2_hint": "bei diesem Shop: bei always takes Dativ (dieser → diesem) — bei for at a company or shop.",
     "sent_source": "claude"
   },
   {
@@ -356,8 +407,10 @@
     "en_source": "book",
     "s1_de": "Ich gebe das Formular morgen ab.",
     "s1_en": "I'll hand in the form tomorrow.",
+    "s1_hint": "ab: prefix of the separable verb abgeben, not a preposition — it goes to the end.",
     "s2_de": "Kannst du das Paket beim Nachbarn abgeben?",
     "s2_en": "Can you hand the parcel in at the neighbour's?",
+    "s2_hint": "beim Nachbarn: bei + Dativ (beim = bei dem) — bei for at a person's home; Nachbar adds -n outside the Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -375,8 +428,10 @@
     "en_source": "book",
     "s1_de": "Ich hole das Paket am Schalter ab.",
     "s1_en": "I'm picking up the parcel at the counter.",
+    "s1_hint": "am Schalter: an + Dativ — position (wo?), at the counter (am = an dem). · ab: prefix of the separable verb abholen, not a preposition.",
     "s2_de": "Holst du mich um sieben ab?",
     "s2_en": "Will you pick me up at seven?",
+    "s2_hint": "um sieben: um + Akkusativ for clock times. · mich: abholen takes Akkusativ (ich → mich); ab goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -394,8 +449,10 @@
     "en_source": "book",
     "s1_de": "Der Onlineshop bietet auch schnellen Versand an.",
     "s1_en": "The online shop also offers fast shipping.",
+    "s1_hint": "schnellen Versand: Akkusativ masculine without an article — the adjective takes -en; an at the end is the prefix of anbieten.",
     "s2_de": "Kann ich Ihnen etwas anbieten?",
     "s2_en": "Can I offer you something?",
+    "s2_hint": "Ihnen: anbieten takes Dativ for the person (Sie → Ihnen) and Akkusativ for the thing (etwas).",
     "sent_source": "claude"
   },
   {
@@ -413,8 +470,10 @@
     "en_source": "book",
     "s1_de": "Ich drucke das Formular schnell aus.",
     "s1_en": "I'll quickly print out the form.",
+    "s1_hint": "aus: prefix of the separable verb ausdrucken here, not the preposition aus — it goes to the end.",
     "s2_de": "Hast du das Flugticket schon ausgedruckt?",
     "s2_en": "Have you printed out the plane ticket yet?",
+    "s2_hint": "ausgedruckt: participle of the separable verb ausdrucken — ge goes between prefix and verb (aus-ge-druckt).",
     "sent_source": "claude"
   },
   {
@@ -434,6 +493,7 @@
     "s1_en": "My father is building a house right now.",
     "s2_de": "Wir haben zusammen einen Tisch gebaut.",
     "s2_en": "We built a table together.",
+    "s2_hint": "einen Tisch: Akkusativ masculine (der Tisch → einen Tisch).",
     "sent_source": "claude"
   },
   {
@@ -451,6 +511,7 @@
     "en_source": "book",
     "s1_de": "Ich habe heute ein Päckchen bekommen.",
     "s1_en": "I got a small parcel today.",
+    "s1_hint": "bekommen: Perfekt participle at the end; verbs with the prefix be- form it without ge-.",
     "s2_de": "Wann bekommst du dein Paket?",
     "s2_en": "When are you getting your parcel?",
     "sent_source": "claude"
@@ -470,8 +531,10 @@
     "en_source": "book",
     "s1_de": "Ich bestelle die Schuhe im Internet.",
     "s1_en": "I'm ordering the shoes online.",
+    "s1_hint": "im Internet: in + Dativ (im = in dem) — im Internet is the fixed phrase for on the internet.",
     "s2_de": "Wir haben schon letzte Woche bestellt.",
     "s2_en": "We ordered as early as last week.",
+    "s2_hint": "letzte Woche: a time expression without a preposition is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -489,6 +552,7 @@
     "en_source": "book",
     "s1_de": "Ich klebe die Adresse auf den Karton.",
     "s1_en": "I'm sticking the address on the box.",
+    "s1_hint": "auf den Karton: auf + Akkusativ — movement to a place (wohin?): sticking it onto the box (der Karton → den Karton).",
     "s2_de": "Der Aufkleber klebt nicht mehr richtig.",
     "s2_en": "The sticker doesn't stick properly any more.",
     "sent_source": "claude"
@@ -508,8 +572,10 @@
     "en_source": "book",
     "s1_de": "Legen Sie das Paket bitte auf den Tisch.",
     "s1_en": "Please put the parcel on the table.",
+    "s1_hint": "auf den Tisch: auf + Akkusativ — movement to a place (wohin?); legen always answers wohin? (der Tisch → den Tisch).",
     "s2_de": "Ich habe das Formular in den Karton gelegt.",
     "s2_en": "I put the form in the box.",
+    "s2_hint": "in den Karton: in + Akkusativ — movement to a place (wohin?) with legen (der Karton → den Karton).",
     "sent_source": "claude"
   },
   {
@@ -527,8 +593,10 @@
     "en_source": "book",
     "s1_de": "Die Post liefert auch am Samstag.",
     "s1_en": "The post office delivers on Saturday too.",
+    "s1_hint": "am Samstag: an + Dativ for days and dates (am = an dem).",
     "s2_de": "Wann wird das Paket geliefert?",
     "s2_en": "When will the parcel be delivered?",
+    "s2_hint": "wird das Paket geliefert: Passiv = werden + participle at the end.",
     "sent_source": "claude"
   },
   {
@@ -546,8 +614,10 @@
     "en_source": "book",
     "s1_de": "Ich packe die Geschenke in einen Karton.",
     "s1_en": "I'm packing the presents into a box.",
+    "s1_hint": "in einen Karton: in + Akkusativ — movement to a place (wohin?): packing things into it (ein → einen).",
     "s2_de": "Hast du deinen Koffer schon gepackt?",
     "s2_en": "Have you packed your suitcase yet?",
+    "s2_hint": "deinen Koffer: Akkusativ masculine (der Koffer → deinen Koffer).",
     "sent_source": "claude"
   },
   {
@@ -565,8 +635,10 @@
     "en_source": "book",
     "s1_de": "Passen die Bücher noch in den Karton rein?",
     "s1_en": "Do the books still fit into the box?",
+    "s1_hint": "in den Karton: in + Akkusativ — direction (wohin?), into the box (der Karton → den Karton); rein belongs to the verb reinpassen.",
     "s2_de": "Das passt leider nicht mehr rein.",
     "s2_en": "Unfortunately that doesn't fit in any more.",
+    "s2_hint": "rein: prefix of the separable verb reinpassen — it goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +656,10 @@
     "en_source": "book",
     "s1_de": "Ich schicke dir das Päckchen morgen.",
     "s1_en": "I'll send you the small parcel tomorrow.",
+    "s1_hint": "dir das Päckchen: schicken takes Dativ for the person (dir) and Akkusativ for the thing (das Päckchen).",
     "s2_de": "Sie hat mir letzte Woche einen Brief geschickt.",
     "s2_en": "She sent me a letter last week.",
+    "s2_hint": "mir letzte Woche einen Brief: schicken takes Dativ for the person (mir) and Akkusativ for the thing (einen Brief, masculine).",
     "sent_source": "claude"
   },
   {
@@ -603,8 +677,10 @@
     "en_source": "book",
     "s1_de": "Er transportiert die Pakete mit dem Lieferwagen.",
     "s1_en": "He transports the parcels with the delivery van.",
+    "s1_hint": "mit dem Lieferwagen: mit always takes Dativ (der Lieferwagen → dem Lieferwagen).",
     "s2_de": "Der Karton ist zu schwer zum Transportieren.",
     "s2_en": "The box is too heavy to transport.",
+    "s2_hint": "zum Transportieren: zu + Dativ (zum = zu dem) — zum + a verb used as a noun gives the purpose. · zu schwer: zu + adjective means too.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +698,10 @@
     "en_source": "book",
     "s1_de": "Könnten Sie bitte hier unterschreiben?",
     "s1_en": "Could you sign here, please?",
+    "s1_hint": "Könnten Sie: Konjunktiv II of können — a polite request; the infinitive unterschreiben goes to the end.",
     "s2_de": "Ich habe das Formular schon unterschrieben.",
     "s2_en": "I've already signed the form.",
+    "s2_hint": "unterschrieben: participle without ge- — unterschreiben is not separable.",
     "sent_source": "claude"
   },
   {
@@ -643,6 +721,7 @@
     "s1_en": "The parcel weighs four kilos.",
     "s2_de": "Können Sie den Karton bitte wiegen?",
     "s2_en": "Could you weigh the box, please?",
+    "s2_hint": "den Karton: Akkusativ masculine (der Karton → den Karton); with the modal verb können the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -660,6 +739,7 @@
     "en_source": "book",
     "s1_de": "Der Tag im Büro war sehr anstrengend.",
     "s1_en": "The day at the office was very tiring.",
+    "s1_hint": "im Büro: in + Dativ — position (wo?), no movement (im = in dem).",
     "s2_de": "Pakete tragen ist ziemlich anstrengend.",
     "s2_en": "Carrying parcels is quite exhausting.",
     "sent_source": "claude"
@@ -679,8 +759,10 @@
     "en_source": "book",
     "s1_de": "Der Versand ist bei diesem Shop günstig.",
     "s1_en": "Shipping is cheap at this shop.",
+    "s1_hint": "bei diesem Shop: bei always takes Dativ (dieser → diesem) — bei for at a company or shop.",
     "s2_de": "Ich habe die Schuhe sehr günstig bekommen.",
     "s2_en": "I got the shoes very cheaply.",
+    "s2_hint": "bekommen: Perfekt participle at the end; verbs with the prefix be- form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -700,6 +782,7 @@
     "s1_en": "The shipping costs are quite high.",
     "s2_de": "Der Preis ist mir zu hoch.",
     "s2_en": "The price is too high for me.",
+    "s2_hint": "mir: Dativ of the person concerned with zu + adjective (too high for me) — ich → mir.",
     "sent_source": "claude"
   },
   {
@@ -719,6 +802,7 @@
     "s1_en": "The shipping costs are very low here.",
     "s2_de": "Der Tisch ist zu niedrig für mich.",
     "s2_en": "The table is too low for me.",
+    "s2_hint": "für mich: für always takes Akkusativ (ich → mich). · zu niedrig: zu + adjective means too — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -738,6 +822,7 @@
     "s1_en": "The neighbour next door has my parcel.",
     "s2_de": "Nebenan wohnt eine nette Familie.",
     "s2_en": "A nice family lives next door.",
+    "s2_hint": "eine nette Familie: adjective ending -e after eine (feminine Nominativ); the subject follows the verb because Nebenan is in position 1.",
     "sent_source": "claude"
   },
   {
@@ -757,6 +842,7 @@
     "s1_en": "I'm coming immediately.",
     "s2_de": "Das Paket wurde sofort geliefert.",
     "s2_en": "The parcel was delivered immediately.",
+    "s2_hint": "wurde sofort geliefert: Passiv in the past = wurde + participle at the end.",
     "sent_source": "claude"
   },
   {
@@ -774,8 +860,10 @@
     "en_source": "book",
     "s1_de": "Der Einkaufswagen im Onlineshop ist virtuell.",
     "s1_en": "The shopping cart in the online shop is virtual.",
+    "s1_hint": "im Onlineshop: in + Dativ — position (wo?), no movement (im = in dem).",
     "s2_de": "Wir hatten ein virtuelles Meeting.",
     "s2_en": "We had a virtual meeting.",
+    "s2_hint": "ein virtuelles Meeting: adjective ending -es after ein with a neuter noun (das Meeting).",
     "sent_source": "claude"
   },
   {
@@ -795,6 +883,7 @@
     "s1_en": "The parcel is probably coming tomorrow.",
     "s2_de": "Wahrscheinlich ist der Nachbar zu Hause.",
     "s2_en": "The neighbour is probably at home.",
+    "s2_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "sent_source": "claude"
   },
   {
@@ -812,8 +901,10 @@
     "en_source": "book",
     "s1_de": "Gibt es hier in der Nähe eine Post?",
     "s1_en": "Is there a post office close by?",
+    "s1_hint": "in der Nähe: in + Dativ (die Nähe → der Nähe) — fixed expression for nearby.",
     "s2_de": "Wir wohnen in der Nähe vom Bahnhof.",
     "s2_en": "We live close to the station.",
+    "s2_hint": "in der Nähe vom Bahnhof: in der Nähe von + Dativ = near (vom = von dem).",
     "sent_source": "claude"
   }
 ]

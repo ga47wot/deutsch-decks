@@ -8,14 +8,17 @@
     "de": "die Abteilung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Abteilungen",
     "en": "department",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "In welcher Abteilung arbeiten Sie?",
     "s1_en": "In which department do you work?",
+    "s1_hint": "In welcher Abteilung: in + Dativ — position (wo?), no movement (die Abteilung → welcher Abteilung).",
     "s2_de": "Die Abteilung für Bioprodukte wurde vergrößert.",
     "s2_en": "The organic products department was enlarged.",
+    "s2_hint": "für Bioprodukte: für always takes Akkusativ. · wurde vergrößert: Passiv in the past — wurde + Partizip II.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Akku",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Akkus",
     "en": "rechargeable battery",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Mein Akku war leer, deshalb konnte ich dich nicht anrufen.",
     "s1_en": "My battery was dead, that's why I couldn't call you.",
+    "s1_hint": "dich: anrufen takes Akkusativ (du → dich), not Dativ.",
     "s2_de": "Lade den Akku auf, bevor wir losfahren.",
     "s2_en": "Charge the battery before we set off.",
+    "s2_hint": "bevor wir losfahren: verb at the end of the bevor clause — the separable verb stays together (losfahren).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Bauer",
     "article": "der",
     "plural": "-n",
+    "plural_full": "die Bauern",
     "en": "farmer",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Wir kaufen unser Gemüse direkt beim Bauern.",
     "s1_en": "We buy our vegetables directly from the farmer.",
+    "s1_hint": "beim Bauern: bei + Dativ (beim = bei dem) — bei for buying at a person's place; Bauer adds -n (n-declension).",
     "s2_de": "Der Bauer verkauft seine Produkte auf dem Wochenmarkt.",
     "s2_en": "The farmer sells his products at the weekly market.",
+    "s2_hint": "auf dem Wochenmarkt: auf + Dativ — position (wo?); auf for markets and public places.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "der Berater",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Berater",
     "en": "consultant / adviser",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Berater im Fitnessstudio hat mir einen Trainingsplan erstellt.",
     "s1_en": "The adviser at the gym made me a training plan.",
+    "s1_hint": "im Fitnessstudio: in + Dativ (im = in dem) — position (wo?), inside a building.",
     "s2_de": "Als Berater muss man gut zuhören können.",
     "s2_en": "As a consultant you have to be able to listen well.",
+    "s2_hint": "gut zuhören können: the modal muss sends the infinitives to the end — zuhören können (to be able to listen).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "die Beratung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Beratungen",
     "en": "consultation",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Beratung zur Ernährung war kostenlos.",
     "s1_en": "The nutrition consultation was free of charge.",
+    "s1_hint": "zur Ernährung: zu + Dativ (zur = zu der) — here zu means on the topic of (advice on nutrition).",
     "s2_de": "Nach der Beratung wusste ich, welcher Kurs zu mir passt.",
     "s2_en": "After the consultation I knew which course suited me.",
+    "s2_hint": "Nach der Beratung: nach + Dativ — after (time) (die Beratung → der Beratung). · zu mir: passen zu + Dativ is a fixed pair (ich → mir).",
     "sent_source": "claude"
   },
   {
@@ -103,14 +118,17 @@
     "de": "das Bioprodukt",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Bioprodukte",
     "en": "organic product",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Bioprodukte sind teurer, aber oft besser für die Umwelt.",
     "s1_en": "Organic products are more expensive but often better for the environment.",
+    "s1_hint": "für die Umwelt: für always takes Akkusativ.",
     "s2_de": "Immer mehr Menschen kaufen Bioprodukte aus der Region.",
     "s2_en": "More and more people buy organic products from the region.",
+    "s2_hint": "aus der Region: aus always takes Dativ (die Region → der Region) — aus for origin.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +140,17 @@
     "de": "die Ernährung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Ernährungen",
     "en": "nutrition / diet",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Eine gesunde Ernährung ist wichtiger als viele denken.",
     "s1_en": "A healthy diet is more important than many people think.",
+    "s1_hint": "wichtiger als: comparative (wichtig + -er) + als for than.",
     "s2_de": "Er hat seine Ernährung komplett umgestellt.",
     "s2_en": "He completely changed his diet.",
+    "s2_hint": "umgestellt: Partizip of the separable verb umstellen — ge goes between prefix and verb (um-ge-stellt).",
     "sent_source": "claude"
   },
   {
@@ -141,14 +162,17 @@
     "de": "das Gericht",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Gerichte",
     "en": "dish",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Dieses Gericht wird nur mit regionalen Lebensmitteln zubereitet.",
     "s1_en": "This dish is prepared only with regional foods.",
+    "s1_hint": "mit regionalen Lebensmitteln: mit always takes Dativ — Dativ plural: -en on the adjective and -n on Lebensmitteln. · zubereitet: with wird this is the Passiv (werden + Partizip II).",
     "s2_de": "Welches Gericht kannst du mir empfehlen?",
     "s2_en": "Which dish can you recommend to me?",
+    "s2_hint": "mir: empfehlen takes Dativ for the person (ich → mir) and Akkusativ for the thing recommended.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +184,17 @@
     "de": "das Gewicht",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Gewichte",
     "en": "weight",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Er achtet auf sein Gewicht, weil er wieder fit werden will.",
     "s1_en": "He watches his weight because he wants to get fit again.",
+    "s1_hint": "auf sein Gewicht: achten auf + Akkusativ is a fixed pair. · weil er wieder fit werden will: in the weil clause the modal verb goes to the very end.",
     "s2_de": "Mein Gewicht hat sich durch das Training kaum verändert.",
     "s2_en": "My weight has hardly changed through the training.",
+    "s2_hint": "durch das Training: durch always takes Akkusativ — durch = through / because of (the cause).",
     "sent_source": "claude"
   },
   {
@@ -179,14 +206,17 @@
     "de": "die Kenntnis",
     "article": "die",
     "plural": "-se",
+    "plural_full": "die Kenntnisse",
     "en": "knowledge",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Für den Job braucht man gute Kenntnisse in Ernährung.",
     "s1_en": "For the job you need good knowledge of nutrition.",
+    "s1_hint": "Für den Job: für always takes Akkusativ (der Job → den Job). · in Ernährung: Kenntnisse in + Dativ (knowledge in a subject) — no article, so no case ending is visible.",
     "s2_de": "Ihre Kenntnisse über Lebensmittel sind beeindruckend.",
     "s2_en": "Her knowledge about food is impressive.",
+    "s2_hint": "über Lebensmittel: Kenntnisse über + Akkusativ — über meaning about always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -198,14 +228,17 @@
     "de": "das Kochrezept",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Kochrezepte",
     "en": "(cooking) recipe",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Das Kochrezept stammt von meiner Großmutter.",
     "s1_en": "The recipe comes from my grandmother.",
+    "s1_hint": "von meiner Großmutter: von always takes Dativ (die Großmutter → meiner Großmutter) — von for coming from a person.",
     "s2_de": "Ich habe ein neues Kochrezept für ein gesundes Gericht ausprobiert.",
     "s2_en": "I tried out a new recipe for a healthy dish.",
+    "s2_hint": "für ein gesundes Gericht: für always takes Akkusativ (neuter: ein gesundes Gericht).",
     "sent_source": "claude"
   },
   {
@@ -217,14 +250,17 @@
     "de": "die Kraft",
     "article": "die",
     "plural": "¨e",
+    "plural_full": "die Kräfte",
     "en": "power",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Nach der Krankheit hatte er kaum noch Kraft.",
     "s1_en": "After the illness he had hardly any strength left.",
+    "s1_hint": "Nach der Krankheit: nach + Dativ — after (time) (die Krankheit → der Krankheit).",
     "s2_de": "Das Training gibt mir Kraft für den Alltag.",
     "s2_en": "The training gives me strength for everyday life.",
+    "s2_hint": "für den Alltag: für always takes Akkusativ (der Alltag → den Alltag). · mir: geben takes Dativ for the person (ich → mir).",
     "sent_source": "claude"
   },
   {
@@ -236,14 +272,17 @@
     "de": "das Lebensmittel",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Lebensmittel",
     "en": "food",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Frische Lebensmittel aus der Region sind oft preiswerter.",
     "s1_en": "Fresh regional foods are often cheaper.",
+    "s1_hint": "aus der Region: aus always takes Dativ (die Region → der Region) — aus for origin.",
     "s2_de": "Welche Lebensmittel sollte man täglich essen?",
     "s2_en": "Which foods should you eat daily?",
+    "s2_hint": "sollte man täglich essen: modal verb (sollte) in position 2, the infinitive (essen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -255,14 +294,17 @@
     "de": "der Patient",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Patienten",
     "en": "patient",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Arzt hat dem Patienten eine gesündere Ernährung empfohlen.",
     "s1_en": "The doctor recommended a healthier diet to the patient.",
+    "s1_hint": "dem Patienten: empfehlen takes Dativ for the person; Patient adds -en (n-declension).",
     "s2_de": "Viele Patienten fühlen sich nach der Behandlung besser.",
     "s2_en": "Many patients feel better after the treatment.",
+    "s2_hint": "nach der Behandlung: nach + Dativ — after (time) (die Behandlung → der Behandlung).",
     "sent_source": "claude"
   },
   {
@@ -274,14 +316,17 @@
     "de": "die Probe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Proben",
     "en": "trial",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Im Supermarkt gab es heute Proben von neuen Bioprodukten.",
     "s1_en": "At the supermarket today there were samples of new organic products.",
+    "s1_hint": "Im Supermarkt: in + Dativ (im = in dem) — position (wo?), inside a building. · von neuen Bioprodukten: von always takes Dativ — Dativ plural with -n (Bioprodukten).",
     "s2_de": "Sie können den Kurs erst einmal auf Probe besuchen.",
     "s2_en": "You can attend the course on a trial basis first.",
+    "s2_hint": "auf Probe: fixed expression (on a trial basis) — no article, not a location.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +338,17 @@
     "de": "das Probetraining",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Probetrainings",
     "en": "trial training session (sport)",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Das Probetraining im neuen Studio war anstrengend, aber gut.",
     "s1_en": "The trial session at the new gym was exhausting but good.",
+    "s1_hint": "im neuen Studio: in + Dativ (im = in dem) — position (wo?); the adjective ends in -en in the Dativ.",
     "s2_de": "Beim Probetraining kann man alle Geräte testen.",
     "s2_en": "At the trial session you can test all the machines.",
+    "s2_hint": "Beim Probetraining: bei + Dativ (beim = bei dem) — bei + activity means during / at.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +360,17 @@
     "de": "der Rabatt",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Rabatte",
     "en": "discount",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Neue Mitglieder bekommen im ersten Monat einen Rabatt.",
     "s1_en": "New members get a discount in the first month.",
+    "s1_hint": "im ersten Monat: in + Dativ for months and periods of time (im = in dem). · einen Rabatt: Akkusativ masculine (der Rabatt → einen Rabatt).",
     "s2_de": "Mit diesem Rabatt lohnt sich die Mitgliedschaft wirklich.",
     "s2_en": "With this discount the membership is really worth it.",
+    "s2_hint": "Mit diesem Rabatt: mit always takes Dativ (der Rabatt → diesem Rabatt).",
     "sent_source": "claude"
   },
   {
@@ -331,14 +382,17 @@
     "de": "die Region",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Regionen",
     "en": "region / area",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Lebensmittel kommen alle aus der Region.",
     "s1_en": "The foods all come from the region.",
+    "s1_hint": "aus der Region: aus always takes Dativ (die Region → der Region) — kommen aus for origin.",
     "s2_de": "In unserer Region gibt es viele Biobauern.",
     "s2_en": "In our region there are many organic farmers.",
+    "s2_hint": "In unserer Region: in + Dativ — position (wo?), no movement (die Region → unserer Region).",
     "sent_source": "claude"
   },
   {
@@ -350,14 +404,17 @@
     "de": "der Unfall",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Unfälle",
     "en": "accident",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Nach dem Unfall musste er lange behandelt werden.",
     "s1_en": "After the accident he had to be treated for a long time.",
+    "s1_hint": "Nach dem Unfall: nach + Dativ — after (time) (der Unfall → dem Unfall). · behandelt werden: Passiv infinitive after a modal verb (musste) — Partizip II + werden at the end.",
     "s2_de": "Zum Glück ist bei dem Unfall niemand verletzt worden.",
     "s2_en": "Luckily nobody was injured in the accident.",
+    "s2_hint": "Zum Glück: fixed expression for luckily (zum = zu dem). · bei dem Unfall: bei always takes Dativ — bei = in / during an event. · verletzt worden: Perfekt of the Passiv — ist + Partizip II + worden.",
     "sent_source": "claude"
   },
   {
@@ -369,14 +426,17 @@
     "de": "das Ziel",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Ziele",
     "en": "goal",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Mein Ziel ist es, fünf Kilo abzunehmen.",
     "s1_en": "My goal is to lose five kilos.",
+    "s1_hint": "abzunehmen: zu + infinitive — with a separable verb zu goes between prefix and verb (ab-zu-nehmen).",
     "s2_de": "Wenn man regelmäßig trainiert, erreicht man sein Ziel schneller.",
     "s2_en": "If you train regularly, you reach your goal faster.",
+    "s2_hint": "Wenn man regelmäßig trainiert: verb at the end of the wenn clause; the main clause then starts with its verb (erreicht man).",
     "sent_source": "claude"
   },
   {
@@ -394,8 +454,10 @@
     "en_source": "book",
     "s1_de": "Das Studio bietet ein kostenloses Probetraining an.",
     "s1_en": "The gym offers a free trial session.",
+    "s1_hint": "an: prefix of the separable verb anbieten — it goes to the end of the clause (not the preposition an).",
     "s2_de": "Der Bauer bietet seine Produkte auch online an.",
     "s2_en": "The farmer also offers his products online.",
+    "s2_hint": "an: prefix of the separable verb anbieten — it goes to the end of the clause (not the preposition an).",
     "sent_source": "claude"
   },
   {
@@ -413,8 +475,10 @@
     "en_source": "book",
     "s1_de": "Ich achte auf eine gesunde Ernährung.",
     "s1_en": "I pay attention to a healthy diet.",
+    "s1_hint": "auf eine gesunde Ernährung: achten auf + Akkusativ is a fixed pair.",
     "s2_de": "Achten Sie beim Einkaufen auf regionale Produkte.",
     "s2_en": "When shopping, pay attention to regional products.",
+    "s2_hint": "beim Einkaufen: bei + Dativ (beim = bei dem) — bei + verb used as a noun means while doing it. · auf regionale Produkte: achten auf + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +496,10 @@
     "en_source": "book",
     "s1_de": "Mein Bruder ärgert mich, weil ich ins Fitnessstudio gehe.",
     "s1_en": "My brother teases me because I go to the gym.",
+    "s1_hint": "ins Fitnessstudio: in + Akkusativ (ins = in das) — movement into a place (wohin?). · weil ich ins Fitnessstudio gehe: verb at the end of the weil clause.",
     "s2_de": "Hör auf, deine Schwester zu ärgern!",
     "s2_en": "Stop teasing your sister!",
+    "s2_hint": "deine Schwester zu ärgern: aufhören + zu + infinitive (stop doing something) — zu is not a preposition here.",
     "sent_source": "claude"
   },
   {
@@ -451,8 +517,10 @@
     "en_source": "book",
     "s1_de": "Ich muss mein Handy aufladen, bevor der Kurs beginnt.",
     "s1_en": "I have to charge my phone before the course starts.",
+    "s1_hint": "bevor der Kurs beginnt: verb at the end of the bevor clause.",
     "s2_de": "Hast du den Akku über Nacht aufgeladen?",
     "s2_en": "Did you charge the battery overnight?",
+    "s2_hint": "über Nacht: fixed expression (overnight) — über + Akkusativ for a period of time, no article. · den Akku: Akkusativ masculine (der Akku → den Akku).",
     "sent_source": "claude"
   },
   {
@@ -470,8 +538,10 @@
     "en_source": "book",
     "s1_de": "Der Arzt behandelt den Patienten seit zwei Wochen.",
     "s1_en": "The doctor has been treating the patient for two weeks.",
+    "s1_hint": "seit zwei Wochen: seit + Dativ — started in the past and still going on (German uses the present tense). · den Patienten: Akkusativ masculine; Patient adds -en (n-declension).",
     "s2_de": "Diese Verletzung muss sofort behandelt werden.",
     "s2_en": "This injury has to be treated immediately.",
+    "s2_hint": "behandelt werden: Passiv infinitive after a modal verb (muss) — Partizip II + werden at the end.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +559,10 @@
     "en_source": "book",
     "s1_de": "Die Trainerin berät mich bei der Wahl der Kurse.",
     "s1_en": "The trainer advises me on the choice of courses.",
+    "s1_hint": "bei der Wahl: beraten bei + Dativ — bei always takes Dativ (die Wahl → der Wahl). · der Kurse: Genitiv plural (of the courses) — die Kurse → der Kurse.",
     "s2_de": "Lassen Sie sich beraten, bevor Sie den Vertrag unterschreiben.",
     "s2_en": "Get advice before you sign the contract.",
+    "s2_hint": "Lassen Sie sich beraten: sich lassen + infinitive = to have something done for you (get advice).",
     "sent_source": "claude"
   },
   {
@@ -508,8 +580,10 @@
     "en_source": "book",
     "s1_de": "Ich habe die Bioprodukte online bestellt.",
     "s1_en": "I ordered the organic products online.",
+    "s1_hint": "bestellt: Partizip without ge-, because be- is an inseparable prefix (bestellen → bestellt).",
     "s2_de": "Wir bestellen unser Gemüse jede Woche beim Bauern.",
     "s2_en": "We order our vegetables from the farmer every week.",
+    "s2_hint": "beim Bauern: bei + Dativ (beim = bei dem) — bei for ordering from a person; Bauer adds -n (n-declension). · jede Woche: a time expression without a preposition stands in the Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +601,10 @@
     "en_source": "book",
     "s1_de": "Hast du deine Mitgliedskarte dabei?",
     "s1_en": "Do you have your membership card with you?",
+    "s1_hint": "dabei: part of the separable verb dabeihaben — it stays at the end of the clause.",
     "s2_de": "Ich hatte leider kein Geld dabei.",
     "s2_en": "Unfortunately I didn't have any money on me.",
+    "s2_hint": "dabei: part of the separable verb dabeihaben — it stays at the end of the clause.",
     "sent_source": "claude"
   },
   {
@@ -546,8 +622,10 @@
     "en_source": "book",
     "s1_de": "Die Firma musste letztes Jahr viele Mitarbeiter entlassen.",
     "s1_en": "The company had to lay off many employees last year.",
+    "s1_hint": "letztes Jahr: a time expression without a preposition stands in the Akkusativ (das Jahr → letztes Jahr).",
     "s2_de": "Der Patient wurde gestern aus dem Krankenhaus entlassen.",
     "s2_en": "The patient was discharged from the hospital yesterday.",
+    "s2_hint": "aus dem Krankenhaus: aus always takes Dativ (das Krankenhaus → dem Krankenhaus) — aus = out of a building. · entlassen: with wurde this is the Passiv in the past (wurde + Partizip II).",
     "sent_source": "claude"
   },
   {
@@ -565,8 +643,10 @@
     "en_source": "book",
     "s1_de": "Neue Mitglieder erhalten einen Rabatt von zwanzig Prozent.",
     "s1_en": "New members receive a discount of twenty percent.",
+    "s1_hint": "von zwanzig Prozent: von always takes Dativ — von gives the amount (a discount of 20 percent); no ending is visible here.",
     "s2_de": "Ich habe Ihre E-Mail gestern erhalten.",
     "s2_en": "I received your email yesterday.",
+    "s2_hint": "erhalten: Partizip without ge-, because er- is an inseparable prefix (erhalten → erhalten).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +664,10 @@
     "en_source": "book",
     "s1_de": "Sie ernährt sich seit einem Jahr vegetarisch.",
     "s1_en": "She has been eating vegetarian for a year.",
+    "s1_hint": "seit einem Jahr: seit + Dativ — started in the past and still going on (das Jahr → einem Jahr).",
     "s2_de": "Wer sich gesund ernährt, fühlt sich meistens besser.",
     "s2_en": "Those who eat healthily usually feel better.",
+    "s2_hint": "Wer sich gesund ernährt: wer clause (whoever) — the verb goes to the end; sich ernähren is reflexive.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +685,10 @@
     "en_source": "book",
     "s1_de": "Mit etwas Disziplin kannst du dein Ziel erreichen.",
     "s1_en": "With a little discipline you can reach your goal.",
+    "s1_hint": "Mit etwas Disziplin: mit always takes Dativ — no article here, so no case ending is visible.",
     "s2_de": "Sie hat ihr Wunschgewicht nach sechs Monaten erreicht.",
     "s2_en": "She reached her desired weight after six months.",
+    "s2_hint": "nach sechs Monaten: nach + Dativ — after (time); the -n on Monaten is the Dativ plural ending.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +706,10 @@
     "en_source": "book",
     "s1_de": "Wir sind letzte Woche in die neue Wohnung eingezogen.",
     "s1_en": "We moved into the new apartment last week.",
+    "s1_hint": "in die neue Wohnung: in + Akkusativ — movement into a place (wohin?); einziehen in + Akkusativ. · eingezogen: Perfekt with sein (sind), because einziehen is a change of place.",
     "s2_de": "Wann zieht ihr in das Haus ein?",
     "s2_en": "When are you moving into the house?",
+    "s2_hint": "in das Haus: in + Akkusativ — movement into a place (wohin?); einziehen in + Akkusativ. · ein: prefix of the separable verb einziehen at the end of the clause.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +727,10 @@
     "en_source": "book",
     "s1_de": "Beim Yogakurs kann jeder mitmachen.",
     "s1_en": "Anyone can join in the yoga course.",
+    "s1_hint": "Beim Yogakurs: mitmachen bei + Dativ (beim = bei dem) — bei for taking part in an activity.",
     "s2_de": "Machst du beim Probetraining mit?",
     "s2_en": "Are you joining in the trial session?",
+    "s2_hint": "beim Probetraining: mitmachen bei + Dativ (beim = bei dem) — bei for taking part in an activity. · mit: prefix of the separable verb mitmachen at the end — not the preposition mit.",
     "sent_source": "claude"
   },
   {
@@ -660,8 +748,10 @@
     "en_source": "book",
     "s1_de": "Der Berater präsentiert uns das neue Kursprogramm.",
     "s1_en": "The adviser is presenting the new course programme to us.",
+    "s1_hint": "uns: Dativ — präsentieren takes Dativ for the person and Akkusativ for the thing (das neue Kursprogramm).",
     "s2_de": "Die Ergebnisse wurden gestern präsentiert.",
     "s2_en": "The results were presented yesterday.",
+    "s2_hint": "wurden gestern präsentiert: Passiv in the past — wurden + Partizip II; verbs in -ieren have no ge-.",
     "sent_source": "claude"
   },
   {
@@ -679,8 +769,10 @@
     "en_source": "book",
     "s1_de": "Probieren Sie doch mal unser neues Biogericht!",
     "s1_en": "Do try our new organic dish!",
+    "s1_hint": "Probieren Sie: Imperativ with Sie — the verb comes first, then Sie.",
     "s2_de": "Ich habe den Kurs probiert, aber er war nichts für mich.",
     "s2_en": "I tried the course, but it wasn't for me.",
+    "s2_hint": "für mich: für always takes Akkusativ (ich → mich).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +790,10 @@
     "en_source": "book",
     "s1_de": "Das Training findet zweimal pro Woche statt.",
     "s1_en": "The training takes place twice a week.",
+    "s1_hint": "pro Woche: pro (per) is used without an article. · statt: prefix of the separable verb stattfinden at the end — not the preposition statt.",
     "s2_de": "Die Beratung hat gestern stattgefunden.",
     "s2_en": "The consultation took place yesterday.",
+    "s2_hint": "stattgefunden: Partizip of the separable verb stattfinden — ge goes between prefix and verb (statt-ge-funden).",
     "sent_source": "claude"
   },
   {
@@ -717,8 +811,10 @@
     "en_source": "book",
     "s1_de": "Ich nehme an einem Ernährungskurs teil.",
     "s1_en": "I'm participating in a nutrition course.",
+    "s1_hint": "an einem Ernährungskurs: teilnehmen an + Dativ is a fixed pair (der Ernährungskurs → einem Ernährungskurs) — Dativ although it is not a location.",
     "s2_de": "Wie viele Leute haben am Probetraining teilgenommen?",
     "s2_en": "How many people participated in the trial session?",
+    "s2_hint": "am Probetraining: teilnehmen an + Dativ is a fixed pair (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -736,8 +832,10 @@
     "en_source": "book",
     "s1_de": "Er trainiert dreimal pro Woche, um fit zu bleiben.",
     "s1_en": "He trains three times a week to stay fit.",
+    "s1_hint": "pro Woche: pro (per) is used without an article. · um fit zu bleiben: um + zu + infinitive = in order to (purpose) — not the preposition um.",
     "s2_de": "Je öfter du trainierst, desto schneller siehst du Fortschritte.",
     "s2_en": "The more often you train, the faster you see progress.",
+    "s2_hint": "Je öfter du trainierst, desto schneller: je + comparative with the verb at the end, then desto + comparative + verb.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +853,10 @@
     "en_source": "book",
     "s1_de": "Ich habe den Bus verpasst und kam zu spät zum Training.",
     "s1_en": "I missed the bus and was late for training.",
+    "s1_hint": "zum Training: zu + Dativ (zum = zu dem) — zu for going to an activity. · zu spät: zu = too (adverb), not the preposition zu.",
     "s2_de": "Verpassen Sie nicht unser Angebot im Januar!",
     "s2_en": "Don't miss our offer in January!",
+    "s2_hint": "im Januar: in + Dativ for months and seasons (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -774,8 +874,10 @@
     "en_source": "book",
     "s1_de": "In diesem Studio fühle ich mich richtig wohl.",
     "s1_en": "I feel really comfortable in this gym.",
+    "s1_hint": "In diesem Studio: in + Dativ — position (wo?), no movement (das Studio → diesem Studio).",
     "s2_de": "Seit er sich gesund ernährt, fühlt er sich wohler.",
     "s2_en": "Since he's been eating healthily, he feels better.",
+    "s2_hint": "Seit er sich gesund ernährt: seit is a conjunction here (since) — verb at the end; it is not seit + Dativ noun.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +895,10 @@
     "en_source": "book",
     "s1_de": "Wir kaufen fast nur biologische Lebensmittel.",
     "s1_en": "We buy almost only organic foods.",
+    "s1_hint": "biologische Lebensmittel: adjective ending -e in the plural without an article (Akkusativ).",
     "s2_de": "Biologisches Gemüse ist etwas teurer, aber sehr gut.",
     "s2_en": "Organic vegetables are a bit more expensive but very good.",
+    "s2_hint": "Biologisches Gemüse: adjective ending -es — without an article the adjective shows the gender (das Gemüse).",
     "sent_source": "claude"
   },
   {
@@ -812,8 +916,10 @@
     "en_source": "book",
     "s1_de": "Bei Regen trainieren wir drinnen.",
     "s1_en": "When it rains we train inside.",
+    "s1_hint": "Bei Regen: bei always takes Dativ — bei + weather = when it rains; no article, so no ending is visible.",
     "s2_de": "Drinnen ist es wärmer als draußen.",
     "s2_en": "Inside it's warmer than outside.",
+    "s2_hint": "wärmer als: comparative (warm → wärmer, with Umlaut) + als for than.",
     "sent_source": "claude"
   },
   {
@@ -831,8 +937,10 @@
     "en_source": "book",
     "s1_de": "Im Sommer findet der Kurs draußen im Freien statt.",
     "s1_en": "In summer the course takes place outside in the open air.",
+    "s1_hint": "Im Sommer: in + Dativ for months and seasons (im = in dem). · im Freien: fixed expression for outdoors — in + Dativ, position (im = in dem).",
     "s2_de": "Sport im Freien macht mir mehr Spaß.",
     "s2_en": "Outdoor sport is more fun for me.",
+    "s2_hint": "im Freien: fixed expression for outdoors — in + Dativ, position (im = in dem). · mir: Spaß machen takes Dativ for the person (ich → mir).",
     "sent_source": "claude"
   },
   {
@@ -850,8 +958,10 @@
     "en_source": "book",
     "s1_de": "Nach der Grippe fühlte ich mich noch tagelang kraftlos.",
     "s1_en": "After the flu I felt weak for days.",
+    "s1_hint": "Nach der Grippe: nach + Dativ — after (time) (die Grippe → der Grippe).",
     "s2_de": "Ohne Frühstück bin ich beim Training völlig kraftlos.",
     "s2_en": "Without breakfast I'm completely weak during training.",
+    "s2_hint": "Ohne Frühstück: ohne always takes Akkusativ — usually without an article. · beim Training: bei + Dativ (beim = bei dem) — bei + activity means during.",
     "sent_source": "claude"
   },
   {
@@ -871,6 +981,7 @@
     "s1_en": "My battery is empty again.",
     "s2_de": "Am Morgen ist das Fitnessstudio fast leer.",
     "s2_en": "In the morning the gym is almost empty.",
+    "s2_hint": "Am Morgen: an + Dativ for days and parts of the day (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -888,8 +999,10 @@
     "en_source": "book",
     "s1_de": "Jedes Mitglied bekommt eine persönliche Beratung.",
     "s1_en": "Every member gets a personal consultation.",
+    "s1_hint": "eine persönliche Beratung: adjective ending -e after eine (feminine Akkusativ).",
     "s2_de": "Ich kenne den Trainer persönlich.",
     "s2_en": "I know the trainer personally.",
+    "s2_hint": "den Trainer: Akkusativ masculine (der Trainer → den Trainer) — direct object of kennen.",
     "sent_source": "claude"
   },
   {
@@ -909,6 +1022,7 @@
     "s1_en": "The trial session is even free, the course afterwards inexpensive.",
     "s2_de": "Auf dem Markt bekommt man preiswertes Gemüse aus der Region.",
     "s2_en": "At the market you can get inexpensive vegetables from the region.",
+    "s2_hint": "Auf dem Markt: auf + Dativ — position (wo?); auf for markets and public places. · aus der Region: aus always takes Dativ — aus for origin.",
     "sent_source": "claude"
   },
   {
@@ -926,8 +1040,10 @@
     "en_source": "book",
     "s1_de": "Die Beratung im Studio war sehr professionell.",
     "s1_en": "The consultation at the gym was very professional.",
+    "s1_hint": "im Studio: in + Dativ (im = in dem) — position (wo?), inside a building.",
     "s2_de": "Sie trainiert so gut, dass sie fast professionell wirkt.",
     "s2_en": "She trains so well that she seems almost professional.",
+    "s2_hint": "dass sie fast professionell wirkt: so + adjective, dass = so ... that — verb at the end of the dass clause.",
     "sent_source": "claude"
   },
   {
@@ -945,8 +1061,10 @@
     "en_source": "book",
     "s1_de": "Mit einem Trainer erreicht man seine Ziele wesentlich schneller.",
     "s1_en": "With a trainer you reach your goals considerably faster.",
+    "s1_hint": "Mit einem Trainer: mit always takes Dativ (der Trainer → einem Trainer).",
     "s2_de": "Online geht die Bestellung wesentlich schneller.",
     "s2_en": "Online the order goes considerably faster.",
+    "s2_hint": "wesentlich schneller: comparative (schnell + -er); wesentlich in front makes it stronger.",
     "sent_source": "claude"
   },
   {
@@ -964,8 +1082,10 @@
     "en_source": "book",
     "s1_de": "Zum Glück gibt es ein Fitnessstudio in der Nähe.",
     "s1_en": "Luckily there's a gym nearby.",
+    "s1_hint": "Zum Glück: fixed expression for luckily (zum = zu dem). · in der Nähe: in + Dativ — position (wo?); fixed expression for nearby.",
     "s2_de": "In der Nähe von unserem Haus verkauft ein Bauer Bioprodukte.",
     "s2_en": "Near our house a farmer sells organic products.",
+    "s2_hint": "In der Nähe: in + Dativ — position (wo?); fixed expression for near. · von unserem Haus: von always takes Dativ (das Haus → unserem Haus).",
     "sent_source": "claude"
   },
   {
@@ -983,8 +1103,10 @@
     "en_source": "book",
     "s1_de": "Bewegung ist besonders im Alter wichtig.",
     "s1_en": "Exercise is especially important in old age.",
+    "s1_hint": "im Alter: in + Dativ (im = in dem) — fixed expression for a stage of life (in old age).",
     "s2_de": "Im Alter sollte man auf seine Ernährung achten.",
     "s2_en": "In old age you should pay attention to your diet.",
+    "s2_hint": "Im Alter: in + Dativ (im = in dem) — fixed expression for a stage of life (in old age). · auf seine Ernährung: achten auf + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -1002,8 +1124,10 @@
     "en_source": "book",
     "s1_de": "Die Mitgliedschaft ist diesen Monat im Angebot.",
     "s1_en": "The membership is on offer this month.",
+    "s1_hint": "im Angebot: fixed expression for on special offer — in + Dativ (im = in dem). · diesen Monat: a time expression without a preposition stands in the Akkusativ (der Monat → diesen Monat).",
     "s2_de": "Bioprodukte sind diese Woche im Angebot.",
     "s2_en": "Organic products are on sale this week.",
+    "s2_hint": "im Angebot: fixed expression for on special offer — in + Dativ (im = in dem). · diese Woche: a time expression without a preposition stands in the Akkusativ.",
     "sent_source": "claude"
   }
 ]

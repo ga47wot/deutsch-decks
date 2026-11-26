@@ -8,6 +8,7 @@
     "de": "die Impfung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Impfungen",
     "en": "vaccination",
     "type": "word",
     "topic": "Rund um die Gesundheit",
@@ -16,6 +17,7 @@
     "s1_en": "The vaccination wasn't bad at all.",
     "s2_de": "Für die Reise brauche ich eine Impfung.",
     "s2_en": "For the trip I need a vaccination.",
+    "s2_hint": "Für die Reise: für always takes Akkusativ (feminine die stays die).",
     "sent_source": "claude"
   },
   {
@@ -33,8 +35,10 @@
     "en_source": "book",
     "s1_de": "Der Arzt impft mich gegen Grippe.",
     "s1_en": "The doctor is vaccinating me against flu.",
+    "s1_hint": "gegen Grippe: impfen gegen + Akkusativ (vaccinate against) — gegen always takes Akkusativ; no article here.",
     "s2_de": "Ich habe mich letzte Woche impfen lassen.",
     "s2_en": "I got vaccinated last week.",
+    "s2_hint": "impfen lassen: lassen + infinitive = to have something done; in the Perfekt lassen stays in the infinitive form.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +50,17 @@
     "de": "der Hausarzt",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Hausärzte",
     "en": "family doctor",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Mein Hausarzt hat am Freitag keine Sprechstunde.",
     "s1_en": "My family doctor has no consultation hours on Friday.",
+    "s1_hint": "am Freitag: an + Dativ for days and dates (am = an dem).",
     "s2_de": "Geh mit dem Problem zuerst zum Hausarzt.",
     "s2_en": "Go to your family doctor first with the problem.",
+    "s2_hint": "mit dem Problem: mit always takes Dativ (das Problem → dem Problem). · zum Hausarzt: zu + Dativ (zum = zu dem) — zu for going to a person.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +72,17 @@
     "de": "das Krankenhaus",
     "article": "das",
     "plural": "¨er",
+    "plural_full": "die Krankenhäuser",
     "en": "hospital",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Meine Oma liegt im Krankenhaus.",
     "s1_en": "My grandma is in hospital.",
+    "s1_hint": "im Krankenhaus: in + Dativ (im = in dem) — position (wo?) with liegen: she is a patient there.",
     "s2_de": "Das Krankenhaus ist gleich neben dem Park.",
     "s2_en": "The hospital is right next to the park.",
+    "s2_hint": "neben dem Park: neben + Dativ — position (wo?), no movement (der Park → dem Park).",
     "sent_source": "claude"
   },
   {
@@ -84,6 +94,7 @@
     "de": "die Krankenschwester",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Krankenschwestern",
     "en": "nurse",
     "type": "word",
     "topic": "Rund um die Gesundheit",
@@ -92,6 +103,7 @@
     "s1_en": "The nurse was very friendly.",
     "s2_de": "Meine Cousine arbeitet als Krankenschwester.",
     "s2_en": "My cousin works as a nurse.",
+    "s2_hint": "als Krankenschwester: arbeiten als + job — no article after als.",
     "sent_source": "claude"
   },
   {
@@ -103,14 +115,17 @@
     "de": "der Krankenwagen",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Krankenwagen",
     "en": "ambulance",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Der Krankenwagen war in fünf Minuten da.",
     "s1_en": "The ambulance was there in five minutes.",
+    "s1_hint": "in fünf Minuten: in + Dativ for time — within five minutes.",
     "s2_de": "Bei einem Notfall rufen Sie den Krankenwagen.",
     "s2_en": "In an emergency call the ambulance.",
+    "s2_hint": "Bei einem Notfall: bei always takes Dativ (ein → einem) — here bei = in case of. · den Krankenwagen: Akkusativ masculine (der → den).",
     "sent_source": "claude"
   },
   {
@@ -122,14 +137,17 @@
     "de": "der Mundschutz",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Mundschutze",
     "en": "face mask",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Im Krankenhaus trägt man einen Mundschutz.",
     "s1_en": "In the hospital you wear a face mask.",
+    "s1_hint": "Im Krankenhaus: in + Dativ (im = in dem) — position (wo?), inside. · einen Mundschutz: Akkusativ masculine (der Mundschutz → einen Mundschutz).",
     "s2_de": "Der Zahnarzt trägt immer einen Mundschutz.",
     "s2_en": "The dentist always wears a face mask.",
+    "s2_hint": "einen Mundschutz: Akkusativ masculine (der Mundschutz → einen Mundschutz).",
     "sent_source": "claude"
   },
   {
@@ -141,12 +159,14 @@
     "de": "die Maske",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Masken",
     "en": "(face) mask",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Bitte ziehen Sie im Wartezimmer eine Maske an.",
     "s1_en": "Please put on a mask in the waiting room.",
+    "s1_hint": "im Wartezimmer: in + Dativ (im = in dem) — position (wo?), inside a room. · an: prefix of the separable verb anziehen at the end, not a preposition.",
     "s2_de": "Ich habe meine Maske vergessen.",
     "s2_en": "I forgot my mask.",
     "sent_source": "claude"
@@ -160,14 +180,17 @@
     "de": "der Notfall",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Notfälle",
     "en": "emergency",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Bei einem Notfall rufen Sie die 112.",
     "s1_en": "In an emergency call 112.",
+    "s1_hint": "Bei einem Notfall: bei always takes Dativ (ein → einem) — here bei = in case of.",
     "s2_de": "Das war zum Glück kein Notfall.",
     "s2_en": "Luckily that wasn't an emergency.",
+    "s2_hint": "zum Glück: fixed expression (luckily) — zu + Dativ (zum = zu dem).",
     "sent_source": "claude"
   },
   {
@@ -179,6 +202,7 @@
     "de": "die Operation",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Operationen",
     "en": "surgery",
     "type": "word",
     "topic": "Rund um die Gesundheit",
@@ -187,6 +211,7 @@
     "s1_en": "The surgery took two hours.",
     "s2_de": "Nach der Operation muss er sich ausruhen.",
     "s2_en": "After the surgery he has to rest.",
+    "s2_hint": "Nach der Operation: nach always takes Dativ (die → der) — here nach = after (time). · muss er sich ausruhen: reflexive verb sich ausruhen; infinitive at the end after the modal verb.",
     "sent_source": "claude"
   },
   {
@@ -206,6 +231,7 @@
     "s1_en": "The doctor is operating on my knee tomorrow.",
     "s2_de": "Sie wurde gestern operiert.",
     "s2_en": "She was operated on yesterday.",
+    "s2_hint": "wurde gestern operiert: Passiv in the past — wurde + participle at the end (she was operated on).",
     "sent_source": "claude"
   },
   {
@@ -217,14 +243,17 @@
     "de": "die Praxis",
     "article": "die",
     "plural": "Praxen",
+    "plural_full": "die Praxen",
     "en": "doctor's office",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Die Praxis öffnet um acht Uhr.",
     "s1_en": "The doctor's office opens at eight.",
+    "s1_hint": "um acht Uhr: um + Akkusativ for clock times.",
     "s2_de": "In der Praxis war heute viel los.",
     "s2_en": "There was a lot going on at the doctor's office today.",
+    "s2_hint": "In der Praxis: in + Dativ — position (wo?) (die Praxis → der Praxis).",
     "sent_source": "claude"
   },
   {
@@ -236,14 +265,17 @@
     "de": "der Patient",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Patienten",
     "en": "patient",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Der Patient wartet im Wartezimmer.",
     "s1_en": "The patient is waiting in the waiting room.",
+    "s1_hint": "im Wartezimmer: in + Dativ (im = in dem) — position (wo?), inside a room.",
     "s2_de": "Die Ärztin spricht mit einem Patienten.",
     "s2_en": "The doctor is talking to a patient.",
+    "s2_hint": "mit einem Patienten: sprechen mit + Dativ — mit always takes Dativ; Patient adds -en in every case except Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -255,14 +287,17 @@
     "de": "die Sprechstunde",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Sprechstunden",
     "en": "consultation hours",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Die Sprechstunde ist von neun bis zwölf.",
     "s1_en": "Consultation hours are from nine to twelve.",
+    "s1_hint": "von neun bis zwölf: von … bis for a time span (from … to) — clock times without an article.",
     "s2_de": "Kommen Sie bitte in die Sprechstunde am Montag.",
     "s2_en": "Please come to the consultation on Monday.",
+    "s2_hint": "in die Sprechstunde: in + Akkusativ — movement to a place (wohin?) with kommen. · am Montag: an + Dativ for days and dates (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -274,6 +309,7 @@
     "de": "die Untersuchung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Untersuchungen",
     "en": "examination",
     "type": "word",
     "topic": "Rund um die Gesundheit",
@@ -282,6 +318,7 @@
     "s1_en": "The examination only takes ten minutes.",
     "s2_de": "Morgen habe ich eine Untersuchung beim Hausarzt.",
     "s2_en": "Tomorrow I have an examination at my family doctor's.",
+    "s2_hint": "beim Hausarzt: bei + Dativ (beim = bei dem) — bei for being at a person's practice or home.",
     "sent_source": "claude"
   },
   {
@@ -299,8 +336,10 @@
     "en_source": "book",
     "s1_de": "Die Ärztin untersucht den Patienten.",
     "s1_en": "The doctor is examining the patient.",
+    "s1_hint": "den Patienten: Akkusativ masculine (der Patient → den Patienten) — Patient adds -en in every case except Nominativ.",
     "s2_de": "Der Arzt hat mein Bein untersucht.",
     "s2_en": "The doctor examined my leg.",
+    "s2_hint": "untersucht: participle without ge- — the prefix unter- is not separable in untersuchen.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +351,17 @@
     "de": "der Vorschlag",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Vorschläge",
     "en": "suggestion / proposal",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Ich habe einen Vorschlag: Geh zum Arzt!",
     "s1_en": "I have a suggestion: go to the doctor!",
+    "s1_hint": "einen Vorschlag: Akkusativ masculine (der Vorschlag → einen Vorschlag). · zum Arzt: zu + Dativ (zum = zu dem) — zu for going to a person.",
     "s2_de": "Das ist ein guter Vorschlag.",
     "s2_en": "That's a good suggestion.",
+    "s2_hint": "ein guter Vorschlag: adjective ending -er after ein — masculine Nominativ (after sein).",
     "sent_source": "claude"
   },
   {
@@ -331,14 +373,17 @@
     "de": "das Wartezimmer",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Wartezimmer",
     "en": "waiting room",
     "type": "word",
     "topic": "Rund um die Gesundheit",
     "en_source": "book",
     "s1_de": "Im Wartezimmer sitzen viele Patienten.",
     "s1_en": "Many patients are sitting in the waiting room.",
+    "s1_hint": "Im Wartezimmer: in + Dativ (im = in dem) — position (wo?) with sitzen, inside a room.",
     "s2_de": "Bitte warten Sie im Wartezimmer.",
     "s2_en": "Please wait in the waiting room.",
+    "s2_hint": "im Wartezimmer: in + Dativ (im = in dem) — position (wo?), inside a room.",
     "sent_source": "claude"
   },
   {
@@ -356,8 +401,10 @@
     "en_source": "book",
     "s1_de": "Ich warte schon eine Stunde beim Arzt.",
     "s1_en": "I've been waiting at the doctor's for an hour.",
+    "s1_hint": "beim Arzt: bei + Dativ (beim = bei dem) — bei for being at a person's practice or home.",
     "s2_de": "Wir müssen auf die Ergebnisse warten.",
     "s2_en": "We have to wait for the results.",
+    "s2_hint": "auf die Ergebnisse: warten auf + Akkusativ is a fixed pair (not für).",
     "sent_source": "claude"
   },
   {
@@ -375,8 +422,10 @@
     "en_source": "book",
     "s1_de": "Die Praxis ruft Sie am Nachmittag zurück.",
     "s1_en": "The doctor's office will call you back in the afternoon.",
+    "s1_hint": "am Nachmittag: an + Dativ for parts of the day (am = an dem). · zurück: prefix of the separable verb zurückrufen — it goes to the end.",
     "s2_de": "Kannst du mich bitte zurückrufen?",
     "s2_en": "Can you call me back, please?",
+    "s2_hint": "Kannst du mich bitte zurückrufen: zurückrufen takes Akkusativ (ich → mich); after the modal verb it stands at the end as one word.",
     "sent_source": "claude"
   },
   {
@@ -394,8 +443,10 @@
     "en_source": "book",
     "s1_de": "Nach der Arbeit ruhe ich mich aus.",
     "s1_en": "After work I take a rest.",
+    "s1_hint": "Nach der Arbeit: nach always takes Dativ (die → der) — here nach = after (time). · ruhe ich mich aus: reflexive, separable verb sich ausruhen — aus is the prefix, not a preposition.",
     "s2_de": "Du bist krank, du solltest dich ausruhen.",
     "s2_en": "You're ill, you should rest.",
+    "s2_hint": "solltest dich ausruhen: reflexive verb sich ausruhen (du → dich); solltest gives advice, infinitive at the end.",
     "sent_source": "claude"
   },
   {
@@ -413,8 +464,10 @@
     "en_source": "book",
     "s1_de": "Ich bedanke mich bei der Krankenschwester.",
     "s1_en": "I'm thanking the nurse.",
+    "s1_hint": "bei der Krankenschwester: sich bedanken bei + Dativ (the person you thank) is a fixed pair — die → der.",
     "s2_de": "Er hat sich für die Hilfe bedankt.",
     "s2_en": "He said thank you for the help.",
+    "s2_hint": "für die Hilfe: sich bedanken für + Akkusativ (the thing you say thanks for) is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +485,10 @@
     "en_source": "book",
     "s1_de": "Sie beschwert sich über die lange Wartezeit.",
     "s1_en": "She's complaining about the long wait.",
+    "s1_hint": "über die lange Wartezeit: sich beschweren über + Akkusativ (to complain about) is a fixed pair.",
     "s2_de": "Ich möchte mich beim Chef beschweren.",
     "s2_en": "I'd like to complain to the boss.",
+    "s2_hint": "beim Chef: sich beschweren bei + Dativ (the person you complain to) is a fixed pair — beim = bei dem.",
     "sent_source": "claude"
   },
   {
@@ -451,8 +506,10 @@
     "en_source": "book",
     "s1_de": "Erinnerst du dich an deinen ersten Schultag?",
     "s1_en": "Do you remember your first day of school?",
+    "s1_hint": "an deinen ersten Schultag: sich erinnern an + Akkusativ is a fixed pair (der Schultag → deinen ersten Schultag).",
     "s2_de": "Ich kann mich nicht an den Namen erinnern.",
     "s2_en": "I can't remember the name.",
+    "s2_hint": "an den Namen: sich erinnern an + Akkusativ is a fixed pair (der Name → den Namen).",
     "sent_source": "claude"
   },
   {
@@ -470,8 +527,10 @@
     "en_source": "book",
     "s1_de": "Ich freue mich auf den Urlaub.",
     "s1_en": "I'm looking forward to the holiday.",
+    "s1_hint": "auf den Urlaub: sich freuen auf + Akkusativ = to look forward to (fixed pair; der Urlaub → den Urlaub).",
     "s2_de": "Die Kinder freuen sich auf Weihnachten.",
     "s2_en": "The children are looking forward to Christmas.",
+    "s2_hint": "auf Weihnachten: sich freuen auf + Akkusativ = to look forward to something still to come (fixed pair).",
     "sent_source": "claude"
   },
   {
@@ -489,8 +548,10 @@
     "en_source": "book",
     "s1_de": "Sie freut sich über das Geschenk.",
     "s1_en": "She's happy about the gift.",
+    "s1_hint": "über das Geschenk: sich freuen über + Akkusativ = to be happy about something you have or got (fixed pair).",
     "s2_de": "Wir haben uns über deinen Besuch gefreut.",
     "s2_en": "We were happy about your visit.",
+    "s2_hint": "über deinen Besuch: sich freuen über + Akkusativ is a fixed pair (der Besuch → deinen Besuch).",
     "sent_source": "claude"
   },
   {
@@ -508,8 +569,10 @@
     "en_source": "book",
     "s1_de": "Ich fühle mich heute nicht gut.",
     "s1_en": "I don't feel well today.",
+    "s1_hint": "fühle mich: reflexive verb sich fühlen (ich → mich).",
     "s2_de": "Nach dem Urlaub fühlt er sich viel besser.",
     "s2_en": "After the holiday he feels much better.",
+    "s2_hint": "Nach dem Urlaub: nach always takes Dativ (der Urlaub → dem Urlaub) — here nach = after (time). · fühlt er sich viel besser: reflexive verb sich fühlen; besser is the comparative of gut.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +590,10 @@
     "en_source": "book",
     "s1_de": "Ich interessiere mich für Medizin.",
     "s1_en": "I'm interested in medicine.",
+    "s1_hint": "für Medizin: sich interessieren für + Akkusativ is a fixed pair.",
     "s2_de": "Interessierst du dich für Fußball?",
     "s2_en": "Are you interested in football?",
+    "s2_hint": "für Fußball: sich interessieren für + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -546,8 +611,10 @@
     "en_source": "book",
     "s1_de": "Sie kümmert sich um ihre kranke Mutter.",
     "s1_en": "She's looking after her ill mother.",
+    "s1_hint": "um ihre kranke Mutter: sich kümmern um + Akkusativ is a fixed pair — um always takes Akkusativ.",
     "s2_de": "Wer kümmert sich um die Katze?",
     "s2_en": "Who's taking care of the cat?",
+    "s2_hint": "um die Katze: sich kümmern um + Akkusativ is a fixed pair — um always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +632,10 @@
     "en_source": "book",
     "s1_de": "Ich unterhalte mich gern mit meiner Nachbarin.",
     "s1_en": "I like chatting with my neighbour.",
+    "s1_hint": "mit meiner Nachbarin: sich unterhalten mit + Dativ (the person you talk to) — meine Nachbarin → meiner Nachbarin.",
     "s2_de": "Wir haben uns über Gesundheit unterhalten.",
     "s2_en": "We talked about health.",
+    "s2_hint": "über Gesundheit: sich unterhalten über + Akkusativ (the topic) is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +653,10 @@
     "en_source": "book",
     "s1_de": "Die Praxis ist bis 18 Uhr offen.",
     "s1_en": "The doctor's office is open until 6 p.m.",
+    "s1_hint": "bis 18 Uhr: bis for a time limit (until) — bis takes Akkusativ and is used here without an article.",
     "s2_de": "Sie müssen bis morgen warten.",
     "s2_en": "You have to wait until tomorrow.",
+    "s2_hint": "bis morgen: bis for a time limit (until) — used without an article.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +674,10 @@
     "en_source": "book",
     "s1_de": "Das Medikament ist für meinen Vater.",
     "s1_en": "The medicine is for my father.",
+    "s1_hint": "für meinen Vater: für always takes Akkusativ (der Vater → meinen Vater).",
     "s2_de": "Viel Wasser trinken ist gut für die Gesundheit.",
     "s2_en": "Drinking a lot of water is good for your health.",
+    "s2_hint": "für die Gesundheit: gut für + Akkusativ (good for) — für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +695,10 @@
     "en_source": "book",
     "s1_de": "Wir gehen durch den Park zum Krankenhaus.",
     "s1_en": "We're walking through the park to the hospital.",
+    "s1_hint": "durch den Park: durch always takes Akkusativ (der Park → den Park) — through a place. · zum Krankenhaus: zu + Dativ (zum = zu dem) — zu for the place you are heading to.",
     "s2_de": "Der Krankenwagen fährt durch die Stadt.",
     "s2_en": "The ambulance is driving through the city.",
+    "s2_hint": "durch die Stadt: durch always takes Akkusativ — through a place (feminine die stays die).",
     "sent_source": "claude"
   },
   {
@@ -641,8 +716,10 @@
     "en_source": "book",
     "s1_de": "Der Arzt gibt mir etwas gegen die Schmerzen.",
     "s1_en": "The doctor gives me something for the pain.",
+    "s1_hint": "gegen die Schmerzen: gegen always takes Akkusativ — etwas gegen = something (medicine) for the pain.",
     "s2_de": "Gegen wen spielt ihr am Samstag?",
     "s2_en": "Who are you playing against on Saturday?",
+    "s2_hint": "Gegen wen: gegen always takes Akkusativ, so the question word is wen (not wer or wem). · am Samstag: an + Dativ for days and dates (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -660,8 +737,10 @@
     "en_source": "book",
     "s1_de": "Ich trinke Kaffee ohne Zucker.",
     "s1_en": "I drink coffee without sugar.",
+    "s1_hint": "ohne Zucker: ohne always takes Akkusativ — often used without an article.",
     "s2_de": "Ohne Termin müssen Sie lange warten.",
     "s2_en": "Without an appointment you have to wait a long time.",
+    "s2_hint": "Ohne Termin: ohne always takes Akkusativ — often used without an article.",
     "sent_source": "claude"
   },
   {
@@ -679,8 +758,10 @@
     "en_source": "book",
     "s1_de": "Wir joggen um den See.",
     "s1_en": "We jog around the lake.",
+    "s1_hint": "um den See: um + Akkusativ — around a place (der See → den See).",
     "s2_de": "Um das Krankenhaus gibt es einen Garten.",
     "s2_en": "There's a garden around the hospital.",
+    "s2_hint": "Um das Krankenhaus: um + Akkusativ — around a place (neuter das stays das). · einen Garten: es gibt takes Akkusativ (der Garten → einen Garten).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +779,10 @@
     "en_source": "book",
     "s1_de": "Die Sprechstunde beginnt um neun Uhr.",
     "s1_en": "The consultation starts at nine o'clock.",
+    "s1_hint": "um neun Uhr: um + Akkusativ for clock times.",
     "s2_de": "Ich musste den Termin um zwei Tage verschieben.",
     "s2_en": "I had to move the appointment by two days.",
+    "s2_hint": "um zwei Tage: um + Akkusativ — here um says by how much (moved by two days). · den Termin: Akkusativ masculine (der Termin → den Termin).",
     "sent_source": "claude"
   }
 ]

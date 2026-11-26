@@ -8,14 +8,17 @@
     "de": "der Ablauf",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Abläufe",
     "en": "procedure",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Mein Ablauf am Morgen ist jeden Tag gleich.",
     "s1_en": "My morning routine is the same every day.",
+    "s1_hint": "am Morgen: an + Dativ (am = an dem) — am for parts of the day. · jeden Tag: Akkusativ for time expressions without a preposition (der Tag → jeden Tag).",
     "s2_de": "Der Ablauf der Prüfung wird vorher erklärt.",
     "s2_en": "The procedure of the exam is explained beforehand.",
+    "s2_hint": "der Prüfung: Genitiv feminine (die Prüfung → der Prüfung) — the procedure of the exam.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Alltag",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "daily life",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Im Alltag bleibt kaum Zeit für Sport.",
     "s1_en": "In daily life there's hardly time for sport.",
+    "s1_hint": "Im Alltag: in + Dativ (im = in dem) — position (wo?), no movement. · für Sport: für always takes Akkusativ — Zeit für = time for.",
     "s2_de": "Podcasts gehören mittlerweile zu meinem Alltag.",
     "s2_en": "Podcasts are by now part of my daily life.",
+    "s2_hint": "zu meinem Alltag: gehören zu + Dativ is a fixed pair = to be part of (mein Alltag → meinem Alltag).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Anzug",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Anzüge",
     "en": "suit",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Für Meetings mit Kunden ziehe ich einen Anzug an.",
     "s1_en": "For meetings with customers I put on a suit.",
+    "s1_hint": "Für Meetings: für always takes Akkusativ. · mit Kunden: mit always takes Dativ (Dativ plural, no article).",
     "s2_de": "Der Anzug muss vor der Hochzeit noch geändert werden.",
     "s2_en": "The suit still has to be altered before the wedding.",
+    "s2_hint": "vor der Hochzeit: vor + Dativ — vor for time = before (die Hochzeit → der Hochzeit). · geändert werden: Passiv with a modal (muss) — Partizip II + werden at the end.",
     "sent_source": "claude"
   },
   {
@@ -65,12 +74,14 @@
     "de": "die Badewanne",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Badewannen",
     "en": "bathtub",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Abends entspanne ich mich gern in der Badewanne.",
     "s1_en": "In the evening I like relaxing in the bathtub.",
+    "s1_hint": "in der Badewanne: in + Dativ — position (wo?), no movement (die Badewanne → der Badewanne).",
     "s2_de": "Unsere Wohnung hat leider nur eine Dusche, keine Badewanne.",
     "s2_en": "Unfortunately our apartment only has a shower, no bathtub.",
     "sent_source": "claude"
@@ -84,12 +95,14 @@
     "de": "die Dusche",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Duschen",
     "en": "shower",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Als Erstes gehe ich morgens unter die Dusche.",
     "s1_en": "First thing in the morning I get in the shower.",
+    "s1_hint": "unter die Dusche: unter + Akkusativ — movement to a place (wohin?) with gehen (unter der Dusche = standing under it).",
     "s2_de": "Die Dusche war mal wieder eiskalt.",
     "s2_en": "The shower was ice-cold yet again.",
     "sent_source": "claude"
@@ -103,14 +116,17 @@
     "de": "die Kantine",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Kantinen",
     "en": "cafeteria",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Mittags essen wir meistens in der Kantine.",
     "s1_en": "At lunchtime we usually eat in the cafeteria.",
+    "s1_hint": "in der Kantine: in + Dativ — position (wo?), inside a room; no movement (die Kantine → der Kantine).",
     "s2_de": "Das Essen in der Kantine ist günstig, aber nicht besonders gut.",
     "s2_en": "The food in the cafeteria is cheap but not particularly good.",
+    "s2_hint": "in der Kantine: in + Dativ — position (wo?), inside a room; no movement (die Kantine → der Kantine).",
     "sent_source": "claude"
   },
   {
@@ -122,14 +138,17 @@
     "de": "das Make-up",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Make-ups",
     "en": "make-up",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Sie trägt im Alltag kaum Make-up.",
     "s1_en": "She hardly wears make-up in everyday life.",
+    "s1_hint": "im Alltag: in + Dativ (im = in dem) — position (wo?), no movement.",
     "s2_de": "Vor der Arbeit braucht sie zehn Minuten für ihr Make-up.",
     "s2_en": "Before work she needs ten minutes for her make-up.",
+    "s2_hint": "Vor der Arbeit: vor + Dativ — vor for time = before (die Arbeit → der Arbeit). · für ihr Make-up: für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +160,17 @@
     "de": "die Morgengymnastik",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Morgengymnastiken",
     "en": "exercises in the morning",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Mit Morgengymnastik startet er besser in den Tag.",
     "s1_en": "With morning exercises he starts the day better.",
+    "s1_hint": "Mit Morgengymnastik: mit always takes Dativ (no article, so you cannot see the case). · in den Tag: in + Akkusativ — direction (wohin?): to start into the day (der → den).",
     "s2_de": "Meine Oma macht seit vierzig Jahren Morgengymnastik.",
     "s2_en": "My grandma has been doing morning exercises for forty years.",
+    "s2_hint": "seit vierzig Jahren: seit + Dativ — started in the past and still going on, so the verb is in the present (Dativ plural: Jahren).",
     "sent_source": "claude"
   },
   {
@@ -160,6 +182,7 @@
     "de": "die Toilette",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Toiletten",
     "en": "toilet",
     "type": "word",
     "topic": "Nomen",
@@ -168,6 +191,7 @@
     "s1_en": "Excuse me, where is the toilet here?",
     "s2_de": "Die Toilette im Zug war leider besetzt.",
     "s2_en": "Unfortunately the toilet on the train was occupied.",
+    "s2_hint": "im Zug: in + Dativ (im = in dem) — position (wo?), inside the train.",
     "sent_source": "claude"
   },
   {
@@ -179,12 +203,14 @@
     "de": "das Klo [ugs.]",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Klos",
     "en": "toilet [colloquial German]",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Ich muss kurz aufs Klo.",
     "s1_en": "I have to go to the loo quickly.",
+    "s1_hint": "aufs Klo: auf + Akkusativ (aufs = auf das) — movement to a place (wohin?); the verb gehen is left out after muss.",
     "s2_de": "Das Klo ist schon wieder kaputt.",
     "s2_en": "The loo is broken again.",
     "sent_source": "claude"
@@ -198,14 +224,17 @@
     "de": "der Podcast",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Podcasts",
     "en": "podcast",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Beim Frühstück höre ich immer einen Podcast.",
     "s1_en": "At breakfast I always listen to a podcast.",
+    "s1_hint": "Beim Frühstück: bei + Dativ (beim = bei dem) — bei = during a meal or activity (at breakfast).",
     "s2_de": "Sein Podcast über den Alltag in Deutschland ist sehr beliebt.",
     "s2_en": "His podcast about everyday life in Germany is very popular.",
+    "s2_hint": "über den Alltag: über + Akkusativ — über = about a topic (der Alltag → den Alltag). · in Deutschland: in for being in a country (wo?) — nach Deutschland = going there.",
     "sent_source": "claude"
   },
   {
@@ -217,14 +246,17 @@
     "de": "die Reihenfolge",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Reihenfolgen",
     "en": "sequence",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Reihenfolge am Morgen ist bei mir immer gleich.",
     "s1_en": "The sequence in the morning is always the same for me.",
+    "s1_hint": "am Morgen: an + Dativ (am = an dem) — am for parts of the day. · bei mir: bei always takes Dativ (ich → mir) — bei mir = in my case / at my place.",
     "s2_de": "In welcher Reihenfolge machst du deine Aufgaben?",
     "s2_en": "In what order do you do your tasks?",
+    "s2_hint": "In welcher Reihenfolge: in + Dativ (die Reihenfolge → welcher Reihenfolge) — no movement.",
     "sent_source": "claude"
   },
   {
@@ -242,8 +274,10 @@
     "en_source": "book",
     "s1_de": "Ich muss den Bericht bis zwölf abgeben.",
     "s1_en": "I have to hand in the report by twelve.",
+    "s1_hint": "bis zwölf: bis + Akkusativ = until / by (a deadline) — no article with clock times.",
     "s2_de": "Vergiss nicht, den Schlüssel beim Nachbarn abzugeben.",
     "s2_en": "Don't forget to hand in the key at the neighbour's.",
+    "s2_hint": "beim Nachbarn: bei + Dativ (beim = bei dem) — bei for at a person's place. · abzugeben: Infinitiv mit zu — zu goes between prefix and verb (ab-zu-geben).",
     "sent_source": "claude"
   },
   {
@@ -261,8 +295,10 @@
     "en_source": "book",
     "s1_de": "Manchmal vergesse ich, die Haustür abzuschließen.",
     "s1_en": "Sometimes I forget to lock the front door.",
+    "s1_hint": "abzuschließen: Infinitiv mit zu — with a separable verb, zu goes between prefix and verb (ab-zu-schließen).",
     "s2_de": "Hast du das Büro abgeschlossen, bevor du gegangen bist?",
     "s2_en": "Did you lock the office before you left?",
+    "s2_hint": "bevor du gegangen bist: verb at the end of the bevor clause — Perfekt with sein, bist comes last.",
     "sent_source": "claude"
   },
   {
@@ -280,8 +316,10 @@
     "en_source": "book",
     "s1_de": "Nach dem Duschen ziehe ich mich schnell an.",
     "s1_en": "After showering I get dressed quickly.",
+    "s1_hint": "Nach dem Duschen: nach always takes Dativ — nach = after (time); das Duschen is a verb used as a noun. · an: prefix of sich anziehen, not the preposition an.",
     "s2_de": "Für das Meeting ziehe ich einen Anzug an.",
     "s2_en": "For the meeting I put on a suit.",
+    "s2_hint": "Für das Meeting: für always takes Akkusativ. · einen Anzug an: Akkusativ masculine (der Anzug → einen Anzug); an is the prefix of the separable verb anziehen.",
     "sent_source": "claude"
   },
   {
@@ -299,8 +337,10 @@
     "en_source": "book",
     "s1_de": "Nach der Arbeit ziehe ich den Anzug sofort wieder aus.",
     "s1_en": "After work I take the suit off again immediately.",
+    "s1_hint": "Nach der Arbeit: nach always takes Dativ — nach = after (time). · aus: prefix of the separable verb ausziehen at the end — not the preposition aus.",
     "s2_de": "Zieh bitte die Schuhe aus, bevor du reinkommst.",
     "s2_en": "Please take your shoes off before you come in.",
+    "s2_hint": "Schuhe aus: aus is the prefix of the separable verb ausziehen (Imperativ: Zieh … aus) — not the preposition aus.",
     "sent_source": "claude"
   },
   {
@@ -318,8 +358,10 @@
     "en_source": "book",
     "s1_de": "Vor dem Sport ziehe ich mich schnell um.",
     "s1_en": "Before sport I quickly change clothes.",
+    "s1_hint": "Vor dem Sport: vor + Dativ — vor for time = before. · um: prefix of the separable verb sich umziehen at the end — not the preposition um.",
     "s2_de": "Er hat sich für das Abendessen umgezogen.",
     "s2_en": "He changed clothes for dinner.",
+    "s2_hint": "für das Abendessen: für always takes Akkusativ. · hat sich: sich umziehen (change clothes) forms the Perfekt with haben; umziehen = move house takes sein.",
     "sent_source": "claude"
   },
   {
@@ -337,8 +379,10 @@
     "en_source": "book",
     "s1_de": "Was hast du morgen beim Vorstellungsgespräch an?",
     "s1_en": "What are you wearing at the job interview tomorrow?",
+    "s1_hint": "beim Vorstellungsgespräch: bei + Dativ (beim = bei dem) — bei for an event or occasion. · an: prefix of the separable verb anhaben — not the preposition an.",
     "s2_de": "Er hatte gestern einen schicken Anzug an.",
     "s2_en": "He was wearing a smart suit yesterday.",
+    "s2_hint": "einen schicken Anzug an: Akkusativ masculine — adjective ending -en; an is the prefix of the separable verb anhaben.",
     "sent_source": "claude"
   },
   {
@@ -356,8 +400,10 @@
     "en_source": "book",
     "s1_de": "Im Büro trägt sie meistens Jeans und Pullover.",
     "s1_en": "At the office she mostly wears jeans and a jumper.",
+    "s1_hint": "Im Büro: in + Dativ (im = in dem) — position (wo?), inside a room; no movement.",
     "s2_de": "Normalerweise trage ich keine Uhr.",
     "s2_en": "Normally I don't wear a watch.",
+    "s2_hint": "Normalerweise trage ich: verb in position 2 — the adverb is first, so the subject comes after the verb.",
     "sent_source": "claude"
   },
   {
@@ -375,6 +421,7 @@
     "en_source": "book",
     "s1_de": "Sonntags bade ich lieber, statt zu duschen.",
     "s1_en": "On Sundays I prefer bathing to showering.",
+    "s1_hint": "statt zu duschen: statt … zu + infinitive = instead of doing something — here statt is not a preposition with Genitiv.",
     "s2_de": "Die Kinder haben gestern Abend lange gebadet.",
     "s2_en": "The children bathed for a long time yesterday evening.",
     "sent_source": "claude"
@@ -394,8 +441,10 @@
     "en_source": "book",
     "s1_de": "Ich habe erst im Büro bemerkt, dass meine Socken verschieden sind.",
     "s1_en": "I only noticed at the office that my socks are different.",
+    "s1_hint": "im Büro: in + Dativ (im = in dem) — position (wo?), no movement. · dass meine Socken verschieden sind: verb at the end of the dass clause.",
     "s2_de": "Hast du bemerkt, dass er sich rasiert hat?",
     "s2_en": "Did you notice that he shaved?",
+    "s2_hint": "dass er sich rasiert hat: verb at the end of the dass clause — in the Perfekt, hat comes last.",
     "sent_source": "claude"
   },
   {
@@ -415,6 +464,7 @@
     "s1_en": "I always shower cold in the morning.",
     "s2_de": "Nach dem Sport duschen wir im Studio.",
     "s2_en": "After sport we shower at the gym.",
+    "s2_hint": "Nach dem Sport: nach always takes Dativ — nach = after (time). · im Studio: in + Dativ (im = in dem) — position (wo?), no movement.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +482,10 @@
     "en_source": "book",
     "s1_de": "Ich gehe jeden Morgen um halb acht los.",
     "s1_en": "I set off at half past seven every morning.",
+    "s1_hint": "um halb acht: um + Akkusativ for clock times. · jeden Morgen: Akkusativ for time expressions without a preposition (der Morgen → jeden Morgen).",
     "s2_de": "Wir sollten langsam losgehen, sonst verpassen wir den Bus.",
     "s2_en": "We should slowly get going, otherwise we'll miss the bus.",
+    "s2_hint": "sonst verpassen wir den Bus: sonst is in position 1, so the verb comes before the subject; den Bus is Akkusativ masculine.",
     "sent_source": "claude"
   },
   {
@@ -451,8 +503,10 @@
     "en_source": "book",
     "s1_de": "Es nervt mich, wenn das Bad morgens besetzt ist.",
     "s1_en": "It annoys me when the bathroom is occupied in the morning.",
+    "s1_hint": "wenn das Bad morgens besetzt ist: verb at the end of the wenn clause.",
     "s2_de": "Der ewige Stau auf dem Weg zur Arbeit nervt total.",
     "s2_en": "The eternal traffic jam on the way to work is totally annoying.",
+    "s2_hint": "auf dem Weg: auf + Dativ — position (wo?); auf dem Weg = on the way. · zur Arbeit: zu + Dativ (zur = zu der) — zu for going to an activity or institution.",
     "sent_source": "claude"
   },
   {
@@ -470,8 +524,10 @@
     "en_source": "book",
     "s1_de": "Er rasiert sich jeden zweiten Tag.",
     "s1_en": "He shaves every other day.",
+    "s1_hint": "jeden zweiten Tag: Akkusativ for time expressions without a preposition (der Tag → jeden zweiten Tag).",
     "s2_de": "Vor dem Vorstellungsgespräch hat er sich rasiert.",
     "s2_en": "Before the job interview he shaved.",
+    "s2_hint": "Vor dem Vorstellungsgespräch: vor + Dativ — vor for time = before (das Gespräch → dem Gespräch).",
     "sent_source": "claude"
   },
   {
@@ -489,8 +545,10 @@
     "en_source": "book",
     "s1_de": "Ich musste zum Bus rennen, weil ich verschlafen hatte.",
     "s1_en": "I had to run for the bus because I had overslept.",
+    "s1_hint": "zum Bus: zu + Dativ (zum = zu dem) — zu for the place you head for. · weil ich verschlafen hatte: verb at the end of the weil clause (hatte comes last).",
     "s2_de": "Jeden Morgen rennt er die Treppe runter.",
     "s2_en": "Every morning he runs down the stairs.",
+    "s2_hint": "Jeden Morgen: Akkusativ for time expressions without a preposition (der Morgen → jeden Morgen).",
     "sent_source": "claude"
   },
   {
@@ -508,8 +566,10 @@
     "en_source": "book",
     "s1_de": "Sie schminkt sich nur für besondere Anlässe.",
     "s1_en": "She only puts on make-up for special occasions.",
+    "s1_hint": "für besondere Anlässe: für always takes Akkusativ.",
     "s2_de": "Im Zug schminken finde ich schwierig.",
     "s2_en": "I find putting on make-up on the train difficult.",
+    "s2_hint": "Im Zug: in + Dativ (im = in dem) — position (wo?), inside the train.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +587,10 @@
     "en_source": "book",
     "s1_de": "In der Kantine unterhalte ich mich gern mit den Kollegen.",
     "s1_en": "In the cafeteria I like talking to my colleagues.",
+    "s1_hint": "In der Kantine: in + Dativ — position (wo?), no movement. · mit den Kollegen: sich unterhalten mit + Dativ is a fixed pair (Dativ plural: den Kollegen).",
     "s2_de": "Wir haben uns beim Frühstück über den Tag unterhalten.",
     "s2_en": "We talked about the day at breakfast.",
+    "s2_hint": "beim Frühstück: bei + Dativ (beim = bei dem) — bei = during a meal. · über den Tag: sich unterhalten über + Akkusativ is a fixed pair = talk about (der → den).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +608,10 @@
     "en_source": "book",
     "s1_de": "Bevor ich losgehe, trinke ich einen Kaffee.",
     "s1_en": "Before I set off, I drink a coffee.",
+    "s1_hint": "Bevor ich losgehe: verb at the end of the bevor clause (separable verb in one piece); the main clause then starts with its verb (trinke).",
     "s2_de": "Zieh dich um, bevor die Gäste kommen.",
     "s2_en": "Change your clothes before the guests arrive.",
+    "s2_hint": "Zieh dich um: Imperativ of sich umziehen — um is the separable prefix here, not the preposition um.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +629,10 @@
     "en_source": "book",
     "s1_de": "Während ich dusche, läuft ein Podcast.",
     "s1_en": "While I shower, a podcast is playing.",
+    "s1_hint": "Während ich dusche: während as a conjunction (while) — verb at the end; the main clause then starts with its verb (läuft).",
     "s2_de": "Während des Frühstücks lese ich die Nachrichten.",
     "s2_en": "During breakfast I read the news.",
+    "s2_hint": "Während des Frühstücks: während as a preposition (during) + Genitiv (das Frühstück → des Frühstücks).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +650,10 @@
     "en_source": "book",
     "s1_de": "Am Anfang des Tages plane ich meine Aufgaben.",
     "s1_en": "At the beginning of the day I plan my tasks.",
+    "s1_hint": "Am Anfang: an + Dativ (am = an dem) — fixed expression for at the beginning. · des Tages: Genitiv masculine (der Tag → des Tages).",
     "s2_de": "Am Anfang war der neue Ablauf ungewohnt.",
     "s2_en": "At the beginning the new routine was unfamiliar.",
+    "s2_hint": "Am Anfang: an + Dativ (am = an dem) — fixed expression for at the beginning.",
     "sent_source": "claude"
   },
   {
@@ -603,6 +671,7 @@
     "en_source": "book",
     "s1_de": "Zunächst dusche ich, dann frühstücke ich.",
     "s1_en": "First I shower, then I have breakfast.",
+    "s1_hint": "Zunächst dusche ich: verb in position 2 — the adverb is first, so the subject comes after the verb (also dann frühstücke ich).",
     "s2_de": "Zuerst die Arbeit, dann das Vergnügen.",
     "s2_en": "First work, then pleasure.",
     "sent_source": "claude"
@@ -622,8 +691,10 @@
     "en_source": "book",
     "s1_de": "Als Erstes mache ich morgens das Fenster auf.",
     "s1_en": "First of all I open the window in the morning.",
+    "s1_hint": "auf: prefix of the separable verb aufmachen at the end — not the preposition auf.",
     "s2_de": "Als Erstes checke ich leider immer mein Handy.",
     "s2_en": "First of all I unfortunately always check my phone.",
+    "s2_hint": "Als Erstes checke ich: verb in position 2 — Als Erstes is first, so the subject comes after the verb.",
     "sent_source": "claude"
   },
   {
@@ -641,6 +712,7 @@
     "en_source": "book",
     "s1_de": "Ich stehe auf, dann mache ich Morgengymnastik.",
     "s1_en": "I get up, then I do morning exercises.",
+    "s1_hint": "stehe auf: separable verb aufstehen — auf is the prefix here, not a preposition.",
     "s2_de": "Erst duschen, dann anziehen - das ist meine Reihenfolge.",
     "s2_en": "First shower, then get dressed - that's my sequence.",
     "sent_source": "claude"
@@ -660,8 +732,10 @@
     "en_source": "book",
     "s1_de": "Ich frühstücke, danach putze ich mir die Zähne.",
     "s1_en": "I have breakfast, afterwards I brush my teeth.",
+    "s1_hint": "putze ich mir die Zähne: with parts of the body German uses a Dativ pronoun (mir) + article (die Zähne), not meine.",
     "s2_de": "Danach gehe ich sofort los.",
     "s2_en": "Afterwards I set off immediately.",
+    "s2_hint": "Danach gehe ich: verb in position 2 — Danach is first, so the subject comes after the verb.",
     "sent_source": "claude"
   },
   {
@@ -681,6 +755,7 @@
     "s1_en": "We had a meeting, subsequently lunch break.",
     "s2_de": "Anschließend habe ich mich mit einer Kollegin unterhalten.",
     "s2_en": "Subsequently I talked to a colleague.",
+    "s2_hint": "mit einer Kollegin: sich unterhalten mit + Dativ is a fixed pair (eine Kollegin → einer Kollegin).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +773,10 @@
     "en_source": "book",
     "s1_de": "Im Anschluss an das Meeting gehen wir in die Kantine.",
     "s1_en": "Following the meeting we go to the cafeteria.",
+    "s1_hint": "Im Anschluss an das Meeting: im Anschluss an + Akkusativ is a fixed expression (im = in dem). · in die Kantine: in + Akkusativ — movement into a place (wohin?).",
     "s2_de": "Im Anschluss an die Dusche rasiere ich mich.",
     "s2_en": "Following the shower I shave.",
+    "s2_hint": "Im Anschluss an die Dusche: im Anschluss an + Akkusativ is a fixed expression (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -717,8 +794,10 @@
     "en_source": "book",
     "s1_de": "Als Nächstes steht das Teammeeting an.",
     "s1_en": "Next up is the team meeting.",
+    "s1_hint": "an: prefix of the separable verb anstehen at the end — not the preposition an.",
     "s2_de": "Was machst du als Nächstes?",
     "s2_en": "What are you doing next?",
+    "s2_hint": "als Nächstes: fixed expression — the adjective is used as a noun, so it has a capital letter and the ending -es.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +815,10 @@
     "en_source": "book",
     "s1_de": "Letztendlich bin ich doch pünktlich angekommen.",
     "s1_en": "Eventually I arrived on time after all.",
+    "s1_hint": "angekommen: Perfekt with sein (bin angekommen) — a change of place.",
     "s2_de": "Letztendlich ist die Reihenfolge egal, Hauptsache alles wird erledigt.",
     "s2_en": "In the end the order doesn't matter, as long as everything gets done.",
+    "s2_hint": "wird erledigt: Passiv — wird + Partizip II.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +836,10 @@
     "en_source": "book",
     "s1_de": "Zuletzt schließe ich die Haustür ab.",
     "s1_en": "Last I lock the front door.",
+    "s1_hint": "ab: prefix of the separable verb abschließen — it goes to the end of the main clause.",
     "s2_de": "Wann hast du zuletzt gebadet statt geduscht?",
     "s2_en": "When did you last bathe instead of shower?",
+    "s2_hint": "statt geduscht: statt = instead of — here it only links two Partizip II forms (gebadet, geduscht), so no Genitiv noun follows.",
     "sent_source": "claude"
   },
   {
@@ -774,8 +857,10 @@
     "en_source": "book",
     "s1_de": "Als Letztes packe ich meine Tasche.",
     "s1_en": "As the last thing I pack my bag.",
+    "s1_hint": "Als Letztes packe ich: verb in position 2 — Als Letztes is first, so the subject comes after the verb.",
     "s2_de": "Als Letztes ziehe ich die Schuhe an.",
     "s2_en": "Lastly I put my shoes on.",
+    "s2_hint": "an: prefix of the separable verb anziehen at the end — not the preposition an.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +878,10 @@
     "en_source": "book",
     "s1_de": "Am Ende des Tages bin ich oft erschöpft.",
     "s1_en": "At the end of the day I'm often exhausted.",
+    "s1_hint": "Am Ende: an + Dativ (am = an dem) — fixed expression for at the end. · des Tages: Genitiv masculine (der Tag → des Tages).",
     "s2_de": "Am Ende hat doch alles geklappt.",
     "s2_en": "In the end everything worked out after all.",
+    "s2_hint": "Am Ende: an + Dativ (am = an dem) — fixed expression for at the end / in the end.",
     "sent_source": "claude"
   },
   {
@@ -812,8 +899,10 @@
     "en_source": "book",
     "s1_de": "Zum Schluss kontrolliere ich, ob alles abgeschlossen ist.",
     "s1_en": "At the end I check whether everything is locked.",
+    "s1_hint": "Zum Schluss: fixed expression (finally) — zum = zu dem, not a direction here. · ob alles abgeschlossen ist: verb at the end of the ob clause.",
     "s2_de": "Zum Schluss noch eine Frage: Wann gehst du los?",
     "s2_en": "Finally one more question: when do you set off?",
+    "s2_hint": "Zum Schluss: fixed expression (finally) — zum = zu dem, not a direction here.",
     "sent_source": "claude"
   },
   {
@@ -831,8 +920,10 @@
     "en_source": "book",
     "s1_de": "Ich esse Müsli und trinke dazu einen Kaffee.",
     "s1_en": "I eat muesli and drink a coffee with it.",
+    "s1_hint": "dazu: da + zu = with it — replaces zu + a thing that was just mentioned.",
     "s2_de": "Dazu kommt, dass ich morgens nie Zeit habe.",
     "s2_en": "In addition, I never have time in the morning.",
+    "s2_hint": "dass ich morgens nie Zeit habe: verb at the end of the dass clause.",
     "sent_source": "claude"
   },
   {
@@ -850,8 +941,10 @@
     "en_source": "book",
     "s1_de": "Ein Bad am Abend ist sehr entspannend.",
     "s1_en": "A bath in the evening is very relaxing.",
+    "s1_hint": "am Abend: an + Dativ (am = an dem) — am for parts of the day.",
     "s2_de": "Podcasts hören finde ich entspannender als fernsehen.",
     "s2_en": "I find listening to podcasts more relaxing than watching TV.",
+    "s2_hint": "entspannender als: comparative (-er) + als = than.",
     "sent_source": "claude"
   },
   {
@@ -869,8 +962,10 @@
     "en_source": "book",
     "s1_de": "Meine Mitbewohnerin braucht ewig im Bad.",
     "s1_en": "My flatmate takes forever in the bathroom.",
+    "s1_hint": "im Bad: in + Dativ (im = in dem) — position (wo?), inside a room.",
     "s2_de": "Die Fahrt zur Arbeit dauert heute mal wieder ewig.",
     "s2_en": "The journey to work is taking forever again today.",
+    "s2_hint": "zur Arbeit: zu + Dativ (zur = zu der) — zu for going to an activity or institution.",
     "sent_source": "claude"
   },
   {
@@ -890,6 +985,7 @@
     "s1_en": "I listen to podcasts and cook at the same time.",
     "s2_de": "Man kann nicht duschen und gleichzeitig telefonieren.",
     "s2_en": "You can't shower and phone at the same time.",
+    "s2_hint": "kann nicht duschen und gleichzeitig telefonieren: modal verb in position 2 — both infinitives depend on kann.",
     "sent_source": "claude"
   },
   {
@@ -907,8 +1003,10 @@
     "en_source": "book",
     "s1_de": "Er isst heimlich Schokolade vor dem Frühstück.",
     "s1_en": "He secretly eats chocolate before breakfast.",
+    "s1_hint": "vor dem Frühstück: vor + Dativ — vor for time = before (das Frühstück → dem Frühstück).",
     "s2_de": "Sie hat sich heimlich einen zweiten Kaffee geholt.",
     "s2_en": "She secretly got herself a second coffee.",
+    "s2_hint": "sich heimlich einen zweiten Kaffee: sich etwas holen — sich is Dativ, einen zweiten Kaffee is Akkusativ masculine.",
     "sent_source": "claude"
   },
   {
@@ -926,6 +1024,7 @@
     "en_source": "book",
     "s1_de": "Gott sei Dank habe ich den Bus noch bekommen.",
     "s1_en": "Thank God I still caught the bus.",
+    "s1_hint": "Gott sei Dank habe ich: the fixed expression is in position 1, so the verb comes next and then the subject (habe ich).",
     "s2_de": "Gott sei Dank ist heute Freitag!",
     "s2_en": "Thank God it's Friday today!",
     "sent_source": "claude"
@@ -945,8 +1044,10 @@
     "en_source": "book",
     "s1_de": "Beim Abendessen reden wir viel miteinander.",
     "s1_en": "At dinner we talk a lot with each other.",
+    "s1_hint": "Beim Abendessen: bei + Dativ (beim = bei dem) — bei = during a meal.",
     "s2_de": "Die Kollegen verstehen sich gut miteinander.",
     "s2_en": "The colleagues get along well with each other.",
+    "s2_hint": "verstehen sich: reflexive verb sich verstehen — with a plural subject, sich means each other.",
     "sent_source": "claude"
   },
   {
@@ -964,8 +1065,10 @@
     "en_source": "book",
     "s1_de": "Mittlerweile stehe ich jeden Tag um sechs auf.",
     "s1_en": "By now I get up at six every day.",
+    "s1_hint": "um sechs: um + Akkusativ for clock times. · auf: prefix of the separable verb aufstehen at the end — not the preposition auf.",
     "s2_de": "Der Weg zur Arbeit ist mittlerweile Routine.",
     "s2_en": "The way to work is routine by now.",
+    "s2_hint": "zur Arbeit: zu + Dativ (zur = zu der) — zu for going to an activity or institution.",
     "sent_source": "claude"
   },
   {
@@ -983,6 +1086,7 @@
     "en_source": "book",
     "s1_de": "Ohne Kaffee bin ich morgens schrecklich.",
     "s1_en": "Without coffee I'm terrible in the morning.",
+    "s1_hint": "Ohne Kaffee: ohne always takes Akkusativ — often without an article.",
     "s2_de": "Der Verkehr heute war einfach schrecklich.",
     "s2_en": "The traffic today was simply terrible.",
     "sent_source": "claude"
@@ -1004,6 +1108,7 @@
     "s1_en": "The children already get ready independently in the morning.",
     "s2_de": "Er arbeitet selbstständig und plant seinen Tag frei.",
     "s2_en": "He works independently and plans his day freely.",
+    "s2_hint": "seinen Tag: Akkusativ masculine (sein Tag → seinen Tag) — direct object of plant.",
     "sent_source": "claude"
   },
   {
@@ -1021,8 +1126,10 @@
     "en_source": "book",
     "s1_de": "Ich bin schon auf dem Weg zur Arbeit.",
     "s1_en": "I'm already on the way to work.",
+    "s1_hint": "auf dem Weg: auf + Dativ — position (wo?); auf dem Weg = on the way. · zur Arbeit: zu + Dativ (zur = zu der) — zu for going to an activity or institution.",
     "s2_de": "Auf dem Weg höre ich immer einen Podcast.",
     "s2_en": "On the way I always listen to a podcast.",
+    "s2_hint": "Auf dem Weg: auf + Dativ — position (wo?); auf dem Weg = on the way.",
     "sent_source": "claude"
   },
   {
@@ -1040,8 +1147,10 @@
     "en_source": "book",
     "s1_de": "Unterwegs frühstücke ich manchmal im Zug.",
     "s1_en": "On the way I sometimes have breakfast on the train.",
+    "s1_hint": "im Zug: in + Dativ (im = in dem) — position (wo?), inside the train.",
     "s2_de": "Sie ist den ganzen Tag beruflich unterwegs.",
     "s2_en": "She's on the road for work all day.",
+    "s2_hint": "den ganzen Tag: Akkusativ for a length of time without a preposition (der Tag → den ganzen Tag).",
     "sent_source": "claude"
   }
 ]

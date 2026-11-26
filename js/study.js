@@ -79,15 +79,60 @@ const Study = (() => {
     return line;
   }
 
+  /* Plural line. Deck cards carry `plural_full` ("die Abflüge", "(no plural)",
+   * "(plural only)"); imported decks without it fall back to the printed marker. */
   function pluralLine(card) {
-    if (!card.plural) return null;
+    const full = card.plural_full;
+    if (!full) {
+      if (!card.plural) return null;
+      const p = document.createElement("div");
+      p.className = "word-sub";
+      p.textContent = "Plural: " + card.plural;
+      return p;
+    }
     const p = document.createElement("div");
-    p.className = "word-sub";
-    p.textContent = "Plural: " + card.plural;
+    p.className = "word-sub plural-line";
+    if (full.charAt(0) === "(") {            // (no plural) / (plural only)
+      p.textContent = full === "(plural only)" ? "Used only in the plural" : "No plural — singular only";
+      return p;
+    }
+    p.appendChild(document.createTextNode("Plural: "));
+    const form = document.createElement("span");
+    form.className = "plural-form";
+    form.lang = "de";
+    form.textContent = full;
+    p.appendChild(form);
+    if (/^[-¨]/.test(card.plural || "") && card.plural.length <= 4) {
+      p.appendChild(document.createTextNode(" (" + card.plural + ")"));
+    }
+    // speak the first variant, without the brackets used for optional parts
+    const spoken = full.split(" / ")[0].replace(/[\[\]()]/g, "");
+    p.appendChild(TTS.button(spoken, "plural " + spoken));
     return p;
   }
 
-  function example(deText, enText) {
+  /* Grammar notes under an example sentence; notes are joined with " · " in the data. */
+  function hintNode(hint) {
+    if (!hint) return null;
+    const box = document.createElement("div");
+    box.className = "hint-line";
+    for (const note of String(hint).split(" · ")) {
+      if (!note.trim()) continue;
+      const n = document.createElement("div");
+      const cut = note.indexOf(": ");
+      if (cut > 0 && cut < 60) {              // "<German fragment>: <rule>"
+        const frag = document.createElement("span");
+        frag.className = "hint-frag";
+        frag.lang = "de";
+        frag.textContent = note.slice(0, cut);
+        n.append(frag, document.createTextNode(note.slice(cut)));
+      } else n.textContent = note;
+      box.appendChild(n);
+    }
+    return box.childNodes.length ? box : null;
+  }
+
+  function example(deText, enText, hint) {
     if (!deText) return null;
     const box = document.createElement("div");
     box.className = "example";
@@ -105,6 +150,8 @@ const Study = (() => {
       enLine.textContent = enText;
       box.appendChild(enLine);
     }
+    const h = hintNode(hint);
+    if (h) box.appendChild(h);
     return box;
   }
 
@@ -152,8 +199,8 @@ const Study = (() => {
       if (pl) el.appendChild(pl);
     }
 
-    const ex1 = example(card.s1_de, card.s1_en);
-    const ex2 = example(card.s2_de, card.s2_en);
+    const ex1 = example(card.s1_de, card.s1_en, card.s1_hint);
+    const ex2 = example(card.s2_de, card.s2_en, card.s2_hint);
     if (ex1) el.appendChild(ex1);
     if (ex2) el.appendChild(ex2);
     el.appendChild(chipRow(card));
@@ -280,5 +327,5 @@ const Study = (() => {
   function isFlipped() { return flipped; }
   function currentCard() { return current; }
 
-  return { start, flip, gradeCurrent, exit, isFlipped, currentCard };
+  return { start, flip, gradeCurrent, exit, isFlipped, currentCard, pluralLine, hintNode };
 })();

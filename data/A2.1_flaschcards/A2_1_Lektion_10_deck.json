@@ -8,14 +8,17 @@
     "de": "der/die Angestellte",
     "article": "der/die",
     "plural": "",
+    "plural_full": "die Angestellten",
     "en": "employee (white-collar)",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Die Angestellten arbeiten von neun bis fünf.",
     "s1_en": "The employees work from nine to five.",
+    "s1_hint": "von neun bis fünf: von … bis for a time span (from … to) — clock times without an article.",
     "s2_de": "Er ist Angestellter bei einer Bank.",
     "s2_en": "He's an employee at a bank.",
+    "s2_hint": "bei einer Bank: bei always takes Dativ (eine → einer) — bei for working at a company.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Arbeiter",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Arbeiter",
     "en": "worker (blue-collar)",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Die Arbeiter in der Fabrik haben früh Feierabend.",
     "s1_en": "The workers in the factory finish work early.",
+    "s1_hint": "in der Fabrik: in + Dativ — position (wo?), inside (die Fabrik → der Fabrik).",
     "s2_de": "Mein Opa war Arbeiter bei BMW.",
     "s2_en": "My grandpa was a worker at BMW.",
+    "s2_hint": "bei BMW: bei always takes Dativ — bei for working at a company.",
     "sent_source": "claude"
   },
   {
@@ -46,6 +52,7 @@
     "de": "der Chef",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Chefs",
     "en": "boss",
     "type": "word",
     "topic": "Rund um die Arbeit",
@@ -54,6 +61,7 @@
     "s1_en": "My boss is very nice.",
     "s2_de": "Ich frage den Chef nach einer Gehaltserhöhung.",
     "s2_en": "I'm asking the boss for a pay rise.",
+    "s2_hint": "den Chef: Akkusativ masculine — the person you ask. · nach einer Gehaltserhöhung: fragen nach + Dativ (to ask for) is a fixed pair (eine → einer).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +73,17 @@
     "de": "der Fahrer",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Fahrer",
     "en": "driver",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Der Fahrer bringt die Pakete zur Fabrik.",
     "s1_en": "The driver takes the parcels to the factory.",
+    "s1_hint": "zur Fabrik: zu + Dativ (zur = zu der) — zu for the place something is taken to.",
     "s2_de": "Als Fahrer ist er den ganzen Tag unterwegs.",
     "s2_en": "As a driver he's on the road all day.",
+    "s2_hint": "den ganzen Tag: a length of time without preposition is Akkusativ (der Tag → den ganzen Tag).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +95,17 @@
     "de": "der Kunde",
     "article": "der",
     "plural": "-n",
+    "plural_full": "die Kunden",
     "en": "customer",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Der Kunde hat eine Frage zum Projekt.",
     "s1_en": "The customer has a question about the project.",
+    "s1_hint": "zum Projekt: eine Frage zu + Dativ (zum = zu dem) — a question about something.",
     "s2_de": "Wir haben viele Kunden im Ausland.",
     "s2_en": "We have many customers abroad.",
+    "s2_hint": "im Ausland: in + Dativ (im = in dem) — position (wo?): abroad.",
     "sent_source": "claude"
   },
   {
@@ -103,14 +117,17 @@
     "de": "der/die Vorgesetzte",
     "article": "der/die",
     "plural": "",
+    "plural_full": "die Vorgesetzten",
     "en": "supervisor",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Meine Vorgesetzte ist mit meiner Arbeit zufrieden.",
     "s1_en": "My supervisor is satisfied with my work.",
+    "s1_hint": "mit meiner Arbeit: zufrieden mit + Dativ is a fixed pair (meine Arbeit → meiner Arbeit).",
     "s2_de": "Er hat ein Meeting mit seinem Vorgesetzten.",
     "s2_en": "He has a meeting with his supervisor.",
+    "s2_hint": "mit seinem Vorgesetzten: mit always takes Dativ (sein → seinem); Vorgesetzte is an adjective used as a noun, so it ends in -en here.",
     "sent_source": "claude"
   },
   {
@@ -122,6 +139,7 @@
     "de": "die Firma",
     "article": "die",
     "plural": "Firmen",
+    "plural_full": "die Firmen",
     "en": "company",
     "type": "word",
     "topic": "Rund um die Arbeit",
@@ -130,6 +148,7 @@
     "s1_en": "The company has 200 employees.",
     "s2_de": "Ich arbeite seit drei Jahren bei dieser Firma.",
     "s2_en": "I've been working at this company for three years.",
+    "s2_hint": "seit drei Jahren: seit + Dativ — started in the past and still going on (Jahre → Jahren). · bei dieser Firma: bei always takes Dativ (diese → dieser) — bei for working at a company.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +160,17 @@
     "de": "der Betrieb",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Betriebe",
     "en": "company",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Der Betrieb sucht neue Arbeiter.",
     "s1_en": "The company is looking for new workers.",
+    "s1_hint": "neue Arbeiter: adjective ending -e — plural without article, Akkusativ.",
     "s2_de": "In unserem Betrieb gibt es eine Kantine.",
     "s2_en": "In our company there's a canteen.",
+    "s2_hint": "In unserem Betrieb: in + Dativ — position (wo?) (unser Betrieb → unserem Betrieb).",
     "sent_source": "claude"
   },
   {
@@ -160,14 +182,17 @@
     "de": "das Gehalt",
     "article": "das",
     "plural": "¨er",
+    "plural_full": "die Gehälter",
     "en": "salary",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Das Gehalt kommt am Ende des Monats.",
     "s1_en": "The salary comes at the end of the month.",
+    "s1_hint": "am Ende: an + Dativ (am = an dem) — fixed time expression (at the end). · des Monats: Genitiv (der Monat → des Monats) — the end of the month.",
     "s2_de": "Mit dem Gehalt bin ich nicht zufrieden.",
     "s2_en": "I'm not satisfied with the salary.",
+    "s2_hint": "Mit dem Gehalt: zufrieden mit + Dativ is a fixed pair (das Gehalt → dem Gehalt).",
     "sent_source": "claude"
   },
   {
@@ -179,14 +204,17 @@
     "de": "der Lohn",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Löhne",
     "en": "wage",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Der Lohn für diese Arbeit ist zu niedrig.",
     "s1_en": "The wage for this work is too low.",
+    "s1_hint": "für diese Arbeit: für always takes Akkusativ (feminine diese stays diese). · zu niedrig: zu before an adjective means too — not the preposition zu.",
     "s2_de": "Die Arbeiter bekommen ihren Lohn pro Stunde.",
     "s2_en": "The workers get their wage per hour.",
+    "s2_hint": "ihren Lohn: Akkusativ masculine (der Lohn → ihren Lohn). · pro Stunde: pro = per — used without an article.",
     "sent_source": "claude"
   },
   {
@@ -198,14 +226,17 @@
     "de": "die Gehaltserhöhung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gehaltserhöhungen",
     "en": "pay raise",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Ich habe eine Gehaltserhöhung bekommen.",
     "s1_en": "I got a pay rise.",
+    "s1_hint": "bekommen: participle without ge- because of the prefix be-.",
     "s2_de": "Er träumt von einer Gehaltserhöhung.",
     "s2_en": "He dreams of a pay rise.",
+    "s2_hint": "von einer Gehaltserhöhung: träumen von + Dativ is a fixed pair (eine → einer).",
     "sent_source": "claude"
   },
   {
@@ -217,14 +248,17 @@
     "de": "das Projekt",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Projekte",
     "en": "project",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Das Projekt muss bis Freitag fertig sein.",
     "s1_en": "The project has to be finished by Friday.",
+    "s1_hint": "bis Freitag: bis for a time limit (until, by) — bis takes Akkusativ and is used here without an article. · fertig sein: infinitive at the end after the modal verb muss.",
     "s2_de": "Wir arbeiten zusammen an einem Projekt.",
     "s2_en": "We're working together on a project.",
+    "s2_hint": "an einem Projekt: arbeiten an + Dativ (to work on) is a fixed pair (ein → einem).",
     "sent_source": "claude"
   },
   {
@@ -236,6 +270,7 @@
     "de": "die Fabrik",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Fabriken",
     "en": "factory",
     "type": "word",
     "topic": "Rund um die Arbeit",
@@ -244,6 +279,7 @@
     "s1_en": "The factory produces machines.",
     "s2_de": "Mein Vater arbeitet in einer Fabrik.",
     "s2_en": "My father works in a factory.",
+    "s2_hint": "in einer Fabrik: in + Dativ — position (wo?), inside (eine → einer).",
     "sent_source": "claude"
   },
   {
@@ -255,14 +291,17 @@
     "de": "die Halle",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Hallen",
     "en": "hall / hangar",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "In der Halle stehen große Maschinen.",
     "s1_en": "There are big machines in the hall.",
+    "s1_hint": "In der Halle: in + Dativ — position (wo?) with stehen (die Halle → der Halle).",
     "s2_de": "Die Lkws parken vor der Halle.",
     "s2_en": "The trucks park in front of the hall.",
+    "s2_hint": "vor der Halle: vor + Dativ — position (wo?), in front of (die Halle → der Halle).",
     "sent_source": "claude"
   },
   {
@@ -274,12 +313,14 @@
     "de": "der Lkw",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Lkws",
     "en": "truck / lorry",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Der Lkw bringt die Maschinen in die Fabrik.",
     "s1_en": "The truck brings the machines to the factory.",
+    "s1_hint": "in die Fabrik: in + Akkusativ — movement into a building (wohin?).",
     "s2_de": "Mein Bruder fährt Lkw.",
     "s2_en": "My brother drives a truck.",
     "sent_source": "claude"
@@ -293,6 +334,7 @@
     "de": "die Maschine",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Maschinen",
     "en": "machine",
     "type": "word",
     "topic": "Rund um die Arbeit",
@@ -301,6 +343,7 @@
     "s1_en": "The machine is broken.",
     "s2_de": "In der Halle stehen zehn neue Maschinen.",
     "s2_en": "There are ten new machines in the hall.",
+    "s2_hint": "In der Halle: in + Dativ — position (wo?) with stehen (die Halle → der Halle).",
     "sent_source": "claude"
   },
   {
@@ -312,14 +355,17 @@
     "de": "das Meeting",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Meetings",
     "en": "meeting",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Das Meeting beginnt um zehn Uhr.",
     "s1_en": "The meeting starts at ten.",
+    "s1_hint": "um zehn Uhr: um + Akkusativ for clock times.",
     "s2_de": "Im Meeting sprechen wir über das neue Projekt.",
     "s2_en": "In the meeting we talk about the new project.",
+    "s2_hint": "Im Meeting: in + Dativ (im = in dem) — position (wo?): in the meeting. · über das neue Projekt: sprechen über + Akkusativ (to talk about) is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -331,14 +377,17 @@
     "de": "die Meinung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Meinungen",
     "en": "opinion",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Was ist deine Meinung zu dem Projekt?",
     "s1_en": "What's your opinion on the project?",
+    "s1_hint": "zu dem Projekt: Meinung zu + Dativ (opinion on) — zu always takes Dativ (das Projekt → dem Projekt).",
     "s2_de": "Meiner Meinung nach ist der Lohn zu niedrig.",
     "s2_en": "In my opinion the wage is too low.",
+    "s2_hint": "Meiner Meinung nach: fixed expression (in my opinion) — nach stands after the noun here and takes Dativ (meine → meiner).",
     "sent_source": "claude"
   },
   {
@@ -350,14 +399,17 @@
     "de": "die Angst",
     "article": "die",
     "plural": "¨e",
+    "plural_full": "die Ängste",
     "en": "fear",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Er hat Angst vor dem Meeting mit dem Chef.",
     "s1_en": "He's afraid of the meeting with the boss.",
+    "s1_hint": "vor dem Meeting: Angst vor + Dativ is a fixed pair (das Meeting → dem Meeting). · mit dem Chef: mit always takes Dativ (der Chef → dem Chef).",
     "s2_de": "Du musst keine Angst haben.",
     "s2_en": "You don't have to be afraid.",
+    "s2_hint": "musst keine Angst haben: modal verb in position 2, infinitive (haben) at the end.",
     "sent_source": "claude"
   },
   {
@@ -369,14 +421,17 @@
     "de": "das Interesse",
     "article": "das",
     "plural": "-n",
+    "plural_full": "die Interessen",
     "en": "interest",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Ich habe großes Interesse an dem Job.",
     "s1_en": "I have great interest in the job.",
+    "s1_hint": "an dem Job: Interesse an + Dativ is a fixed pair (der Job → dem Job).",
     "s2_de": "Sie zeigt viel Interesse am Projekt.",
     "s2_en": "She shows a lot of interest in the project.",
+    "s2_hint": "am Projekt: Interesse an + Dativ is a fixed pair (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -388,14 +443,17 @@
     "de": "der Spaß",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Späße",
     "en": "fun",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Die Arbeit macht mir Spaß.",
     "s1_en": "The work is fun for me.",
+    "s1_hint": "macht mir Spaß: Spaß machen takes Dativ for the person (ich → mir).",
     "s2_de": "Viel Spaß beim Meeting!",
     "s2_en": "Have fun at the meeting!",
+    "s2_hint": "beim Meeting: bei + Dativ (beim = bei dem) — Spaß bei = fun at or during an activity.",
     "sent_source": "claude"
   },
   {
@@ -413,6 +471,7 @@
     "en_source": "book",
     "s1_de": "Wir machen heute um vier Feierabend.",
     "s1_en": "We're finishing work at four today.",
+    "s1_hint": "um vier: um + Akkusativ for clock times.",
     "s2_de": "Wann machst du normalerweise Feierabend?",
     "s2_en": "When do you normally finish work?",
     "sent_source": "claude"
@@ -426,14 +485,17 @@
     "de": "die Überstunde",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Überstunden",
     "en": "overtime",
     "type": "word",
     "topic": "Rund um die Arbeit",
     "en_source": "book",
     "s1_de": "Diese Woche habe ich fünf Überstunden gemacht.",
     "s1_en": "This week I did five hours of overtime.",
+    "s1_hint": "Diese Woche: a time expression without preposition is Akkusativ.",
     "s2_de": "Für Überstunden gibt es mehr Lohn.",
     "s2_en": "For overtime there's more pay.",
+    "s2_hint": "Für Überstunden: für always takes Akkusativ (plural without article, so no ending to see).",
     "sent_source": "claude"
   },
   {
@@ -451,8 +513,10 @@
     "en_source": "book",
     "s1_de": "Ich fange am Montag mit der neuen Arbeit an.",
     "s1_en": "I'm starting the new job on Monday.",
+    "s1_hint": "am Montag: an + Dativ for days and dates (am = an dem). · mit der neuen Arbeit: anfangen mit + Dativ (die → der; adjective ending -en). · an: prefix of the separable verb anfangen at the end, not a preposition.",
     "s2_de": "Das Meeting hat schon angefangen.",
     "s2_en": "The meeting has already started.",
+    "s2_hint": "angefangen: participle of the separable verb anfangen — ge- goes between prefix and verb.",
     "sent_source": "claude"
   },
   {
@@ -470,8 +534,10 @@
     "en_source": "book",
     "s1_de": "Er hört um fünf Uhr mit der Arbeit auf.",
     "s1_en": "He stops working at five.",
+    "s1_hint": "um fünf Uhr: um + Akkusativ for clock times. · mit der Arbeit: aufhören mit + Dativ (to stop doing something) — die → der. · auf: prefix of the separable verb aufhören at the end, not a preposition.",
     "s2_de": "Hör bitte auf, so laut zu sein!",
     "s2_en": "Please stop being so loud!",
+    "s2_hint": "Hör bitte auf: separable verb aufhören — auf is the prefix, not a preposition. · so laut zu sein: Infinitiv mit zu after aufhören — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +555,10 @@
     "en_source": "book",
     "s1_de": "Ich bedanke mich beim Chef für die Hilfe.",
     "s1_en": "I'm thanking the boss for the help.",
+    "s1_hint": "beim Chef: sich bedanken bei + Dativ (the person; beim = bei dem). · für die Hilfe: sich bedanken für + Akkusativ (the thing you say thanks for).",
     "s2_de": "Sie hat sich bei den Kollegen bedankt.",
     "s2_en": "She thanked her colleagues.",
+    "s2_hint": "bei den Kollegen: sich bedanken bei + Dativ (the person you thank) is a fixed pair — den is Dativ plural here.",
     "sent_source": "claude"
   },
   {
@@ -508,8 +576,10 @@
     "en_source": "book",
     "s1_de": "Der Kunde beschwert sich beim Chef.",
     "s1_en": "The customer is complaining to the boss.",
+    "s1_hint": "beim Chef: sich beschweren bei + Dativ (the person you complain to) is a fixed pair — beim = bei dem.",
     "s2_de": "Ich habe mich bei der Firma beschwert.",
     "s2_en": "I complained to the company.",
+    "s2_hint": "bei der Firma: sich beschweren bei + Dativ (who you complain to) is a fixed pair — die → der.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +597,10 @@
     "en_source": "book",
     "s1_de": "Die Firma lädt uns zum Sommerfest ein.",
     "s1_en": "The company is inviting us to the summer party.",
+    "s1_hint": "zum Sommerfest: einladen zu + Dativ is a fixed pair (zum = zu dem). · ein: prefix of the separable verb einladen — it goes to the end.",
     "s2_de": "Er hat mich zu einem Meeting eingeladen.",
     "s2_en": "He invited me to a meeting.",
+    "s2_hint": "zu einem Meeting: einladen zu + Dativ is a fixed pair (ein → einem); the person invited (mich) is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -546,8 +618,10 @@
     "en_source": "book",
     "s1_de": "Ich frage nach einer Gehaltserhöhung.",
     "s1_en": "I'm asking for a pay rise.",
+    "s1_hint": "nach einer Gehaltserhöhung: fragen nach + Dativ (to ask for) is a fixed pair — nach always takes Dativ (eine → einer).",
     "s2_de": "Der Kunde fragt nach dem Preis.",
     "s2_en": "The customer is asking about the price.",
+    "s2_hint": "nach dem Preis: fragen nach + Dativ (to ask for) is a fixed pair — nach always takes Dativ (der Preis → dem Preis).",
     "sent_source": "claude"
   },
   {
@@ -565,8 +639,10 @@
     "en_source": "book",
     "s1_de": "Wir gratulieren dir zum neuen Job!",
     "s1_en": "We congratulate you on the new job!",
+    "s1_hint": "gratulieren dir: gratulieren takes Dativ (du → dir). · zum neuen Job: gratulieren zu + Dativ is a fixed pair (zum = zu dem; the adjective ends in -en).",
     "s2_de": "Der Chef hat mir zur Gehaltserhöhung gratuliert.",
     "s2_en": "The boss congratulated me on the pay rise.",
+    "s2_hint": "hat mir: gratulieren takes Dativ (ich → mir). · zur Gehaltserhöhung: gratulieren zu + Dativ is a fixed pair (zur = zu der).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +660,10 @@
     "en_source": "book",
     "s1_de": "Kannst du mir bei dem Projekt helfen?",
     "s1_en": "Can you help me with the project?",
+    "s1_hint": "Kannst du mir: helfen takes Dativ (ich → mir). · bei dem Projekt: helfen bei + Dativ (to help with) is a fixed pair (das Projekt → dem Projekt).",
     "s2_de": "Sie hilft dem neuen Kollegen bei der Arbeit.",
     "s2_en": "She's helping the new colleague with the work.",
+    "s2_hint": "dem neuen Kollegen: helfen takes Dativ (der Kollege → dem neuen Kollegen). · bei der Arbeit: helfen bei + Dativ (to help with) is a fixed pair (die → der).",
     "sent_source": "claude"
   },
   {
@@ -603,8 +681,10 @@
     "en_source": "book",
     "s1_de": "Der Job passt gut zu dir.",
     "s1_en": "The job suits you well.",
+    "s1_hint": "zu dir: passen zu + Dativ is a fixed pair (du → dir).",
     "s2_de": "Die Arbeitszeit passt nicht zu meinem Leben.",
     "s2_en": "The working hours don't fit my life.",
+    "s2_hint": "zu meinem Leben: passen zu + Dativ is a fixed pair (das Leben → meinem Leben).",
     "sent_source": "claude"
   },
   {
@@ -622,8 +702,10 @@
     "en_source": "book",
     "s1_de": "Ich nehme am Meeting teil.",
     "s1_en": "I'm participating in the meeting.",
+    "s1_hint": "am Meeting: teilnehmen an + Dativ is a fixed pair (am = an dem). · teil: prefix of the separable verb teilnehmen — it goes to the end.",
     "s2_de": "Hast du an dem Kurs teilgenommen?",
     "s2_en": "Did you participate in the course?",
+    "s2_hint": "an dem Kurs: teilnehmen an + Dativ is a fixed pair (der Kurs → dem Kurs).",
     "sent_source": "claude"
   },
   {
@@ -641,8 +723,10 @@
     "en_source": "book",
     "s1_de": "Er träumt von einer eigenen Firma.",
     "s1_en": "He dreams of his own company.",
+    "s1_hint": "von einer eigenen Firma: träumen von + Dativ is a fixed pair (eine → einer; the adjective ends in -en).",
     "s2_de": "Ich träume von weniger Überstunden.",
     "s2_en": "I dream of less overtime.",
+    "s2_hint": "von weniger Überstunden: träumen von + Dativ is a fixed pair — von always takes Dativ.",
     "sent_source": "claude"
   },
   {
@@ -660,8 +744,10 @@
     "en_source": "book",
     "s1_de": "Ich übernehme das neue Projekt.",
     "s1_en": "I'm taking on the new project.",
+    "s1_hint": "übernehme: the prefix über- is not separable in übernehmen, so the verb stays in one piece.",
     "s2_de": "Sie hat die Firma von ihrem Vater übernommen.",
     "s2_en": "She took over the company from her father.",
+    "s2_hint": "von ihrem Vater: von always takes Dativ (ihr Vater → ihrem Vater) — von = from a person.",
     "sent_source": "claude"
   },
   {
@@ -679,8 +765,10 @@
     "en_source": "book",
     "s1_de": "Wie viel verdient man in diesem Job?",
     "s1_en": "How much do you earn in this job?",
+    "s1_hint": "in diesem Job: in + Dativ — position (wo?), no movement (dieser Job → diesem Job).",
     "s2_de": "Sie verdient mehr als ihr Chef.",
     "s2_en": "She earns more than her boss.",
+    "s2_hint": "mehr als ihr Chef: comparative (mehr) + als for comparing; ihr Chef stays in the Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -698,6 +786,7 @@
     "en_source": "book",
     "s1_de": "Ich versuche, weniger Überstunden zu machen.",
     "s1_en": "I'm trying to do less overtime.",
+    "s1_hint": "weniger Überstunden zu machen: Infinitiv mit zu after versuchen — zu is not a preposition here.",
     "s2_de": "Versuch es einfach!",
     "s2_en": "Just try it!",
     "sent_source": "claude"
@@ -717,8 +806,10 @@
     "en_source": "book",
     "s1_de": "Selbstverständlich helfe ich dir beim Projekt.",
     "s1_en": "Of course I'll help you with the project.",
+    "s1_hint": "helfe ich dir: helfen takes Dativ (du → dir). · beim Projekt: helfen bei + Dativ (to help with) is a fixed pair (beim = bei dem).",
     "s2_de": "Urlaub ist bei uns selbstverständlich.",
     "s2_en": "Holiday is a matter of course with us.",
+    "s2_hint": "bei uns: bei always takes Dativ (wir → uns) — bei uns = at our company, at our place.",
     "sent_source": "claude"
   },
   {
@@ -738,6 +829,7 @@
     "s1_en": "This work is very meaningful.",
     "s2_de": "Es ist sinnvoll, früh anzufangen.",
     "s2_en": "It makes sense to start early.",
+    "s2_hint": "früh anzufangen: Infinitiv mit zu — with a separable verb zu goes between prefix and verb (an-zu-fangen).",
     "sent_source": "claude"
   },
   {
@@ -749,12 +841,14 @@
     "de": "die Zukunft",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "future",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "In der Zukunft möchte ich weniger arbeiten.",
     "s1_en": "In the future I'd like to work less.",
+    "s1_hint": "In der Zukunft: in + Dativ for time (die Zukunft → der Zukunft). · möchte ich weniger arbeiten: möchten works like a modal verb — infinitive at the end.",
     "s2_de": "Niemand kennt die Zukunft.",
     "s2_en": "Nobody knows the future.",
     "sent_source": "claude"
@@ -774,8 +868,10 @@
     "en_source": "book",
     "s1_de": "In der Zukunft werden viele im Home-Office arbeiten.",
     "s1_en": "In the future many people will work from home.",
+    "s1_hint": "In der Zukunft: in + Dativ for time (die → der). · im Home-Office: in + Dativ (im = in dem) — position (wo?). · werden: Futur — werden + infinitive at the end (arbeiten).",
     "s2_de": "Was möchtest du in der Zukunft machen?",
     "s2_en": "What do you want to do in the future?",
+    "s2_hint": "in der Zukunft: in + Dativ for time (die Zukunft → der Zukunft).",
     "sent_source": "claude"
   },
   {
@@ -793,6 +889,7 @@
     "en_source": "book",
     "s1_de": "Ich werde wahrscheinlich die Firma wechseln.",
     "s1_en": "I'll probably change companies.",
+    "s1_hint": "werde wahrscheinlich die Firma wechseln: Futur — werden + infinitive at the end; with wahrscheinlich it expresses a guess.",
     "s2_de": "Das Meeting dauert wahrscheinlich zwei Stunden.",
     "s2_en": "The meeting will probably last two hours.",
     "sent_source": "claude"

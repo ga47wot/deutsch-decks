@@ -8,14 +8,17 @@
     "de": "der Abschluss",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Abschlüsse",
     "en": "graduation / degree",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Nach dem Abschluss will sie in der Umweltpolitik arbeiten.",
     "s1_en": "After graduating she wants to work in environmental politics.",
+    "s1_hint": "Nach dem Abschluss: nach always takes Dativ — nach = after (time). · in der Umweltpolitik: in + Dativ — position (wo?), working in a field; no movement.",
     "s2_de": "Ohne Abschluss ist die Jobsuche deutlich schwerer.",
     "s2_en": "Without a degree the job search is considerably harder.",
+    "s2_hint": "Ohne Abschluss: ohne always takes Akkusativ — often without an article.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "die Aufgabe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Aufgaben",
     "en": "task",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Klimawandel ist eine Aufgabe für die ganze Gesellschaft.",
     "s1_en": "Climate change is a task for the whole of society.",
+    "s1_hint": "für die ganze Gesellschaft: für always takes Akkusativ.",
     "s2_de": "Es ist unsere Aufgabe, die Umwelt zu schützen.",
     "s2_en": "It's our task to protect the environment.",
+    "s2_hint": "die Umwelt zu schützen: Infinitiv mit zu after Es ist unsere Aufgabe — this zu is not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "das Elektroauto",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Elektroautos",
     "en": "electric car",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Elektroautos werden vom Staat gefördert.",
     "s1_en": "Electric cars are subsidised by the state.",
+    "s1_hint": "vom Staat: von + Dativ (vom = von dem) — in the Passiv, von names who does the action.",
     "s2_de": "Ein Elektroauto ist leider noch nicht für jeden bezahlbar.",
     "s2_en": "Unfortunately an electric car isn't affordable for everyone yet.",
+    "s2_hint": "für jeden: für always takes Akkusativ (jeder → jeden).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "das E-Auto",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die E-Autos",
     "en": "electric car (abbreviation)",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Immer mehr Leute steigen auf ein E-Auto um.",
     "s1_en": "More and more people are switching to an electric car.",
+    "s1_hint": "auf ein E-Auto: umsteigen auf + Akkusativ is a fixed pair (to switch to). · um: prefix of the separable verb umsteigen at the end — not the preposition um.",
     "s2_de": "Für das E-Auto brauchen wir eine Ladestation zu Hause.",
     "s2_en": "For the electric car we need a charging station at home.",
+    "s2_hint": "Für das E-Auto: für always takes Akkusativ. · zu Hause: fixed expression for at home (nach Hause = going home).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "das E-Bike",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die E-Bikes",
     "en": "electric bicycle",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Mit dem E-Bike fahre ich auch längere Strecken zur Arbeit.",
     "s1_en": "With the e-bike I ride longer distances to work too.",
+    "s1_hint": "Mit dem E-Bike: mit always takes Dativ — mit for a means of transport. · zur Arbeit: zu + Dativ (zur = zu der) — zu for going to an activity or institution.",
     "s2_de": "E-Bikes liegen gerade voll im Trend.",
     "s2_en": "E-bikes are really trendy right now.",
+    "s2_hint": "im Trend: im Trend liegen is a fixed expression — in + Dativ (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -103,6 +118,7 @@
     "de": "die Erde",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "earth",
     "type": "word",
     "topic": "Nomen",
@@ -111,6 +127,7 @@
     "s1_en": "We only have this one earth.",
     "s2_de": "Die Erde erwärmt sich schneller, als viele denken.",
     "s2_en": "The earth is warming faster than many people think.",
+    "s2_hint": "schneller, als viele denken: comparative + als — and the verb goes to the end of the als clause.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +139,17 @@
     "de": "die Gefahr",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gefahren",
     "en": "danger",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Verschmutzung der Meere ist eine große Gefahr.",
     "s1_en": "The pollution of the oceans is a great danger.",
+    "s1_hint": "der Meere: Genitiv plural (die Meere → der Meere) — the pollution of the seas.",
     "s2_de": "Viele unterschätzen die Gefahr des Klimawandels.",
     "s2_en": "Many underestimate the danger of climate change.",
+    "s2_hint": "des Klimawandels: Genitiv masculine (der Klimawandel → des Klimawandels).",
     "sent_source": "claude"
   },
   {
@@ -141,14 +161,17 @@
     "de": "die Gesellschaft",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gesellschaften",
     "en": "society",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die ganze Gesellschaft muss ihren Lebensstil ändern.",
     "s1_en": "The whole of society has to change its lifestyle.",
+    "s1_hint": "ihren Lebensstil: Akkusativ masculine (ihr Lebensstil → ihren Lebensstil) — direct object of ändern.",
     "s2_de": "Umweltschutz ist eine Aufgabe der Gesellschaft, nicht nur der Politik.",
     "s2_en": "Environmental protection is a task for society, not just politics.",
+    "s2_hint": "der Gesellschaft: Genitiv feminine (die Gesellschaft → der Gesellschaft) — der Politik is Genitiv too.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +183,17 @@
     "de": "die Gewohnheit",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gewohnheiten",
     "en": "habit",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Alte Gewohnheiten zu ändern ist schwieriger, als man denkt.",
     "s1_en": "Changing old habits is harder than you think.",
+    "s1_hint": "Alte Gewohnheiten zu ändern: Infinitiv mit zu used as the subject of the sentence — this zu is not the preposition zu.",
     "s2_de": "Plastiktüten zu benutzen ist leider noch eine Gewohnheit vieler Leute.",
     "s2_en": "Using plastic bags is unfortunately still a habit of many people.",
+    "s2_hint": "vieler Leute: Genitiv plural without an article — the ending -er on vieler shows it (a habit of many people).",
     "sent_source": "claude"
   },
   {
@@ -179,14 +205,17 @@
     "de": "die Herausforderung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Herausforderungen",
     "en": "challenge",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Klimawandel ist die größte Herausforderung unserer Zeit.",
     "s1_en": "Climate change is the biggest challenge of our time.",
+    "s1_hint": "unserer Zeit: Genitiv feminine (unsere Zeit → unserer Zeit) — the challenge of our time.",
     "s2_de": "Die Energiewende bleibt eine große Herausforderung für den Staat.",
     "s2_en": "The energy transition remains a big challenge for the state.",
+    "s2_hint": "für den Staat: für always takes Akkusativ (der Staat → den Staat).",
     "sent_source": "claude"
   },
   {
@@ -198,14 +227,17 @@
     "de": "die Ladestation",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Ladestationen",
     "en": "charging station",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "In unserer Straße gibt es noch keine Ladestation.",
     "s1_en": "There's no charging station in our street yet.",
+    "s1_hint": "In unserer Straße: in + Dativ — position (wo?), no movement (unsere Straße → unserer Straße).",
     "s2_de": "Ohne genug Ladestationen kaufen die Leute keine E-Autos.",
     "s2_en": "Without enough charging stations people won't buy electric cars.",
+    "s2_hint": "Ohne genug Ladestationen: ohne always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -217,14 +249,17 @@
     "de": "der Lebensstil",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Lebensstile",
     "en": "lifestyle",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Ein umweltfreundlicher Lebensstil muss nicht teuer sein.",
     "s1_en": "An environmentally friendly lifestyle doesn't have to be expensive.",
+    "s1_hint": "Ein umweltfreundlicher Lebensstil: Nominativ masculine — after ein the adjective takes -er.",
     "s2_de": "Wir müssen unseren Lebensstil deutlich ändern.",
     "s2_en": "We have to change our lifestyle considerably.",
+    "s2_hint": "unseren Lebensstil: Akkusativ masculine (unser Lebensstil → unseren Lebensstil) — direct object of ändern.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +271,17 @@
     "de": "der Klimawandel",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "climate change",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Klimawandel ist bereits deutlich zu spüren.",
     "s1_en": "Climate change can already be clearly felt.",
+    "s1_hint": "ist bereits deutlich zu spüren: sein + zu + infinitive = can be felt — this zu is not the preposition zu.",
     "s2_de": "Über den Klimawandel wird in jeder Sendung diskutiert.",
     "s2_en": "Climate change is discussed in every broadcast.",
+    "s2_hint": "Über den Klimawandel: diskutieren über + Akkusativ is a fixed pair (der → den). · in jeder Sendung: in + Dativ — position (wo?) (die Sendung → jeder Sendung).",
     "sent_source": "claude"
   },
   {
@@ -255,14 +293,17 @@
     "de": "der Politiker",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Politiker",
     "en": "politician",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Politiker müssen den Umweltschutz ernst nehmen.",
     "s1_en": "Politicians have to take environmental protection seriously.",
+    "s1_hint": "den Umweltschutz: Akkusativ masculine (der Umweltschutz → den Umweltschutz) — object of ernst nehmen.",
     "s2_de": "Viele Zuhörer stimmen dem Politiker nicht zu.",
     "s2_en": "Many listeners don't agree with the politician.",
+    "s2_hint": "dem Politiker: zustimmen takes Dativ (der Politiker → dem Politiker) — zu at the end is the separable prefix, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -274,14 +315,17 @@
     "de": "die Politik",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Politiken",
     "en": "politics",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Politik allein kann das Problem nicht lösen.",
     "s1_en": "Politics alone can't solve the problem.",
+    "s1_hint": "kann das Problem nicht lösen: modal verb in position 2, infinitive at the end.",
     "s2_de": "Er interessiert sich sehr für Politik und Umweltthemen.",
     "s2_en": "He's very interested in politics and environmental topics.",
+    "s2_hint": "für Politik: sich interessieren für + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +337,17 @@
     "de": "die Sendung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Sendungen",
     "en": "broadcast / show",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "In der Sendung ging es um den Klimawandel.",
     "s1_en": "The broadcast was about climate change.",
+    "s1_hint": "In der Sendung: in + Dativ — position (wo?), no movement. · um den Klimawandel: es geht um + Akkusativ is a fixed pair = it is about (der → den).",
     "s2_de": "Die Sendung wird live aus dem Studio übertragen.",
     "s2_en": "The show is broadcast live from the studio.",
+    "s2_hint": "aus dem Studio: aus always takes Dativ — from inside a place (das Studio → dem Studio). · wird: Passiv — wird + Partizip II (übertragen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +359,17 @@
     "de": "der Staat",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Staaten",
     "en": "state",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Staat fördert den Kauf von E-Autos.",
     "s1_en": "The state subsidises the purchase of electric cars.",
+    "s1_hint": "von E-Autos: von always takes Dativ — von + noun instead of a Genitiv (the purchase of e-cars).",
     "s2_de": "Ohne Unterstützung des Staates ist Umweltschutz schwierig.",
     "s2_en": "Without state support environmental protection is difficult.",
+    "s2_hint": "Ohne Unterstützung: ohne always takes Akkusativ. · des Staates: Genitiv masculine (der Staat → des Staates).",
     "sent_source": "claude"
   },
   {
@@ -331,14 +381,17 @@
     "de": "der Schutz",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "protection",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Schutz der Umwelt geht uns alle an.",
     "s1_en": "The protection of the environment concerns us all.",
+    "s1_hint": "der Umwelt: Genitiv feminine (die Umwelt → der Umwelt) — the protection of the environment.",
     "s2_de": "Zum Schutz der Tiere wurden neue Gesetze beschlossen.",
     "s2_en": "New laws were passed for the protection of animals.",
+    "s2_hint": "Zum Schutz: zu + Dativ (zum = zu dem) — zu here gives the purpose (for the protection). · der Tiere: Genitiv plural (die Tiere → der Tiere).",
     "sent_source": "claude"
   },
   {
@@ -350,14 +403,17 @@
     "de": "das Studio",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Studios",
     "en": "studio",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Gäste diskutieren im Studio über Umweltpolitik.",
     "s1_en": "The guests are discussing environmental politics in the studio.",
+    "s1_hint": "im Studio: in + Dativ (im = in dem) — position (wo?), no movement. · über Umweltpolitik: diskutieren über + Akkusativ is a fixed pair.",
     "s2_de": "Im Studio sitzen heute zwei Politiker und eine Wissenschaftlerin.",
     "s2_en": "In the studio today there are two politicians and a scientist.",
+    "s2_hint": "Im Studio: in + Dativ (im = in dem) — position (wo?) with sitzen, no movement.",
     "sent_source": "claude"
   },
   {
@@ -369,14 +425,17 @@
     "de": "das Thema",
     "article": "das",
     "plural": "Themen",
+    "plural_full": "die Themen",
     "en": "topic",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Umweltschutz ist ein aktuelles Thema.",
     "s1_en": "Environmental protection is a current topic.",
+    "s1_hint": "ein aktuelles Thema: neuter after ein — the adjective takes -es (das Thema).",
     "s2_de": "Beim Thema Klimawandel sind sich nicht alle einig.",
     "s2_en": "On the topic of climate change not everyone agrees.",
+    "s2_hint": "Beim Thema: bei + Dativ (beim = bei dem) — here bei = when it comes to.",
     "sent_source": "claude"
   },
   {
@@ -388,14 +447,17 @@
     "de": "die Technik",
     "article": "die",
     "plural": "-",
+    "plural_full": "die Techniken",
     "en": "technology",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Moderne Technik kann helfen, Energie zu sparen.",
     "s1_en": "Modern technology can help save energy.",
+    "s1_hint": "Energie zu sparen: Infinitiv mit zu after helfen — this zu is not the preposition zu.",
     "s2_de": "Die Technik der E-Autos verbessert sich ständig.",
     "s2_en": "The technology of electric cars is constantly improving.",
+    "s2_hint": "der E-Autos: Genitiv plural (die E-Autos → der E-Autos) — the technology of e-cars.",
     "sent_source": "claude"
   },
   {
@@ -407,14 +469,17 @@
     "de": "die Tüte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Tüten",
     "en": "(paper/plastic) bag",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Plastiktüten sollte man nicht mehr benutzen.",
     "s1_en": "You shouldn't use plastic bags any more.",
+    "s1_hint": "sollte man nicht mehr benutzen: modal verb in position 2, infinitive at the end.",
     "s2_de": "Ich nehme zum Einkaufen immer eine eigene Tüte mit.",
     "s2_en": "I always take my own bag when shopping.",
+    "s2_hint": "zum Einkaufen: zu + Dativ (zum = zu dem) — zum + verb used as a noun = for doing something. · mit: prefix of the separable verb mitnehmen — not the preposition mit.",
     "sent_source": "claude"
   },
   {
@@ -426,14 +491,17 @@
     "de": "die Umwelt",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "environment",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Jeder kann etwas für die Umwelt tun.",
     "s1_en": "Everyone can do something for the environment.",
+    "s1_hint": "für die Umwelt: für always takes Akkusativ.",
     "s2_de": "Billige Flüge sind schlecht für die Umwelt.",
     "s2_en": "Cheap flights are bad for the environment.",
+    "s2_hint": "für die Umwelt: für always takes Akkusativ — schlecht für = bad for.",
     "sent_source": "claude"
   },
   {
@@ -445,14 +513,17 @@
     "de": "der Umweltschutz",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "environmental protection",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Umweltschutz beginnt im eigenen Alltag.",
     "s1_en": "Environmental protection begins in your own everyday life.",
+    "s1_hint": "im eigenen Alltag: in + Dativ (im = in dem) — position (wo?), no movement.",
     "s2_de": "Für den Umweltschutz werden Milliarden ausgegeben.",
     "s2_en": "Billions are spent on environmental protection.",
+    "s2_hint": "Für den Umweltschutz: Geld ausgeben für + Akkusativ (der → den). · ausgegeben: Passiv — werden + Partizip II at the end.",
     "sent_source": "claude"
   },
   {
@@ -464,14 +535,17 @@
     "de": "die Veränderung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Veränderungen",
     "en": "change / alteration",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Kleine Veränderungen im Alltag können viel bewirken.",
     "s1_en": "Small changes in everyday life can achieve a lot.",
+    "s1_hint": "im Alltag: in + Dativ (im = in dem) — position (wo?), no movement.",
     "s2_de": "Die Gesellschaft hat Angst vor großen Veränderungen.",
     "s2_en": "Society is afraid of big changes.",
+    "s2_hint": "vor großen Veränderungen: Angst vor + Dativ is a fixed pair — Dativ plural without an article (großen Veränderungen).",
     "sent_source": "claude"
   },
   {
@@ -483,14 +557,17 @@
     "de": "die Verschmutzung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Verschmutzungen",
     "en": "pollution",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Verschmutzung der Luft hat deutlich zugenommen.",
     "s1_en": "Air pollution has increased considerably.",
+    "s1_hint": "der Luft: Genitiv feminine (die Luft → der Luft) — the pollution of the air.",
     "s2_de": "Gegen die Verschmutzung der Meere muss mehr getan werden.",
     "s2_en": "More has to be done against the pollution of the oceans.",
+    "s2_hint": "Gegen die Verschmutzung: gegen always takes Akkusativ. · der Meere: Genitiv plural (die Meere → der Meere).",
     "sent_source": "claude"
   },
   {
@@ -502,12 +579,14 @@
     "de": "die Wahl",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Wahlen",
     "en": "choice / election",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Bei der nächsten Wahl spielt das Klima eine große Rolle.",
     "s1_en": "In the next election the climate plays a big role.",
+    "s1_hint": "Bei der nächsten Wahl: bei always takes Dativ (die Wahl → der Wahl) — bei for an event or occasion.",
     "s2_de": "Wir haben die Wahl: weitermachen wie bisher oder etwas ändern.",
     "s2_en": "We have the choice: carry on as before or change something.",
     "sent_source": "claude"
@@ -521,14 +600,17 @@
     "de": "der Zuhörer",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Zuhörer",
     "en": "listener (audience)",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Zuhörer konnten in der Sendung Fragen stellen.",
     "s1_en": "The listeners could ask questions during the broadcast.",
+    "s1_hint": "in der Sendung: in + Dativ — position (wo?), no movement (die Sendung → der Sendung).",
     "s2_de": "Viele Zuhörer haben dem Politiker widersprochen.",
     "s2_en": "Many listeners contradicted the politician.",
+    "s2_hint": "dem Politiker: widersprechen takes Dativ (der Politiker → dem Politiker).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +628,10 @@
     "en_source": "book",
     "s1_de": "Das E-Auto lädt man am besten über Nacht auf.",
     "s1_en": "It's best to charge the electric car overnight.",
+    "s1_hint": "am besten: superlative of gut (am + -sten) — not a place. · über Nacht: fixed expression (overnight); auf at the end is the separable prefix of aufladen.",
     "s2_de": "Wo kann ich hier mein E-Bike aufladen?",
     "s2_en": "Where can I charge my e-bike here?",
+    "s2_hint": "kann ich hier mein E-Bike aufladen: modal verb + infinitive at the end — the separable verb stays in one piece.",
     "sent_source": "claude"
   },
   {
@@ -565,6 +649,7 @@
     "en_source": "book",
     "s1_de": "Wenn wir nichts ändern, wird es zu spät sein.",
     "s1_en": "If we don't change anything, it will be too late.",
+    "s1_hint": "Wenn wir nichts ändern, wird es: verb at the end of the wenn clause; the main clause then starts with its verb (wird … sein = Futur).",
     "s2_de": "Er hat seine Gewohnheiten komplett geändert.",
     "s2_en": "He completely changed his habits.",
     "sent_source": "claude"
@@ -586,6 +671,7 @@
     "s1_en": "The state subsidises environmentally friendly technology.",
     "s2_de": "E-Autos werden mit mehreren tausend Euro gefördert.",
     "s2_en": "Electric cars are subsidised with several thousand euros.",
+    "s2_hint": "mit mehreren tausend Euro: mit always takes Dativ (mehreren = Dativ plural). · gefördert: Passiv — werden + Partizip II at the end.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +689,10 @@
     "en_source": "book",
     "s1_de": "Im Winter frieren wir, weil wir weniger heizen.",
     "s1_en": "In winter we're cold because we heat less.",
+    "s1_hint": "Im Winter: in + Dativ for months and seasons (im = in dem). · weil wir weniger heizen: verb at the end of the weil clause.",
     "s2_de": "Zieh dich warm an, sonst frierst du draußen.",
     "s2_en": "Dress warmly, otherwise you'll be cold outside.",
+    "s2_hint": "Zieh dich warm an: Imperativ of the reflexive separable verb sich anziehen — an is the prefix, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +710,10 @@
     "en_source": "book",
     "s1_de": "Nicht jeder kann sich ein E-Auto leisten.",
     "s1_en": "Not everyone can afford an electric car.",
+    "s1_hint": "sich ein E-Auto leisten: sich etwas leisten — the reflexive pronoun is Dativ, the thing is Akkusativ.",
     "s2_de": "Wir können uns dieses Jahr keinen Flug leisten.",
     "s2_en": "We can't afford a flight this year.",
+    "s2_hint": "keinen Flug: Akkusativ masculine (kein Flug → keinen Flug) — uns is the Dativ reflexive pronoun of sich etwas leisten.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +731,10 @@
     "en_source": "book",
     "s1_de": "Die Politik muss den Klimawandel endlich ernst nehmen.",
     "s1_en": "Politics finally has to take climate change seriously.",
+    "s1_hint": "den Klimawandel: Akkusativ masculine (der Klimawandel → den Klimawandel) — object of ernst nehmen.",
     "s2_de": "Nimm die Warnungen der Wissenschaftler ernst!",
     "s2_en": "Take the scientists' warnings seriously!",
+    "s2_hint": "Nimm: Imperativ (du) of nehmen with the vowel change e → i (du nimmst → nimm).",
     "sent_source": "claude"
   },
   {
@@ -660,8 +752,10 @@
     "en_source": "book",
     "s1_de": "Dieses Problem kann kein Staat allein lösen.",
     "s1_en": "No state can solve this problem alone.",
+    "s1_hint": "Dieses Problem kann kein Staat: the object is in position 1 — the subject (kein Staat, Nominativ) comes after the verb.",
     "s2_de": "Mit moderner Technik lassen sich viele Probleme lösen.",
     "s2_en": "Many problems can be solved with modern technology.",
+    "s2_hint": "Mit moderner Technik: mit always takes Dativ — no article, so -er on moderner shows Dativ feminine. · lassen sich: sich lassen + infinitive = can be done.",
     "sent_source": "claude"
   },
   {
@@ -679,8 +773,10 @@
     "en_source": "book",
     "s1_de": "Sie haben recht, wir müssen unseren Lebensstil ändern.",
     "s1_en": "You're right, we have to change our lifestyle.",
+    "s1_hint": "unseren Lebensstil: Akkusativ masculine (unser Lebensstil → unseren Lebensstil) — direct object of ändern.",
     "s2_de": "Mit dieser Meinung hat er leider recht.",
     "s2_en": "With this opinion he's unfortunately right.",
+    "s2_hint": "Mit dieser Meinung: mit always takes Dativ (diese Meinung → dieser Meinung).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +794,10 @@
     "en_source": "book",
     "s1_de": "Wir können die Erde noch retten, wenn wir jetzt handeln.",
     "s1_en": "We can still save the earth if we act now.",
+    "s1_hint": "wenn wir jetzt handeln: verb at the end of the wenn clause.",
     "s2_de": "Jeder kleine Schritt hilft, die Umwelt zu retten.",
     "s2_en": "Every small step helps to save the environment.",
+    "s2_hint": "die Umwelt zu retten: Infinitiv mit zu after helfen — this zu is not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -717,8 +815,10 @@
     "en_source": "book",
     "s1_de": "Der Staat will die Kosten für E-Autos senken.",
     "s1_en": "The state wants to lower the costs of electric cars.",
+    "s1_hint": "für E-Autos: für always takes Akkusativ — Kosten für = costs for.",
     "s2_de": "Wie können wir unseren Energieverbrauch senken?",
     "s2_en": "How can we lower our energy consumption?",
+    "s2_hint": "unseren Energieverbrauch: Akkusativ masculine (unser → unseren) — direct object of senken.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +836,10 @@
     "en_source": "book",
     "s1_de": "Wir müssen die Natur für unsere Kinder schützen.",
     "s1_en": "We have to protect nature for our children.",
+    "s1_hint": "für unsere Kinder: für always takes Akkusativ.",
     "s2_de": "Neue Gesetze sollen die Umwelt besser schützen.",
     "s2_en": "New laws are supposed to protect the environment better.",
+    "s2_hint": "sollen die Umwelt besser schützen: modal verb in position 2, infinitive at the end.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +857,10 @@
     "en_source": "book",
     "s1_de": "Der Staat unterstützt Familien beim Kauf eines E-Autos.",
     "s1_en": "The state supports families when buying an electric car.",
+    "s1_hint": "beim Kauf: bei + Dativ (beim = bei dem) — bei = when doing something. · eines E-Autos: Genitiv neuter (ein E-Auto → eines E-Autos).",
     "s2_de": "Ich unterstütze diese Meinung voll und ganz.",
     "s2_en": "I fully support this opinion.",
+    "s2_hint": "unterstütze: unterstützen is not separable — unter- stays on the verb (ich unterstütze, not ich stütze … unter).",
     "sent_source": "claude"
   },
   {
@@ -776,6 +880,7 @@
     "s1_en": "Old cars pollute the air particularly heavily.",
     "s2_de": "Die Flüsse wurden jahrzehntelang verschmutzt.",
     "s2_en": "The rivers were polluted for decades.",
+    "s2_hint": "wurden jahrzehntelang verschmutzt: Passiv in the past — wurden + Partizip II (no ge- because of the prefix ver-).",
     "sent_source": "claude"
   },
   {
@@ -793,8 +898,10 @@
     "en_source": "book",
     "s1_de": "Die Luftqualität hat sich deutlich verbessert.",
     "s1_en": "The air quality has improved considerably.",
+    "s1_hint": "hat sich deutlich verbessert: reflexive verb sich verbessern — Perfekt with haben, Partizip II without ge- (prefix ver-).",
     "s2_de": "Neue Technik verbessert die Reichweite der E-Autos.",
     "s2_en": "New technology improves the range of electric cars.",
+    "s2_hint": "der E-Autos: Genitiv plural (die E-Autos → der E-Autos) — the range of the e-cars.",
     "sent_source": "claude"
   },
   {
@@ -812,8 +919,10 @@
     "en_source": "book",
     "s1_de": "Wir werfen viel zu viele Lebensmittel weg.",
     "s1_en": "We throw away far too much food.",
+    "s1_hint": "weg: prefix of the separable verb wegwerfen — it goes to the end of the main clause.",
     "s2_de": "Alte Handys sollte man nicht einfach wegwerfen.",
     "s2_en": "You shouldn't just throw old phones away.",
+    "s2_hint": "sollte man nicht einfach wegwerfen: modal verb in position 2, infinitive at the end — the separable verb stays in one piece.",
     "sent_source": "claude"
   },
   {
@@ -831,8 +940,10 @@
     "en_source": "book",
     "s1_de": "Ich stimme dir zu, das Thema ist wichtig.",
     "s1_en": "I agree with you, the topic is important.",
+    "s1_hint": "stimme dir zu: zustimmen takes Dativ (du → dir) — zu is the separable prefix here, not the preposition.",
     "s2_de": "Die Zuhörer stimmten dem Politiker nicht zu.",
     "s2_en": "The listeners didn't agree with the politician.",
+    "s2_hint": "dem Politiker: zustimmen takes Dativ (der Politiker → dem Politiker) — zu at the end is the separable prefix, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -850,8 +961,10 @@
     "en_source": "book",
     "s1_de": "Der Klimawandel ist ein sehr aktuelles Thema.",
     "s1_en": "Climate change is a very current topic.",
+    "s1_hint": "ein sehr aktuelles Thema: neuter after ein — the adjective takes -es (das Thema).",
     "s2_de": "Die aktuellen Zahlen zur Verschmutzung sind erschreckend.",
     "s2_en": "The current pollution figures are alarming.",
+    "s2_hint": "zur Verschmutzung: zu + Dativ (zur = zu der) — here zu = on / about a topic (figures on pollution).",
     "sent_source": "claude"
   },
   {
@@ -869,6 +982,7 @@
     "en_source": "book",
     "s1_de": "Die Veränderungen sind bereits deutlich zu sehen.",
     "s1_en": "The changes can already be clearly seen.",
+    "s1_hint": "sind bereits deutlich zu sehen: sein + zu + infinitive = can be seen — this zu is not the preposition zu.",
     "s2_de": "Viele Städte haben bereits mehr Ladestationen gebaut.",
     "s2_en": "Many cities have already built more charging stations.",
     "sent_source": "claude"
@@ -888,6 +1002,7 @@
     "en_source": "book",
     "s1_de": "E-Autos müssen für alle bezahlbar werden.",
     "s1_en": "Electric cars have to become affordable for everyone.",
+    "s1_hint": "für alle: für always takes Akkusativ.",
     "s2_de": "Umweltfreundliche Produkte sind nicht immer bezahlbar.",
     "s2_en": "Environmentally friendly products aren't always affordable.",
     "sent_source": "claude"
@@ -907,8 +1022,10 @@
     "en_source": "book",
     "s1_de": "Die Folgen des Klimawandels sind deutlich sichtbar.",
     "s1_en": "The consequences of climate change are clearly visible.",
+    "s1_hint": "des Klimawandels: Genitiv masculine (der Klimawandel → des Klimawandels) — the consequences of climate change.",
     "s2_de": "Die Preise sind deutlich gestiegen.",
     "s2_en": "The prices have risen considerably.",
+    "s2_hint": "sind deutlich gestiegen: Perfekt with sein — steigen is a change of state.",
     "sent_source": "claude"
   },
   {
@@ -926,8 +1043,10 @@
     "en_source": "book",
     "s1_de": "Die Lage ist ernster, als viele glauben.",
     "s1_en": "The situation is more serious than many believe.",
+    "s1_hint": "ernster, als viele glauben: comparative + als — and the verb goes to the end of the als clause.",
     "s2_de": "Das ist ein ernstes Thema, über das wir sprechen müssen.",
     "s2_en": "That's a serious topic we have to talk about.",
+    "s2_hint": "über das: sprechen über + Akkusativ is a fixed pair — das is the relative pronoun (refers to das Thema); the verb goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -945,8 +1064,10 @@
     "en_source": "book",
     "s1_de": "Nur gemeinsam können wir die Umwelt schützen.",
     "s1_en": "Only together can we protect the environment.",
+    "s1_hint": "Nur gemeinsam können wir: verb in position 2 — the adverb is first, so the subject comes after the verb.",
     "s2_de": "Die Staaten müssen gemeinsam eine Lösung finden.",
     "s2_en": "The states have to find a solution together.",
+    "s2_hint": "müssen gemeinsam eine Lösung finden: modal verb in position 2, infinitive at the end.",
     "sent_source": "claude"
   },
   {
@@ -964,8 +1085,10 @@
     "en_source": "book",
     "s1_de": "Die Kosten für Strom sind beim E-Bike gering.",
     "s1_en": "The electricity costs for an e-bike are low.",
+    "s1_hint": "für Strom: für always takes Akkusativ — Kosten für = costs for. · beim E-Bike: bei + Dativ (beim = bei dem) — here bei = in the case of.",
     "s2_de": "Der Unterschied ist geringer, als man denkt.",
     "s2_en": "The difference is smaller than you think.",
+    "s2_hint": "geringer, als man denkt: comparative + als — and the verb goes to the end of the als clause.",
     "sent_source": "claude"
   },
   {
@@ -983,8 +1106,10 @@
     "en_source": "book",
     "s1_de": "Durchschnittlich fährt ein Deutscher 12.000 Kilometer pro Jahr.",
     "s1_en": "On average a German drives 12,000 kilometres a year.",
+    "s1_hint": "pro Jahr: pro (= per) is used without an article.",
     "s2_de": "Die Temperatur ist durchschnittlich um ein Grad gestiegen.",
     "s2_en": "The temperature has risen by one degree on average.",
+    "s2_hint": "um ein Grad: um + Akkusativ — um gives the amount of a change (risen by one degree). · gestiegen: Perfekt with sein (ist gestiegen).",
     "sent_source": "claude"
   },
   {
@@ -1002,8 +1127,10 @@
     "en_source": "book",
     "s1_de": "Mit dem Zug zu reisen ist umweltfreundlicher als zu fliegen.",
     "s1_en": "Travelling by train is more environmentally friendly than flying.",
+    "s1_hint": "Mit dem Zug: mit always takes Dativ — mit for a means of transport (der Zug → dem Zug). · zu reisen: Infinitiv mit zu — not the preposition zu.",
     "s2_de": "Wir versuchen, umweltfreundlicher zu leben.",
     "s2_en": "We're trying to live in a more environmentally friendly way.",
+    "s2_hint": "umweltfreundlicher zu leben: Infinitiv mit zu after versuchen — this zu is not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -1021,8 +1148,10 @@
     "en_source": "book",
     "s1_de": "Nachhaltige Mode liegt gerade voll im Trend.",
     "s1_en": "Sustainable fashion is really in vogue right now.",
+    "s1_hint": "im Trend: im Trend liegen is a fixed expression — in + Dativ (im = in dem).",
     "s2_de": "E-Bikes liegen seit Jahren im Trend.",
     "s2_en": "E-bikes have been trendy for years.",
+    "s2_hint": "seit Jahren: seit + Dativ — started in the past and still going on (Dativ plural: Jahren). · im Trend: im Trend liegen is a fixed expression (im = in dem).",
     "sent_source": "claude"
   }
 ]

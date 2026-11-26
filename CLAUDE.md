@@ -39,15 +39,26 @@ spoken automatically. Do not add any dependency or feature that violates this.
   "de": "der Abflug",        // German, includes article for nouns
   "article": "der",          // "" for non-nouns
   "plural": "¨e",            // marker as printed; "" when not applicable
+  "plural_full": "die Abflüge", // nouns only: full plural with article, or "(no plural)" / "(plural only)"
   "en": "departure",
   "type": "word",            // "word" | "phrase"
   "topic": "Reisevokabular",
   "en_source": "book",
   "s1_de": "…", "s1_en": "…", // example sentence 1 + gloss
+  "s1_hint": "um 14 Uhr: um + Akkusativ for clock times.", // optional grammar notes for s1
   "s2_de": "…", "s2_en": "…", // example sentence 2 + gloss
+  "s2_hint": "…",             // optional grammar notes for s2
   "sent_source": "claude"
 }
 ```
+
+`plural_full`, `s1_hint`, `s2_hint` were added in v1.6.0 (authored, not from the
+book). In the data the marker `-` means both "plural identical" and "singular
+only", so `plural_full` is hand-set for the uncountable nouns — do not derive
+it from the marker at runtime. A hint is 1–3 notes joined with ` · `; each note
+is `<fragment copied from the sentence>: <rule> — <reason>` (mainly preposition
++ case and why that preposition). Hints must be correct German grammar; leave
+the field out rather than guess.
 
 Cards do **not** contain `lesson_number` or `source_file` (those exist only on
 catalogue entries). ~200 cards have empty `article`/`plural` (phrases/verbs) —
@@ -119,6 +130,12 @@ everything else is optional and displayed when present.
 Never change these shapes without a migration; progress is keyed by card `id`
 and must survive deck re-imports.
 
+**Releases must never alter the user's progress on their phone.** Before every
+push confirm: the set of card ids and `SP-…` ids is unchanged versus `git HEAD`
+(nothing renamed or removed), no `dd.*` key or record shape changed, deck data
+changes are additive (new optional fields), nothing writes progress on load,
+and the site URL is unchanged.
+
 ## When changing anything
 
 - Bump `CACHE_VERSION` in `sw.js` for ANY change to app files or deck data,
@@ -158,6 +175,11 @@ and must survive deck re-imports.
     bookmarks survive export/import.
 14. Progress tab: per-level "N / 10 lessons complete" bars; a deck shows
     ✓ Complete only when it has 0 unseen AND 0 due cards.
+16. Noun cards show "Plural: die Abflüge (¨e)" with its own speaker button
+    (front and back in DE→EN, back in EN→DE, and in Browse); uncountable
+    nouns show "No plural — singular only". Example sentences show their
+    grammar notes underneath on the card back and in Browse; cards without
+    hints (imported decks) look as before.
 15. Sentence practice (Home → ✍️): theme buttons toggle (last one can't be
     deselected); the level slider updates label, grammar list and count and
     persists; a session shows ≤ 12 sentences. A wrong answer shows the marked

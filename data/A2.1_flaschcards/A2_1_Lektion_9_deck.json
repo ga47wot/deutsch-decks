@@ -8,12 +8,14 @@
     "de": "das Besteck",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Bestecke",
     "en": "cutlery / silverware",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Das Besteck liegt neben dem Teller.",
     "s1_en": "The cutlery is next to the plate.",
+    "s1_hint": "neben dem Teller: neben + Dativ — position (wo?) with liegen (der Teller → dem Teller).",
     "s2_de": "Hier fehlt noch das Besteck.",
     "s2_en": "The cutlery is still missing here.",
     "sent_source": "claude"
@@ -27,14 +29,17 @@
     "de": "die Gabel",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Gabeln",
     "en": "fork",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Mir fehlt eine Gabel.",
     "s1_en": "I'm missing a fork.",
+    "s1_hint": "Mir fehlt eine Gabel: fehlen takes Dativ for the person (ich → mir); the missing thing is the subject.",
     "s2_de": "Kann ich bitte eine neue Gabel haben?",
     "s2_en": "Can I have a new fork, please?",
+    "s2_hint": "eine neue Gabel: adjective ending -e after eine — feminine Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +51,17 @@
     "de": "der Löffel",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Löffel",
     "en": "spoon",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Für die Suppe brauche ich einen Löffel.",
     "s1_en": "For the soup I need a spoon.",
+    "s1_hint": "Für die Suppe: für always takes Akkusativ (feminine die stays die). · einen Löffel: Akkusativ masculine (der Löffel → einen Löffel).",
     "s2_de": "Der Löffel ist mir runtergefallen.",
     "s2_en": "I dropped the spoon.",
+    "s2_hint": "ist mir runtergefallen: Perfekt with sein — fallen is a verb of movement; mir (Dativ) shows who it happened to.",
     "sent_source": "claude"
   },
   {
@@ -65,6 +73,7 @@
     "de": "das Messer",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Messer",
     "en": "knife",
     "type": "word",
     "topic": "Im Restaurant",
@@ -73,6 +82,7 @@
     "s1_en": "The knife isn't sharp.",
     "s2_de": "Vorsicht mit dem Messer!",
     "s2_en": "Careful with the knife!",
+    "s2_hint": "mit dem Messer: mit always takes Dativ (das Messer → dem Messer).",
     "sent_source": "claude"
   },
   {
@@ -84,6 +94,7 @@
     "de": "der Teller",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Teller",
     "en": "plate",
     "type": "word",
     "topic": "Im Restaurant",
@@ -92,6 +103,7 @@
     "s1_en": "The plate is still hot.",
     "s2_de": "Auf dem Teller liegt zu viel Essen.",
     "s2_en": "There's too much food on the plate.",
+    "s2_hint": "Auf dem Teller: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface. · zu viel: zu before viel means too (much) — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -103,14 +115,17 @@
     "de": "die Schüssel",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Schüsseln",
     "en": "bowl",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Der Salat kommt in eine große Schüssel.",
     "s1_en": "The salad goes in a big bowl.",
+    "s1_hint": "in eine große Schüssel: in + Akkusativ — movement into something (wohin?): the salad goes into a bowl.",
     "s2_de": "Die Suppe wird in einer Schüssel serviert.",
     "s2_en": "The soup is served in a bowl.",
+    "s2_hint": "in einer Schüssel: in + Dativ — position (wo?), no movement (eine → einer). · wird in einer Schüssel serviert: Passiv — werden + participle at the end (is served).",
     "sent_source": "claude"
   },
   {
@@ -122,14 +137,17 @@
     "de": "die Serviette",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Servietten",
     "en": "napkin",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Die Servietten liegen auf dem Tisch.",
     "s1_en": "The napkins are on the table.",
+    "s1_hint": "auf dem Tisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface.",
     "s2_de": "Kann ich bitte eine Serviette haben?",
     "s2_en": "Can I have a napkin, please?",
+    "s2_hint": "Kann ich bitte eine Serviette haben: modal verb first in a yes/no question, infinitive (haben) at the end.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +159,17 @@
     "de": "das Salz",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Salze",
     "en": "salt",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Kannst du mir bitte das Salz geben?",
     "s1_en": "Can you pass me the salt, please?",
+    "s1_hint": "Kannst du mir bitte das Salz geben: mir is Dativ (the person who gets it), das Salz is Akkusativ; infinitive at the end.",
     "s2_de": "In der Suppe ist zu viel Salz.",
     "s2_en": "There's too much salt in the soup.",
+    "s2_hint": "In der Suppe: in + Dativ — position (wo?), inside (die Suppe → der Suppe). · zu viel: zu before viel means too (much) — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +181,17 @@
     "de": "der Pfeffer",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "pepper",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Ich esse mein Steak mit viel Pfeffer.",
     "s1_en": "I eat my steak with a lot of pepper.",
+    "s1_hint": "mit viel Pfeffer: mit always takes Dativ — viel has no ending here.",
     "s2_de": "Salz und Pfeffer stehen auf dem Tisch.",
     "s2_en": "Salt and pepper are on the table.",
+    "s2_hint": "auf dem Tisch: auf + Dativ — position (wo?) with stehen; auf for a horizontal surface.",
     "sent_source": "claude"
   },
   {
@@ -179,6 +203,7 @@
     "de": "die Speisekarte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Speisekarten",
     "en": "menu",
     "type": "word",
     "topic": "Im Restaurant",
@@ -187,6 +212,7 @@
     "s1_en": "The menu, please!",
     "s2_de": "Auf der Speisekarte gibt es auch vegetarische Gerichte.",
     "s2_en": "On the menu there are also vegetarian dishes.",
+    "s2_hint": "Auf der Speisekarte: auf + Dativ — position (wo?): written on the menu (die → der). · vegetarische Gerichte: es gibt takes Akkusativ; ending -e in the plural without article.",
     "sent_source": "claude"
   },
   {
@@ -198,6 +224,7 @@
     "de": "das Menü",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Menüs",
     "en": "set meal",
     "type": "word",
     "topic": "Im Restaurant",
@@ -206,6 +233,7 @@
     "s1_en": "The set meal has three courses.",
     "s2_de": "Ich nehme das Menü mit Suppe und Fisch.",
     "s2_en": "I'll have the set meal with soup and fish.",
+    "s2_hint": "mit Suppe und Fisch: mit always takes Dativ — no article here, so no ending to see.",
     "sent_source": "claude"
   },
   {
@@ -217,14 +245,17 @@
     "de": "die Speise",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Speisen",
     "en": "dish",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Diese Speise ist eine Spezialität aus Bayern.",
     "s1_en": "This dish is a speciality from Bavaria.",
+    "s1_hint": "aus Bayern: aus always takes Dativ — aus for origin; no article here.",
     "s2_de": "Warme Speisen gibt es bis 22 Uhr.",
     "s2_en": "Hot dishes are available until 10 p.m.",
+    "s2_hint": "bis 22 Uhr: bis for a time limit (until) — bis takes Akkusativ and is used here without an article.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +267,17 @@
     "de": "das Gericht",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Gerichte",
     "en": "dish",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Welches Gericht kannst du empfehlen?",
     "s1_en": "Which dish can you recommend?",
+    "s1_hint": "kannst du empfehlen: modal verb in position 2 (after Welches Gericht), infinitive (empfehlen) at the end.",
     "s2_de": "Mein Lieblingsgericht ist Schnitzel mit Pommes.",
     "s2_en": "My favourite dish is schnitzel with fries.",
+    "s2_hint": "mit Pommes: mit always takes Dativ — no article here, so no ending to see.",
     "sent_source": "claude"
   },
   {
@@ -255,14 +289,17 @@
     "de": "die Vorspeise",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Vorspeisen",
     "en": "starter / appetizer",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Als Vorspeise nehme ich die Suppe.",
     "s1_en": "As a starter I'll have the soup.",
+    "s1_hint": "Als Vorspeise: als + noun without article = as (a starter) — als is not a preposition and changes no case.",
     "s2_de": "Möchten Sie eine Vorspeise bestellen?",
     "s2_en": "Would you like to order a starter?",
+    "s2_hint": "Möchten Sie eine Vorspeise bestellen: möchten works like a modal verb — the infinitive (bestellen) goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -274,12 +311,14 @@
     "de": "die Hauptspeise",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Hauptspeisen",
     "en": "main course / dish",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Als Hauptspeise gibt es Fisch mit Reis.",
     "s1_en": "For the main course there's fish with rice.",
+    "s1_hint": "mit Reis: mit always takes Dativ — no article here, so no ending to see.",
     "s2_de": "Die Hauptspeise war wirklich lecker.",
     "s2_en": "The main course was really tasty.",
     "sent_source": "claude"
@@ -293,14 +332,17 @@
     "de": "das Hauptgericht",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Hauptgerichte",
     "en": "main course / dish",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Das Hauptgericht kommt in zehn Minuten.",
     "s1_en": "The main course is coming in ten minutes.",
+    "s1_hint": "in zehn Minuten: in + Dativ for a point in the future (in ten minutes' time).",
     "s2_de": "Als Hauptgericht empfehle ich die Schweinshaxe.",
     "s2_en": "As a main course I recommend the pork knuckle.",
+    "s2_hint": "Als Hauptgericht: als + noun without article = as (the main course) — als is not a preposition and changes no case.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +354,17 @@
     "de": "die Beilage",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Beilagen",
     "en": "side dish",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Als Beilage nehme ich Pommes.",
     "s1_en": "As a side dish I'll have fries.",
+    "s1_hint": "Als Beilage: als + noun without article = as (a side dish) — als is not a preposition and changes no case.",
     "s2_de": "Welche Beilagen gibt es zum Steak?",
     "s2_en": "What side dishes are there with the steak?",
+    "s2_hint": "zum Steak: zu + Dativ (zum = zu dem) — zu for food or drink that goes together with something.",
     "sent_source": "claude"
   },
   {
@@ -331,6 +376,7 @@
     "de": "das Getränk",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Getränke",
     "en": "beverage",
     "type": "word",
     "topic": "Im Restaurant",
@@ -339,6 +385,7 @@
     "s1_en": "The drinks are coming right away.",
     "s2_de": "Welches Getränk möchten Sie?",
     "s2_en": "Which beverage would you like?",
+    "s2_hint": "Welches Getränk: welch- takes the ending of the article (das Getränk → welches Getränk).",
     "sent_source": "claude"
   },
   {
@@ -350,14 +397,17 @@
     "de": "der Nachtisch",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Nachtische",
     "en": "dessert",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Zum Nachtisch gibt es Eis.",
     "s1_en": "For dessert there's ice cream.",
+    "s1_hint": "Zum Nachtisch: zu + Dativ (zum = zu dem) — zu for a course of a meal (for dessert).",
     "s2_de": "Möchtet ihr noch einen Nachtisch?",
     "s2_en": "Would you like a dessert?",
+    "s2_hint": "einen Nachtisch: Akkusativ masculine (der Nachtisch → einen Nachtisch).",
     "sent_source": "claude"
   },
   {
@@ -369,14 +419,17 @@
     "de": "das Dessert",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Desserts",
     "en": "dessert",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Das Dessert war das Beste am Menü.",
     "s1_en": "The dessert was the best part of the meal.",
+    "s1_hint": "am Menü: an + Dativ (am = an dem) — das Beste an etwas = the best thing about something.",
     "s2_de": "Als Dessert nehme ich den Schokoladenkuchen.",
     "s2_en": "For dessert I'll have the chocolate cake.",
+    "s2_hint": "den Schokoladenkuchen: Akkusativ masculine (der Schokoladenkuchen → den Schokoladenkuchen).",
     "sent_source": "claude"
   },
   {
@@ -388,6 +441,7 @@
     "de": "die Bedienung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Bedienungen",
     "en": "waiter / waitress",
     "type": "word",
     "topic": "Im Restaurant",
@@ -396,6 +450,7 @@
     "s1_en": "The waitress was very friendly.",
     "s2_de": "Wir warten schon lange auf die Bedienung.",
     "s2_en": "We've been waiting for the waiter for a long time.",
+    "s2_hint": "auf die Bedienung: warten auf + Akkusativ is a fixed pair (not für).",
     "sent_source": "claude"
   },
   {
@@ -407,6 +462,7 @@
     "de": "der Kellner",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Kellner",
     "en": "waiter",
     "type": "word",
     "topic": "Im Restaurant",
@@ -415,6 +471,7 @@
     "s1_en": "The waiter brings the menu.",
     "s2_de": "Wir geben dem Kellner Trinkgeld.",
     "s2_en": "We give the waiter a tip.",
+    "s2_hint": "dem Kellner: Dativ for the person who gets something (der Kellner → dem Kellner).",
     "sent_source": "claude"
   },
   {
@@ -426,14 +483,17 @@
     "de": "die Kellnerin",
     "article": "die",
     "plural": "-nen",
+    "plural_full": "die Kellnerinnen",
     "en": "waitress",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Die Kellnerin empfiehlt den Fisch.",
     "s1_en": "The waitress recommends the fish.",
+    "s1_hint": "den Fisch: Akkusativ masculine (der Fisch → den Fisch).",
     "s2_de": "Ich frage die Kellnerin nach der Rechnung.",
     "s2_en": "I'll ask the waitress for the bill.",
+    "s2_hint": "nach der Rechnung: fragen nach + Dativ (to ask for) is a fixed pair — nach always takes Dativ (die → der).",
     "sent_source": "claude"
   },
   {
@@ -445,14 +505,17 @@
     "de": "der Gast",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Gäste",
     "en": "guest",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Am Samstag sind viele Gäste im Restaurant.",
     "s1_en": "On Saturday there are many guests in the restaurant.",
+    "s1_hint": "Am Samstag: an + Dativ for days and dates (am = an dem). · im Restaurant: in + Dativ (im = in dem) — position (wo?), inside.",
     "s2_de": "Der Gast am Nebentisch bestellt Weißwein.",
     "s2_en": "The guest at the next table is ordering white wine.",
+    "s2_hint": "am Nebentisch: an + Dativ (am = an dem) — position (wo?): you sit at a table (an), not on it.",
     "sent_source": "claude"
   },
   {
@@ -464,14 +527,17 @@
     "de": "die Geduld",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "patience",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Einen Moment bitte, haben Sie etwas Geduld.",
     "s1_en": "One moment please, have a little patience.",
+    "s1_hint": "Einen Moment: Akkusativ masculine (der Moment → einen Moment) — a length of time without preposition is Akkusativ.",
     "s2_de": "Beim Warten braucht man Geduld.",
     "s2_en": "When waiting you need patience.",
+    "s2_hint": "Beim Warten: bei + Dativ (beim = bei dem) — beim + verb used as a noun = while doing something.",
     "sent_source": "claude"
   },
   {
@@ -483,14 +549,17 @@
     "de": "die Reservierung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Reservierungen",
     "en": "reservation",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Wir haben eine Reservierung für vier Personen.",
     "s1_en": "We have a reservation for four people.",
+    "s1_hint": "für vier Personen: für always takes Akkusativ.",
     "s2_de": "Ohne Reservierung bekommt man hier keinen Tisch.",
     "s2_en": "Without a reservation you won't get a table here.",
+    "s2_hint": "Ohne Reservierung: ohne always takes Akkusativ — often used without an article. · keinen Tisch: Akkusativ masculine (der Tisch → keinen Tisch).",
     "sent_source": "claude"
   },
   {
@@ -502,6 +571,7 @@
     "de": "die Rechnung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Rechnungen",
     "en": "bill / check",
     "type": "word",
     "topic": "Im Restaurant",
@@ -510,6 +580,7 @@
     "s1_en": "The bill, please!",
     "s2_de": "Können wir die Rechnung getrennt bezahlen?",
     "s2_en": "Can we pay the bill separately?",
+    "s2_hint": "Können wir die Rechnung getrennt bezahlen: modal verb first in a yes/no question, infinitive (bezahlen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -521,6 +592,7 @@
     "de": "das Trinkgeld",
     "article": "das",
     "plural": "-er",
+    "plural_full": "die Trinkgelder",
     "en": "tip",
     "type": "word",
     "topic": "Im Restaurant",
@@ -529,6 +601,7 @@
     "s1_en": "We give a ten percent tip.",
     "s2_de": "Das Trinkgeld liegt auf dem Tisch.",
     "s2_en": "The tip is on the table.",
+    "s2_hint": "auf dem Tisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface.",
     "sent_source": "claude"
   },
   {
@@ -540,12 +613,14 @@
     "de": "die Kräuterbutter",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "herb butter",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Zum Steak gibt es Kräuterbutter.",
     "s1_en": "With the steak there's herb butter.",
+    "s1_hint": "Zum Steak: zu + Dativ (zum = zu dem) — zu for food or drink that goes together with something.",
     "s2_de": "Die Kräuterbutter schmeckt sehr gut.",
     "s2_en": "The herb butter tastes very good.",
     "sent_source": "claude"
@@ -559,14 +634,17 @@
     "de": "die Nudel",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Nudeln",
     "en": "noodle / pasta",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Die Nudeln sind mit Tomatensoße.",
     "s1_en": "The pasta is with tomato sauce.",
+    "s1_hint": "mit Tomatensoße: mit always takes Dativ — no article here, so no ending to see.",
     "s2_de": "Als Kind habe ich nur Nudeln gegessen.",
     "s2_en": "As a child I only ate pasta.",
+    "s2_hint": "Als Kind: als + noun without article = as a child — als is not a preposition and changes no case.",
     "sent_source": "claude"
   },
   {
@@ -578,12 +656,14 @@
     "de": "die Pommes (frites)",
     "article": "die",
     "plural": "",
+    "plural_full": "(plural only)",
     "en": "French fries",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Einmal Pommes mit Ketchup, bitte.",
     "s1_en": "One portion of fries with ketchup, please.",
+    "s1_hint": "mit Ketchup: mit always takes Dativ — no article here, so no ending to see.",
     "s2_de": "Die Pommes hier sind sehr knusprig.",
     "s2_en": "The fries here are very crispy.",
     "sent_source": "claude"
@@ -597,14 +677,17 @@
     "de": "die Soße",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Soßen",
     "en": "sauce",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Die Soße ist ein bisschen zu salzig.",
     "s1_en": "The sauce is a little too salty.",
+    "s1_hint": "zu salzig: zu before an adjective means too — not the preposition zu.",
     "s2_de": "Welche Soße möchten Sie zu den Pommes?",
     "s2_en": "Which sauce would you like with the fries?",
+    "s2_hint": "zu den Pommes: zu + Dativ — zu for something that goes together with food; den is Dativ plural here.",
     "sent_source": "claude"
   },
   {
@@ -616,6 +699,7 @@
     "de": "die Suppe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Suppen",
     "en": "soup",
     "type": "word",
     "topic": "Im Restaurant",
@@ -624,6 +708,7 @@
     "s1_en": "Today's soup is tomato soup.",
     "s2_de": "Ich esse im Winter gern Suppe.",
     "s2_en": "In winter I like eating soup.",
+    "s2_hint": "im Winter: in + Dativ for months and seasons (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -635,14 +720,17 @@
     "de": "der Weißwein",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Weißweine",
     "en": "white wine",
     "type": "word",
     "topic": "Im Restaurant",
     "en_source": "book",
     "s1_de": "Zum Fisch trinken wir Weißwein.",
     "s1_en": "With the fish we drink white wine.",
+    "s1_hint": "Zum Fisch: zu + Dativ (zum = zu dem) — zu for food or drink that goes together with something.",
     "s2_de": "Ein Glas Weißwein, bitte.",
     "s2_en": "A glass of white wine, please.",
+    "s2_hint": "Ein Glas Weißwein: after a quantity the noun follows directly — no von and no article.",
     "sent_source": "claude"
   },
   {
@@ -662,6 +750,7 @@
     "s1_en": "That's 28 euros. - 30, keep the change.",
     "s2_de": "Ich gebe dem Kellner 20 Euro und sage: Stimmt so.",
     "s2_en": "I give the waiter 20 euros and say: keep the change.",
+    "s2_hint": "dem Kellner: Dativ for the person who gets something (der Kellner → dem Kellner).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +787,10 @@
     "en_source": "book",
     "s1_de": "Ich achte auf gesunde Ernährung.",
     "s1_en": "I pay attention to healthy nutrition.",
+    "s1_hint": "auf gesunde Ernährung: achten auf + Akkusativ is a fixed pair (feminine Akkusativ without article, adjective ending -e).",
     "s2_de": "Achten Sie bitte auf Ihre Sachen.",
     "s2_en": "Please watch out for your belongings.",
+    "s2_hint": "auf Ihre Sachen: achten auf + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -717,8 +808,10 @@
     "en_source": "book",
     "s1_de": "Er ärgert sich über die lange Wartezeit.",
     "s1_en": "He's annoyed about the long wait.",
+    "s1_hint": "über die lange Wartezeit: sich ärgern über + Akkusativ is a fixed pair.",
     "s2_de": "Ich habe mich über die Rechnung geärgert.",
     "s2_en": "I was annoyed about the bill.",
+    "s2_hint": "über die Rechnung: sich ärgern über + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +829,10 @@
     "en_source": "book",
     "s1_de": "Wir möchten gern bestellen.",
     "s1_en": "We'd like to order.",
+    "s1_hint": "möchten gern bestellen: möchten works like a modal verb — the infinitive (bestellen) goes to the end.",
     "s2_de": "Ich habe eine Suppe als Vorspeise bestellt.",
     "s2_en": "I ordered a soup as a starter.",
+    "s2_hint": "bestellt: participle without ge- because of the prefix be-.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +850,10 @@
     "en_source": "book",
     "s1_de": "Wir möchten bitte bezahlen.",
     "s1_en": "We'd like to pay, please.",
+    "s1_hint": "möchten bitte bezahlen: möchten works like a modal verb — the infinitive (bezahlen) goes to the end.",
     "s2_de": "Er hat die Rechnung schon bezahlt.",
     "s2_en": "He's already paid the bill.",
+    "s2_hint": "bezahlt: participle without ge- because of the prefix be-.",
     "sent_source": "claude"
   },
   {
@@ -774,8 +871,10 @@
     "en_source": "book",
     "s1_de": "Ich bitte den Kellner um die Rechnung.",
     "s1_en": "I'm asking the waiter for the bill.",
+    "s1_hint": "um die Rechnung: bitten um + Akkusativ (to ask for) is a fixed pair. · den Kellner: Akkusativ masculine — the person you ask (der Kellner → den Kellner).",
     "s2_de": "Darf ich Sie um etwas Geduld bitten?",
     "s2_en": "May I ask you for a little patience?",
+    "s2_hint": "um etwas Geduld: bitten um + Akkusativ (to ask for) is a fixed pair — um always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +892,10 @@
     "en_source": "book",
     "s1_de": "Denk bitte an die Reservierung!",
     "s1_en": "Please remember the reservation!",
+    "s1_hint": "an die Reservierung: denken an + Akkusativ is a fixed pair.",
     "s2_de": "Ich denke oft an unseren Urlaub.",
     "s2_en": "I often think of our holiday.",
+    "s2_hint": "an unseren Urlaub: denken an + Akkusativ is a fixed pair (der Urlaub → unseren Urlaub).",
     "sent_source": "claude"
   },
   {
@@ -812,8 +913,10 @@
     "en_source": "book",
     "s1_de": "Ich hoffe, das Essen kommt bald.",
     "s1_en": "I hope the food is coming soon.",
+    "s1_hint": "das Essen kommt bald: after hoffen without dass the second clause keeps normal word order (verb in position 2).",
     "s2_de": "Wir hoffen auf gutes Wetter am Wochenende.",
     "s2_en": "We're hoping for good weather at the weekend.",
+    "s2_hint": "auf gutes Wetter: hoffen auf + Akkusativ is a fixed pair (neuter without article, adjective ending -es). · am Wochenende: an + Dativ (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -831,8 +934,10 @@
     "en_source": "book",
     "s1_de": "Möchtest du meine Suppe probieren?",
     "s1_en": "Do you want to try my soup?",
+    "s1_hint": "Möchtest du meine Suppe probieren: möchten works like a modal verb — the infinitive (probieren) goes to the end.",
     "s2_de": "Ich habe die Weißwurst zum ersten Mal probiert.",
     "s2_en": "I tried the white sausage for the first time.",
+    "s2_hint": "zum ersten Mal: fixed expression (for the first time) — zu + Dativ (zum = zu dem).",
     "sent_source": "claude"
   },
   {
@@ -850,8 +955,10 @@
     "en_source": "book",
     "s1_de": "Ich vermute, das Restaurant ist heute voll.",
     "s1_en": "I assume the restaurant is full today.",
+    "s1_hint": "das Restaurant ist heute voll: without dass the second clause keeps normal word order (verb in position 2).",
     "s2_de": "Wir vermuten, dass die Küche schon zu ist.",
     "s2_en": "We assume the kitchen is already closed.",
+    "s2_hint": "dass die Küche schon zu ist: verb at the end of the dass clause; zu here means closed — it is not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -869,8 +976,10 @@
     "en_source": "book",
     "s1_de": "Wir warten auf das Essen.",
     "s1_en": "We're waiting for the food.",
+    "s1_hint": "auf das Essen: warten auf + Akkusativ is a fixed pair (not für).",
     "s2_de": "Ich warte schon zwanzig Minuten auf die Getränke.",
     "s2_en": "I've been waiting for the drinks for twenty minutes.",
+    "s2_hint": "auf die Getränke: warten auf + Akkusativ is a fixed pair (not für).",
     "sent_source": "claude"
   },
   {
@@ -888,8 +997,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte einen Tisch für zwei reservieren.",
     "s1_en": "I'd like to reserve a table for two.",
+    "s1_hint": "einen Tisch: Akkusativ masculine (der Tisch → einen Tisch). · für zwei: für always takes Akkusativ — a table for two.",
     "s2_de": "Haben Sie reserviert?",
     "s2_en": "Have you reserved?",
+    "s2_hint": "reserviert: verbs ending in -ieren form the participle without ge-.",
     "sent_source": "claude"
   },
   {
@@ -901,12 +1012,14 @@
     "de": "der Hunger",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "hunger",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Ich habe großen Hunger.",
     "s1_en": "I'm very hungry.",
+    "s1_hint": "großen Hunger: Akkusativ masculine without article — the adjective takes the ending -en (der Hunger).",
     "s2_de": "Hast du schon Hunger?",
     "s2_en": "Are you hungry yet?",
     "sent_source": "claude"
@@ -926,8 +1039,10 @@
     "en_source": "book",
     "s1_de": "Alle Gerichte sind frisch zubereitet.",
     "s1_en": "All dishes are freshly made.",
+    "s1_hint": "zubereitet: participle of zubereiten — zu is the verb's prefix here, not a preposition.",
     "s2_de": "Die Suppe wird frisch zubereitet, das dauert etwas.",
     "s2_en": "The soup is freshly made, it takes a little while.",
+    "s2_hint": "wird frisch zubereitet: Passiv — werden + participle at the end (is being prepared).",
     "sent_source": "claude"
   },
   {
@@ -945,6 +1060,7 @@
     "en_source": "book",
     "s1_de": "Ist ein Tisch am Fenster möglich?",
     "s1_en": "Is a table by the window possible?",
+    "s1_hint": "am Fenster: an + Dativ (am = an dem) — position (wo?): an for right next to the window.",
     "s2_de": "Getrennt zahlen ist natürlich möglich.",
     "s2_en": "Paying separately is of course possible.",
     "sent_source": "claude"
@@ -966,6 +1082,7 @@
     "s1_en": "Thanks, I'm full.",
     "s2_de": "Nach dem Menü waren wir alle satt.",
     "s2_en": "After the set meal we were all full.",
+    "s2_hint": "Nach dem Menü: nach always takes Dativ (das Menü → dem Menü) — here nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -983,8 +1100,10 @@
     "en_source": "book",
     "s1_de": "Schade, der Fisch ist schon aus.",
     "s1_en": "Too bad, the fish is already sold out.",
+    "s1_hint": "ist schon aus: aus here means finished / sold out — it is not the preposition aus (no noun follows).",
     "s2_de": "Du kommst nicht mit? Das ist aber schade.",
     "s2_en": "You're not coming along? That's a pity.",
+    "s2_hint": "Du kommst nicht mit: separable verb mitkommen — mit at the end is the prefix, not a preposition.",
     "sent_source": "claude"
   }
 ]

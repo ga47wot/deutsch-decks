@@ -8,14 +8,17 @@
     "de": "der Stadtplan",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Stadtpläne",
     "en": "city map",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Hast du einen Stadtplan von Berlin?",
     "s1_en": "Do you have a city map of Berlin?",
+    "s1_hint": "einen Stadtplan: Akkusativ masculine (der Stadtplan → einen Stadtplan). · von Berlin: von always takes Dativ — here it means of (a map of Berlin).",
     "s2_de": "Ohne Stadtplan finde ich das Hotel nicht.",
     "s2_en": "Without a city map I can't find the hotel.",
+    "s2_hint": "Ohne Stadtplan: ohne always takes Akkusativ — often used without an article.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Eintritt",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Eintritte",
     "en": "admission (fee)",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Der Eintritt ins Museum kostet acht Euro.",
     "s1_en": "Admission to the museum costs eight euros.",
+    "s1_hint": "ins Museum: in + Akkusativ (ins = in das) — direction (wohin?): admission into the museum.",
     "s2_de": "Für Kinder ist der Eintritt kostenlos.",
     "s2_en": "For children admission is free.",
+    "s2_hint": "Für Kinder: für always takes Akkusativ (plural without article, so no ending to see).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "die Führung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Führungen",
     "en": "guided tour",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Die Führung beginnt um zehn Uhr.",
     "s1_en": "The guided tour starts at ten o'clock.",
+    "s1_hint": "um zehn Uhr: um + Akkusativ for clock times.",
     "s2_de": "Wir haben eine Führung durch das Schloss gemacht.",
     "s2_en": "We did a guided tour of the castle.",
+    "s2_hint": "durch das Schloss: durch always takes Akkusativ — through a place (neuter das stays das).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "der Gast",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Gäste",
     "en": "guest",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Das Hotel hat Platz für 200 Gäste.",
     "s1_en": "The hotel has room for 200 guests.",
+    "s1_hint": "für 200 Gäste: für always takes Akkusativ.",
     "s2_de": "Wir haben am Wochenende Gäste.",
     "s2_en": "We have guests at the weekend.",
+    "s2_hint": "am Wochenende: an + Dativ (am = an dem) — am for days, dates and the weekend.",
     "sent_source": "claude"
   },
   {
@@ -90,8 +102,10 @@
     "en_source": "book",
     "s1_de": "Wo kann ich hier Geld wechseln?",
     "s1_en": "Where can I change money here?",
+    "s1_hint": "kann ich hier Geld wechseln: modal verb in position 2 after the question word, infinitive (wechseln) at the end.",
     "s2_de": "Vor der Reise müssen wir noch Geld wechseln.",
     "s2_en": "Before the trip we still have to change money.",
+    "s2_hint": "Vor der Reise: vor + Dativ when it means before (time) — die Reise → der Reise.",
     "sent_source": "claude"
   },
   {
@@ -103,14 +117,17 @@
     "de": "das Hotel",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Hotels",
     "en": "hotel",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Unser Hotel liegt direkt am Strand.",
     "s1_en": "Our hotel is right on the beach.",
+    "s1_hint": "am Strand: an + Dativ (am = an dem) — position (wo?) with liegen; am Strand = at / right by the beach.",
     "s2_de": "Ich habe ein günstiges Hotel gebucht.",
     "s2_en": "I booked a cheap hotel.",
+    "s2_hint": "ein günstiges Hotel: adjective ending -es after ein — neuter noun (das Hotel).",
     "sent_source": "claude"
   },
   {
@@ -122,12 +139,14 @@
     "de": "der Plan",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Pläne",
     "en": "plan",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Was ist der Plan für morgen?",
     "s1_en": "What's the plan for tomorrow?",
+    "s1_hint": "für morgen: für always takes Akkusativ — morgen is an adverb, so there is no ending to see.",
     "s2_de": "Unser Plan ist: zuerst Museum, dann Essen.",
     "s2_en": "Our plan is: first museum, then food.",
     "sent_source": "claude"
@@ -141,14 +160,17 @@
     "de": "die Reise",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Reisen",
     "en": "travel / trip",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Die Reise nach Italien war toll.",
     "s1_en": "The trip to Italy was great.",
+    "s1_hint": "nach Italien: nach for cities and countries without an article (wohin?).",
     "s2_de": "Gute Reise!",
     "s2_en": "Have a good trip!",
+    "s2_hint": "Gute Reise: adjective ending -e — feminine noun without article.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +182,17 @@
     "de": "der Reiseführer",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Reiseführer",
     "en": "tour guide / guide book",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Der Reiseführer zeigt uns die Stadt.",
     "s1_en": "The tour guide is showing us the city.",
+    "s1_hint": "zeigt uns die Stadt: uns is Dativ (the person you show something to), die Stadt is Akkusativ (the thing shown).",
     "s2_de": "Ich habe einen Reiseführer über Berlin gekauft.",
     "s2_en": "I bought a guide book about Berlin.",
+    "s2_hint": "einen Reiseführer: Akkusativ masculine (der Reiseführer → einen Reiseführer). · über Berlin: über + Akkusativ when it means about a topic.",
     "sent_source": "claude"
   },
   {
@@ -179,12 +204,14 @@
     "de": "die Unterkunft",
     "article": "die",
     "plural": "¨e",
+    "plural_full": "die Unterkünfte",
     "en": "accommodation",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Ich habe noch keine Unterkunft für die Reise.",
     "s1_en": "I don't have accommodation for the trip yet.",
+    "s1_hint": "für die Reise: für always takes Akkusativ (feminine die stays die).",
     "s2_de": "Die Unterkunft war günstig und sauber.",
     "s2_en": "The accommodation was cheap and clean.",
     "sent_source": "claude"
@@ -198,14 +225,17 @@
     "de": "der Rundgang",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Rundgänge",
     "en": "walking tour",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Der Rundgang durch die Altstadt dauert eine Stunde.",
     "s1_en": "The walking tour through the old town takes an hour.",
+    "s1_hint": "durch die Altstadt: durch always takes Akkusativ — through a place (feminine die stays die).",
     "s2_de": "Wir machen zuerst einen Rundgang durch das Museum.",
     "s2_en": "First we're doing a walking tour of the museum.",
+    "s2_hint": "einen Rundgang: Akkusativ masculine (der Rundgang → einen Rundgang). · durch das Museum: durch always takes Akkusativ — through a place.",
     "sent_source": "claude"
   },
   {
@@ -217,6 +247,7 @@
     "de": "die Sehenswürdigkeit",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Sehenswürdigkeiten",
     "en": "sight",
     "type": "word",
     "topic": "Reisevokabular",
@@ -225,6 +256,7 @@
     "s1_en": "Berlin has many sights.",
     "s2_de": "Welche Sehenswürdigkeit möchtest du zuerst sehen?",
     "s2_en": "Which sight do you want to see first?",
+    "s2_hint": "möchtest du zuerst sehen: möchten works like a modal verb — the infinitive (sehen) goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -236,12 +268,14 @@
     "de": "das Selfie",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Selfies",
     "en": "selfie",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Sie macht vor jeder Sehenswürdigkeit ein Selfie.",
     "s1_en": "She takes a selfie in front of every sight.",
+    "s1_hint": "vor jeder Sehenswürdigkeit: vor + Dativ — position (wo?), in front of (feminine jede → jeder).",
     "s2_de": "Machen wir ein Selfie zusammen?",
     "s2_en": "Shall we take a selfie together?",
     "sent_source": "claude"
@@ -255,6 +289,7 @@
     "de": "die Stadtführung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Stadtführungen",
     "en": "guided city tour",
     "type": "word",
     "topic": "Reisevokabular",
@@ -263,6 +298,7 @@
     "s1_en": "The guided city tour was very interesting.",
     "s2_de": "Wir haben eine Stadtführung auf Englisch gebucht.",
     "s2_en": "We booked a guided city tour in English.",
+    "s2_hint": "auf Englisch: fixed expression for in a language (auf Deutsch, auf Englisch) — no article.",
     "sent_source": "claude"
   },
   {
@@ -274,12 +310,14 @@
     "de": "der Tourist",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Touristen",
     "en": "tourist",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Im Sommer gibt es hier viele Touristen.",
     "s1_en": "In summer there are many tourists here.",
+    "s1_hint": "Im Sommer: in + Dativ for months and seasons (im = in dem).",
     "s2_de": "Die Touristen fotografieren das Schloss.",
     "s2_en": "The tourists are photographing the castle.",
     "sent_source": "claude"
@@ -293,14 +331,17 @@
     "de": "die Touristeninformation",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Touristeninformationen",
     "en": "tourist information",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Die Touristeninformation ist am Bahnhof.",
     "s1_en": "The tourist information is at the station.",
+    "s1_hint": "am Bahnhof: an + Dativ (am = an dem) — position (wo?): at / right by the station.",
     "s2_de": "In der Touristeninformation bekommt man Stadtpläne.",
     "s2_en": "At the tourist information you can get city maps.",
+    "s2_hint": "In der Touristeninformation: in + Dativ — position (wo?), inside (feminine die → der).",
     "sent_source": "claude"
   },
   {
@@ -312,14 +353,17 @@
     "de": "das Trinkgeld",
     "article": "das",
     "plural": "-er",
+    "plural_full": "die Trinkgelder",
     "en": "tip (money)",
     "type": "word",
     "topic": "Reisevokabular",
     "en_source": "book",
     "s1_de": "Wir geben der Kellnerin zwei Euro Trinkgeld.",
     "s1_en": "We give the waitress a two-euro tip.",
+    "s1_hint": "der Kellnerin: Dativ for the person who gets something (die Kellnerin → der Kellnerin); the tip is Akkusativ.",
     "s2_de": "In Deutschland ist Trinkgeld normal.",
     "s2_en": "In Germany tipping is normal.",
+    "s2_hint": "In Deutschland: in for being in a country (wo?) — no article, so no case ending to see.",
     "sent_source": "claude"
   },
   {
@@ -337,8 +381,10 @@
     "en_source": "book",
     "s1_de": "In den USA muss man immer Trinkgeld geben.",
     "s1_en": "In the USA you always have to tip.",
+    "s1_hint": "In den USA: in + Dativ plural — position (wo?); die USA is plural and always has its article (die → den).",
     "s2_de": "Hast du dem Fahrer Trinkgeld gegeben?",
     "s2_en": "Did you tip the driver?",
+    "s2_hint": "dem Fahrer: Dativ for the person who gets something (der Fahrer → dem Fahrer).",
     "sent_source": "claude"
   },
   {
@@ -358,6 +404,7 @@
     "s1_en": "We're visiting the castle tomorrow.",
     "s2_de": "Habt ihr den Dom schon besichtigt?",
     "s2_en": "Have you visited the cathedral yet?",
+    "s2_hint": "den Dom: Akkusativ masculine (der Dom → den Dom).",
     "sent_source": "claude"
   },
   {
@@ -375,8 +422,10 @@
     "en_source": "book",
     "s1_de": "Ich besuche meine Tante in Hamburg.",
     "s1_en": "I'm visiting my aunt in Hamburg.",
+    "s1_hint": "in Hamburg: in for being in a city (wo?) — no article, so no case ending to see.",
     "s2_de": "Wir haben das Museum am Montag besucht.",
     "s2_en": "We visited the museum on Monday.",
+    "s2_hint": "am Montag: an + Dativ for days and dates (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -394,6 +443,7 @@
     "en_source": "book",
     "s1_de": "Ich buche das Hotel im Internet.",
     "s1_en": "I'm booking the hotel online.",
+    "s1_hint": "im Internet: in + Dativ (im = in dem) — fixed phrase for on the internet.",
     "s2_de": "Wir haben eine Führung gebucht.",
     "s2_en": "We booked a guided tour.",
     "sent_source": "claude"
@@ -415,6 +465,7 @@
     "s1_en": "The bill, please!",
     "s2_de": "Wir zahlen den Eintritt an der Kasse.",
     "s2_en": "We pay the admission at the till.",
+    "s2_hint": "den Eintritt: Akkusativ masculine (der Eintritt → den Eintritt). · an der Kasse: an + Dativ — position (wo?): at the cash desk (die Kasse → der Kasse).",
     "sent_source": "claude"
   },
   {
@@ -432,8 +483,10 @@
     "en_source": "book",
     "s1_de": "Diese Stadt ist toll. Wir kommen sicher wieder.",
     "s1_en": "This city is great. We'll definitely come again.",
+    "s1_hint": "Wir kommen sicher wieder: separable verb wiederkommen — the prefix wieder goes to the end.",
     "s2_de": "Der Reiseführer kommt in zehn Minuten wieder.",
     "s2_en": "The guide is coming back in ten minutes.",
+    "s2_hint": "in zehn Minuten: in + Dativ for a point in the future (in ten minutes' time). · wieder: prefix of the separable verb wiederkommen at the end.",
     "sent_source": "claude"
   },
   {
@@ -451,6 +504,7 @@
     "en_source": "book",
     "s1_de": "Dieses Café ist in der Stadt sehr bekannt.",
     "s1_en": "This café is very well known in the city.",
+    "s1_hint": "in der Stadt: in + Dativ — position (wo?) (die Stadt → der Stadt).",
     "s2_de": "Das Lied ist weltweit bekannt.",
     "s2_en": "The song is known worldwide.",
     "sent_source": "claude"
@@ -472,6 +526,7 @@
     "s1_en": "The Brandenburg Gate is very famous.",
     "s2_de": "Sie macht Selfies vor den berühmten Sehenswürdigkeiten.",
     "s2_en": "She takes selfies in front of the famous sights.",
+    "s2_hint": "vor den berühmten Sehenswürdigkeiten: vor + Dativ plural — position (wo?), in front of; the adjective ends in -en.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +544,10 @@
     "en_source": "book",
     "s1_de": "Ich bin fremd hier, können Sie mir helfen?",
     "s1_en": "I'm not from here, can you help me?",
+    "s1_hint": "können Sie mir helfen: helfen takes Dativ (ich → mir); the infinitive goes to the end after the modal verb.",
     "s2_de": "In einer fremden Stadt brauche ich einen Stadtplan.",
     "s2_en": "In an unfamiliar city I need a city map.",
+    "s2_hint": "In einer fremden Stadt: in + Dativ — position (wo?) (eine → einer; the adjective ends in -en). · einen Stadtplan: Akkusativ masculine.",
     "sent_source": "claude"
   },
   {
@@ -529,6 +586,7 @@
     "s1_en": "A guide book is very practical.",
     "s2_de": "Das Hotel liegt praktisch direkt am Bahnhof.",
     "s2_en": "Conveniently, the hotel is right by the station.",
+    "s2_hint": "am Bahnhof: an + Dativ (am = an dem) — position (wo?) with liegen: right by the station.",
     "sent_source": "claude"
   },
   {
@@ -548,6 +606,7 @@
     "s1_en": "The guided tour was very professional.",
     "s2_de": "Er macht professionelle Fotos.",
     "s2_en": "He takes professional photos.",
+    "s2_hint": "professionelle Fotos: adjective ending -e — plural without article.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +643,10 @@
     "en_source": "book",
     "s1_de": "Das Hotel ist günstig. Außerdem liegt es zentral.",
     "s1_en": "The hotel is cheap. Besides, it's central.",
+    "s1_hint": "Außerdem liegt es zentral: außerdem takes position 1, so the verb (liegt) comes directly after it.",
     "s2_de": "Ich möchte das Museum sehen und außerdem den Dom.",
     "s2_en": "I want to see the museum and furthermore the cathedral.",
+    "s2_hint": "den Dom: Akkusativ masculine (der Dom → den Dom).",
     "sent_source": "claude"
   },
   {
@@ -603,8 +664,10 @@
     "en_source": "book",
     "s1_de": "Es regnet, deshalb bleiben wir im Hotel.",
     "s1_en": "It's raining, therefore we're staying in the hotel.",
+    "s1_hint": "im Hotel: in + Dativ (im = in dem) — position (wo?) with bleiben. · deshalb bleiben wir: deshalb takes position 1, so the verb comes directly after it.",
     "s2_de": "Der Eintritt ist kostenlos, deshalb gehen viele Leute hin.",
     "s2_en": "Admission is free, that's why many people go.",
+    "s2_hint": "deshalb gehen viele Leute hin: deshalb takes position 1, so the verb comes next; hin is the prefix of hingehen at the end.",
     "sent_source": "claude"
   },
   {
@@ -624,6 +687,7 @@
     "s1_en": "We're doing a city tour at the moment.",
     "s2_de": "Er ist gerade in der Touristeninformation.",
     "s2_en": "He's at the tourist information at the moment.",
+    "s2_hint": "in der Touristeninformation: in + Dativ — position (wo?), inside (feminine die → der).",
     "sent_source": "claude"
   },
   {
@@ -641,6 +705,7 @@
     "en_source": "book",
     "s1_de": "Ich war noch nie in Berlin.",
     "s1_en": "I've never been to Berlin.",
+    "s1_hint": "in Berlin: in for being in a city (wo?) — no article, so no case ending to see.",
     "s2_de": "Wir haben noch nie eine Führung gemacht.",
     "s2_en": "We've never done a guided tour.",
     "sent_source": "claude"
@@ -662,6 +727,7 @@
     "s1_en": "We only have twenty euros left.",
     "s2_de": "Es gibt nur noch zwei Tickets für die Führung.",
     "s2_en": "There are only two tickets left for the tour.",
+    "s2_hint": "für die Führung: für always takes Akkusativ (feminine die stays die).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +764,10 @@
     "en_source": "book",
     "s1_de": "In der Stadt sind überall Touristen.",
     "s1_en": "There are tourists everywhere in the city.",
+    "s1_hint": "In der Stadt: in + Dativ — position (wo?) (die Stadt → der Stadt).",
     "s2_de": "Man kann hier überall mit Karte zahlen.",
     "s2_en": "You can pay by card everywhere here.",
+    "s2_hint": "mit Karte: mit always takes Dativ — here the means of payment, used without an article.",
     "sent_source": "claude"
   },
   {
@@ -717,8 +785,10 @@
     "en_source": "book",
     "s1_de": "Wir übernachten bei Freunden.",
     "s1_en": "We're staying overnight at friends' place.",
+    "s1_hint": "bei Freunden: bei always takes Dativ — bei for staying at a person's home; Dativ plural adds -n (Freunde → Freunden).",
     "s2_de": "Bei der Touristeninformation gibt es kostenlose Stadtpläne.",
     "s2_en": "At the tourist information there are free city maps.",
+    "s2_hint": "Bei der Touristeninformation: bei always takes Dativ (die → der) — bei for at an office or company.",
     "sent_source": "claude"
   }
 ]

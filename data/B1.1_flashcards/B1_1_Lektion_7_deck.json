@@ -8,14 +8,17 @@
     "de": "die Anmeldung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Anmeldungen",
     "en": "registration / application",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Nach dem Umzug muss man zur Anmeldung aufs Amt.",
     "s1_en": "After moving you have to go to the office for registration.",
+    "s1_hint": "Nach dem Umzug: nach always takes Dativ — nach = after (time). · zur Anmeldung: zu + Dativ (zur = zu der) — zu for going to an activity. · aufs Amt: auf + Akkusativ (aufs = auf das) — movement to a place (wohin?); auf is used with public offices.",
     "s2_de": "Die Anmeldung hatte ich zum Glück schnell erledigt.",
     "s2_en": "Luckily I had completed the registration quickly.",
+    "s2_hint": "zum Glück: fixed expression (luckily) — zum = zu dem, not a direction here.",
     "sent_source": "claude"
   },
   {
@@ -27,12 +30,14 @@
     "de": "die Art",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Arten",
     "en": "type",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Diese Art von Ruhe findet man nur auf dem Land.",
     "s1_en": "You only find this type of quiet in the countryside.",
+    "s1_hint": "von Ruhe: von always takes Dativ — Art von = kind of. · auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "s2_de": "Welche Art Wohnung suchst du - Altbau oder Neubau?",
     "s2_en": "What type of apartment are you looking for - old or new building?",
     "sent_source": "claude"
@@ -46,6 +51,7 @@
     "de": "die Badewanne",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Badewannen",
     "en": "bathtub",
     "type": "word",
     "topic": "Nomen",
@@ -54,6 +60,7 @@
     "s1_en": "The new apartment even has a bathtub.",
     "s2_de": "Nach dem Umzug habe ich mich in die Badewanne gelegt.",
     "s2_en": "After the move I lay down in the bathtub.",
+    "s2_hint": "Nach dem Umzug: nach always takes Dativ — nach = after (time). · in die Badewanne: in + Akkusativ — movement into a place (wohin?) with sich legen.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +72,17 @@
     "de": "der Boden",
     "article": "der",
     "plural": "¨",
+    "plural_full": "die Böden",
     "en": "floor / bottom",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Boden im Wohnzimmer muss renoviert werden.",
     "s1_en": "The floor in the living room has to be renovated.",
+    "s1_hint": "im Wohnzimmer: in + Dativ (im = in dem) — position (wo?), inside a room. · renoviert werden: Passiv with a modal (muss) — Partizip II + werden at the end.",
     "s2_de": "Die Kartons stehen noch auf dem Boden.",
     "s2_en": "The boxes are still on the floor.",
+    "s2_hint": "auf dem Boden: auf + Dativ — position (wo?), no movement; auf for a horizontal surface.",
     "sent_source": "claude"
   },
   {
@@ -84,14 +94,17 @@
     "de": "das Dorf",
     "article": "das",
     "plural": "¨er",
+    "plural_full": "die Dörfer",
     "en": "village",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Er ist in einem kleinen Dorf aufgewachsen.",
     "s1_en": "He grew up in a small village.",
+    "s1_hint": "in einem kleinen Dorf: in + Dativ — position (wo?), no movement (das Dorf → einem Dorf). · aufgewachsen: Perfekt with sein (ist aufgewachsen).",
     "s2_de": "In unserem Dorf kennt jeder jeden.",
     "s2_en": "In our village everyone knows everyone.",
+    "s2_hint": "In unserem Dorf: in + Dativ — position (wo?), no movement (unser → unserem). · jeder jeden: jeder is Nominativ (subject), jeden is Akkusativ masculine (object).",
     "sent_source": "claude"
   },
   {
@@ -103,6 +116,7 @@
     "de": "der Einwohner",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Einwohner",
     "en": "resident / inhabitant",
     "type": "word",
     "topic": "Nomen",
@@ -111,6 +125,7 @@
     "s1_en": "The village has only three hundred inhabitants.",
     "s2_de": "Die Zahl der Einwohner in der Stadt wächst ständig.",
     "s2_en": "The number of inhabitants in the city is constantly growing.",
+    "s2_hint": "der Einwohner: Genitiv plural (die Einwohner → der Einwohner) — the number of inhabitants. · in der Stadt: in + Dativ — position (wo?), no movement.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +137,17 @@
     "de": "die Gegend",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gegenden",
     "en": "area",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Wir suchen eine Wohnung in einer ruhigen Gegend.",
     "s1_en": "We're looking for an apartment in a quiet area.",
+    "s1_hint": "in einer ruhigen Gegend: in + Dativ — position (wo?), no movement (die Gegend → einer Gegend).",
     "s2_de": "Die Gegend um den Stadtrand ist preiswerter.",
     "s2_en": "The area around the outskirts is less expensive.",
+    "s2_hint": "um den Stadtrand: um always takes Akkusativ (der Stadtrand → den Stadtrand) — um = around.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +159,17 @@
     "de": "das Gebäude",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Gebäude",
     "en": "building",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Das Gebäude wurde vor kurzem renoviert.",
     "s1_en": "The building was recently renovated.",
+    "s1_hint": "vor kurzem: fixed expression (recently) — vor + Dativ for time = ago. · wurde: Passiv in the past — wurde + Partizip II (renoviert) at the end.",
     "s2_de": "In diesem Gebäude gibt es zwölf Wohnungen.",
     "s2_en": "In this building there are twelve apartments.",
+    "s2_hint": "In diesem Gebäude: in + Dativ — position (wo?), no movement (dieses Gebäude → diesem Gebäude).",
     "sent_source": "claude"
   },
   {
@@ -160,14 +181,17 @@
     "de": "die Großstadt",
     "article": "die",
     "plural": "¨e",
+    "plural_full": "die Großstädte",
     "en": "large city / metropolis",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Das Leben in der Großstadt ist mir zu laut geworden.",
     "s1_en": "Life in the big city has become too loud for me.",
+    "s1_hint": "in der Großstadt: in + Dativ — position (wo?), no movement (die → der). · zu laut: zu + adjective means too — it is not the preposition zu here.",
     "s2_de": "In einer Großstadt hat man mehr Möglichkeiten.",
     "s2_en": "In a big city you have more options.",
+    "s2_hint": "In einer Großstadt: in + Dativ — position (wo?), no movement (die Großstadt → einer Großstadt).",
     "sent_source": "claude"
   },
   {
@@ -179,14 +203,17 @@
     "de": "das Grundstück",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Grundstücke",
     "en": "piece of land / property",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Sie haben ein Grundstück am Stadtrand gekauft.",
     "s1_en": "They bought a piece of land on the outskirts.",
+    "s1_hint": "am Stadtrand: an + Dativ (am = an dem) — position (wo?); an for at an edge or border.",
     "s2_de": "Auf dem Grundstück soll ein Haus gebaut werden.",
     "s2_en": "A house is to be built on the property.",
+    "s2_hint": "Auf dem Grundstück: auf + Dativ — position (wo?), on a piece of land. · gebaut werden: Passiv with a modal (soll) — Partizip II + werden at the end.",
     "sent_source": "claude"
   },
   {
@@ -198,14 +225,17 @@
     "de": "die Innenstadt",
     "article": "die",
     "plural": "¨e",
+    "plural_full": "die Innenstädte",
     "en": "city center",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Mieten in der Innenstadt sind kaum zu bezahlen.",
     "s1_en": "The rents in the city centre are almost unaffordable.",
+    "s1_hint": "in der Innenstadt: in + Dativ — position (wo?), no movement. · sind kaum zu bezahlen: sein + zu + infinitive = can (hardly) be paid — not the preposition zu.",
     "s2_de": "In der Innenstadt gibt es ständig Stau.",
     "s2_en": "In the city centre there are constant traffic jams.",
+    "s2_hint": "In der Innenstadt: in + Dativ — position (wo?), no movement (die Innenstadt → der Innenstadt).",
     "sent_source": "claude"
   },
   {
@@ -217,6 +247,7 @@
     "de": "die Kraft",
     "article": "die",
     "plural": "¨e",
+    "plural_full": "die Kräfte",
     "en": "strength / power",
     "type": "word",
     "topic": "Nomen",
@@ -225,6 +256,7 @@
     "s1_en": "The move cost us a lot of strength.",
     "s2_de": "Nach der Renovierung hatte ich keine Kraft mehr.",
     "s2_en": "After the renovation I had no strength left.",
+    "s2_hint": "Nach der Renovierung: nach always takes Dativ (die Renovierung → der Renovierung) — nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -236,14 +268,17 @@
     "de": "die Lage",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Lagen",
     "en": "location",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Lage der Wohnung ist perfekt - ruhig und zentral.",
     "s1_en": "The location of the apartment is perfect - quiet and central.",
+    "s1_hint": "der Wohnung: Genitiv feminine (die Wohnung → der Wohnung) — the location of the flat.",
     "s2_de": "Bei Immobilien zählt vor allem die Lage.",
     "s2_en": "With real estate, location matters most of all.",
+    "s2_hint": "Bei Immobilien: bei always takes Dativ — here bei = when it comes to. · vor allem: fixed expression (above all) — not a position.",
     "sent_source": "claude"
   },
   {
@@ -255,14 +290,17 @@
     "de": "der Lärm",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "noise",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Lärm des Verkehrs hat mich nachts geweckt.",
     "s1_en": "The noise of the traffic woke me up at night.",
+    "s1_hint": "des Verkehrs: Genitiv masculine (der Verkehr → des Verkehrs) — the noise of the traffic.",
     "s2_de": "Auf dem Land gibt es kaum Lärm.",
     "s2_en": "In the countryside there's hardly any noise.",
+    "s2_hint": "Auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "sent_source": "claude"
   },
   {
@@ -274,14 +312,17 @@
     "de": "die Luft",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "air",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Luft auf dem Land ist viel sauberer.",
     "s1_en": "The air in the countryside is much cleaner.",
+    "s1_hint": "auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there). · viel sauberer: comparative (sauber → sauberer); viel = much.",
     "s2_de": "In der Großstadt ist die Luft oft schlecht.",
     "s2_en": "In the big city the air is often bad.",
+    "s2_hint": "In der Großstadt: in + Dativ — position (wo?), no movement (die Großstadt → der Großstadt).",
     "sent_source": "claude"
   },
   {
@@ -293,14 +334,17 @@
     "de": "der Makler",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Makler",
     "en": "real estate agent / broker",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Makler hat uns drei Wohnungen gezeigt.",
     "s1_en": "The estate agent showed us three apartments.",
+    "s1_hint": "uns drei Wohnungen: zeigen takes Dativ for the person (uns) and Akkusativ for the thing (drei Wohnungen).",
     "s2_de": "Ohne Makler findet man in München kaum eine Wohnung.",
     "s2_en": "Without an estate agent you hardly find an apartment in Munich.",
+    "s2_hint": "Ohne Makler: ohne always takes Akkusativ — often without an article. · in München: in for being in a city (wo?) — nach München = going there.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +356,17 @@
     "de": "die Metropole",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Metropolen",
     "en": "metropolis",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Berlin ist die größte Metropole Deutschlands.",
     "s1_en": "Berlin is Germany's biggest metropolis.",
+    "s1_hint": "die größte Metropole Deutschlands: superlative (groß → größte) + Genitiv of a country name with -s (Deutschlands = of Germany).",
     "s2_de": "Das Leben in einer Metropole ist teuer, aber spannend.",
     "s2_en": "Life in a metropolis is expensive but exciting.",
+    "s2_hint": "in einer Metropole: in + Dativ — position (wo?), no movement (die Metropole → einer Metropole).",
     "sent_source": "claude"
   },
   {
@@ -331,14 +378,17 @@
     "de": "die Renovierung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Renovierungen",
     "en": "renovation",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Renovierung der Küche hat drei Wochen gedauert.",
     "s1_en": "The renovation of the kitchen took three weeks.",
+    "s1_hint": "der Küche: Genitiv feminine (die Küche → der Küche) — the renovation of the kitchen.",
     "s2_de": "Vor dem Einzug ist eine Renovierung erforderlich.",
     "s2_en": "Before moving in, a renovation is required.",
+    "s2_hint": "Vor dem Einzug: vor + Dativ — vor for time = before (der Einzug → dem Einzug).",
     "sent_source": "claude"
   },
   {
@@ -350,14 +400,17 @@
     "de": "die Ruhe",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "silence / quietness",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Auf dem Land genieße ich die Ruhe.",
     "s1_en": "In the countryside I enjoy the quiet.",
+    "s1_hint": "Auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "s2_de": "Nach dem Umzug brauchten wir erst einmal Ruhe.",
     "s2_en": "After the move we needed some peace first.",
+    "s2_hint": "Nach dem Umzug: nach always takes Dativ (der Umzug → dem Umzug) — nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -369,14 +422,17 @@
     "de": "der Rand",
     "article": "der",
     "plural": "¨er",
+    "plural_full": "die Ränder",
     "en": "edge",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Das Haus liegt am Rand des Dorfes.",
     "s1_en": "The house is on the edge of the village.",
+    "s1_hint": "am Rand: an + Dativ (am = an dem) — position (wo?); an for at an edge. · des Dorfes: Genitiv neuter (das Dorf → des Dorfes).",
     "s2_de": "Am Rand der Stadt gibt es noch freie Grundstücke.",
     "s2_en": "On the edge of the city there are still free plots.",
+    "s2_hint": "Am Rand: an + Dativ (am = an dem) — position (wo?); an for at an edge. · der Stadt: Genitiv feminine (die Stadt → der Stadt).",
     "sent_source": "claude"
   },
   {
@@ -388,14 +444,17 @@
     "de": "der Stadtrand",
     "article": "der",
     "plural": "¨er",
+    "plural_full": "die Stadtränder",
     "en": "outskirts / edge of a city",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Am Stadtrand sind die Mieten deutlich niedriger.",
     "s1_en": "On the outskirts the rents are considerably lower.",
+    "s1_hint": "Am Stadtrand: an + Dativ (am = an dem) — position (wo?); an for at an edge or border.",
     "s2_de": "Wir sind an den Stadtrand gezogen, weil es dort ruhiger ist.",
     "s2_en": "We moved to the outskirts because it's quieter there.",
+    "s2_hint": "an den Stadtrand: an + Akkusativ — movement to a place (wohin?) with ziehen (der → den). · weil es dort ruhiger ist: verb at the end of the weil clause.",
     "sent_source": "claude"
   },
   {
@@ -407,14 +466,17 @@
     "de": "das Stadtzentrum",
     "article": "das",
     "plural": "-zentren",
+    "plural_full": "die Stadtzentren",
     "en": "city center",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Vom Vorort ins Stadtzentrum braucht man dreißig Minuten.",
     "s1_en": "From the suburb to the city centre it takes thirty minutes.",
+    "s1_hint": "Vom Vorort: von + Dativ (vom = von dem) — von for the starting point. · ins Stadtzentrum: in + Akkusativ (ins = in das) — movement to a place (wohin?).",
     "s2_de": "Im Stadtzentrum gibt es kaum Parkplätze.",
     "s2_en": "In the city centre there are hardly any parking spaces.",
+    "s2_hint": "Im Stadtzentrum: in + Dativ (im = in dem) — position (wo?), no movement.",
     "sent_source": "claude"
   },
   {
@@ -426,14 +488,17 @@
     "de": "der Stau",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Staus",
     "en": "traffic jam",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Wegen des Staus kam der Umzugswagen zu spät.",
     "s1_en": "Because of the traffic jam the removal van arrived late.",
+    "s1_hint": "Wegen des Staus: wegen + Genitiv (der Stau → des Staus) — gives the reason. · zu spät: zu + adjective means too — it is not the preposition zu here.",
     "s2_de": "Jeden Morgen stehe ich eine halbe Stunde im Stau.",
     "s2_en": "Every morning I'm stuck in a traffic jam for half an hour.",
+    "s2_hint": "im Stau: in + Dativ (im = in dem) — position (wo?), no movement. · Jeden Morgen: Akkusativ for time expressions without a preposition (der Morgen → jeden Morgen).",
     "sent_source": "claude"
   },
   {
@@ -445,14 +510,17 @@
     "de": "die Umgebung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Umgebungen",
     "en": "surrounding area",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Umgebung des Dorfes ist wunderschön.",
     "s1_en": "The village's surroundings are gorgeous.",
+    "s1_hint": "des Dorfes: Genitiv neuter (das Dorf → des Dorfes) — the surroundings of the village.",
     "s2_de": "In der Umgebung gibt es Wälder und Seen.",
     "s2_en": "In the surrounding area there are forests and lakes.",
+    "s2_hint": "In der Umgebung: in + Dativ — position (wo?), no movement (die Umgebung → der Umgebung).",
     "sent_source": "claude"
   },
   {
@@ -464,14 +532,17 @@
     "de": "der Umzug",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Umzüge",
     "en": "moving / relocation",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Umzug aufs Land war die beste Entscheidung.",
     "s1_en": "The move to the countryside was the best decision.",
+    "s1_hint": "aufs Land: auf + Akkusativ (aufs = auf das) — movement to a place (wohin?); auf dem Land = being there.",
     "s2_de": "Für den Umzug haben wir einen Transporter gemietet.",
     "s2_en": "For the move we rented a van.",
+    "s2_hint": "Für den Umzug: für always takes Akkusativ (der Umzug → den Umzug).",
     "sent_source": "claude"
   },
   {
@@ -483,14 +554,17 @@
     "de": "der Verkehr",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "traffic",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Verkehr in der Innenstadt verursacht viel Lärm.",
     "s1_en": "The traffic in the city centre causes a lot of noise.",
+    "s1_hint": "in der Innenstadt: in + Dativ — position (wo?), no movement (die Innenstadt → der Innenstadt).",
     "s2_de": "Auf dem Land gibt es kaum Verkehr.",
     "s2_en": "In the countryside there's hardly any traffic.",
+    "s2_hint": "Auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "sent_source": "claude"
   },
   {
@@ -502,14 +576,17 @@
     "de": "das Verkehrsmittel",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Verkehrsmittel",
     "en": "means of transportation",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Öffentliche Verkehrsmittel sind auf dem Land selten.",
     "s1_en": "Public transport is rare in the countryside.",
+    "s1_hint": "auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "s2_de": "Welches Verkehrsmittel nutzt du für den Weg zur Arbeit?",
     "s2_en": "Which means of transport do you use to get to work?",
+    "s2_hint": "für den Weg: für always takes Akkusativ (der Weg → den Weg). · zur Arbeit: zu + Dativ (zur = zu der) — zu for going to an activity or institution.",
     "sent_source": "claude"
   },
   {
@@ -521,14 +598,17 @@
     "de": "der Vorort",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Vororte",
     "en": "suburb",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Viele Familien ziehen in die Vororte.",
     "s1_en": "Many families move to the suburbs.",
+    "s1_hint": "in die Vororte: in + Akkusativ — movement to a place (wohin?) with ziehen; die Vororte is Akkusativ plural.",
     "s2_de": "Der Vorort ist gut an die Stadt angebunden.",
     "s2_en": "The suburb is well connected to the city.",
+    "s2_hint": "an die Stadt: angebunden an + Akkusativ is a fixed pair (connected to).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +626,10 @@
     "en_source": "book",
     "s1_de": "Auf dem Land kann man endlich frische Luft atmen.",
     "s1_en": "In the countryside you can finally breathe fresh air.",
+    "s1_hint": "Auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "s2_de": "Nach dem Treppensteigen musste er tief atmen.",
     "s2_en": "After climbing the stairs he had to breathe deeply.",
+    "s2_hint": "Nach dem Treppensteigen: nach always takes Dativ — nach = after (time); das Treppensteigen is a verb used as a noun.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +647,10 @@
     "en_source": "book",
     "s1_de": "Ich beschäftige mich gerade mit der Wohnungssuche.",
     "s1_en": "I'm currently occupied with the apartment search.",
+    "s1_hint": "mit der Wohnungssuche: sich beschäftigen mit + Dativ is a fixed pair (die Wohnungssuche → der Wohnungssuche).",
     "s2_de": "Er beschäftigt sich viel mit seinem Garten.",
     "s2_en": "He spends a lot of time on his garden.",
+    "s2_hint": "mit seinem Garten: sich beschäftigen mit + Dativ is a fixed pair (sein Garten → seinem Garten).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +668,10 @@
     "en_source": "book",
     "s1_de": "Die Anmeldung habe ich gestern erledigt.",
     "s1_en": "I completed the registration yesterday.",
+    "s1_hint": "Die Anmeldung habe ich: the object is in position 1, so the subject comes after the verb (habe ich).",
     "s2_de": "Vor dem Umzug muss noch viel erledigt werden.",
     "s2_en": "Before the move a lot still has to be done.",
+    "s2_hint": "Vor dem Umzug: vor + Dativ — vor for time = before. · erledigt werden: Passiv with a modal (muss) — Partizip II + werden at the end.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +689,10 @@
     "en_source": "book",
     "s1_de": "Mir ist eingefallen, dass wir den Makler anrufen müssen.",
     "s1_en": "It came to my mind that we have to call the estate agent.",
+    "s1_hint": "Mir ist eingefallen: einfallen takes Dativ (ich → mir) and forms the Perfekt with sein.",
     "s2_de": "Fällt dir ein guter Name für die Straße ein?",
     "s2_en": "Can you think of a good name for the street?",
+    "s2_hint": "für die Straße: für always takes Akkusativ. · Fällt dir: einfallen takes Dativ (du → dir) — the ein at the very end is its separable prefix.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +710,10 @@
     "en_source": "book",
     "s1_de": "Man muss sich innerhalb von zwei Wochen registrieren.",
     "s1_en": "You have to register within two weeks.",
+    "s1_hint": "innerhalb von zwei Wochen: innerhalb von + Dativ = within a period of time.",
     "s2_de": "Ich habe mich beim Einwohnermeldeamt registriert.",
     "s2_en": "I registered at the residents' registration office.",
+    "s2_hint": "beim Einwohnermeldeamt: bei + Dativ (beim = bei dem) — bei for being at an office or company.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +731,10 @@
     "en_source": "book",
     "s1_de": "Wir renovieren das Haus, bevor wir einziehen.",
     "s1_en": "We're renovating the house before we move in.",
+    "s1_hint": "bevor wir einziehen: verb at the end of the bevor clause — the separable verb stays in one piece (einziehen).",
     "s2_de": "Die Wohnung wurde komplett renoviert.",
     "s2_en": "The apartment was completely renovated.",
+    "s2_hint": "wurde komplett renoviert: Passiv in the past — wurde + Partizip II (no ge- with verbs in -ieren).",
     "sent_source": "claude"
   },
   {
@@ -660,8 +752,10 @@
     "en_source": "book",
     "s1_de": "Sie kann gut mit Stress umgehen.",
     "s1_en": "She can handle stress well.",
+    "s1_hint": "mit Stress: umgehen mit + Dativ is a fixed pair (no article here, so you cannot see the case).",
     "s2_de": "Wie gehst du mit dem Lärm in der Stadt um?",
     "s2_en": "How do you deal with the noise in the city?",
+    "s2_hint": "mit dem Lärm: umgehen mit + Dativ is a fixed pair (der → dem); um at the end is the separable prefix. · in der Stadt: in + Dativ — position (wo?).",
     "sent_source": "claude"
   },
   {
@@ -681,6 +775,7 @@
     "s1_en": "Many young people leave the village.",
     "s2_de": "Sie hat die Großstadt nach zehn Jahren verlassen.",
     "s2_en": "She left the big city after ten years.",
+    "s2_hint": "nach zehn Jahren: nach always takes Dativ — nach = after (time); the -n on Jahren shows Dativ plural.",
     "sent_source": "claude"
   },
   {
@@ -700,6 +795,7 @@
     "s1_en": "The traffic causes noise and bad air.",
     "s2_de": "Der Umzug hat hohe Kosten verursacht.",
     "s2_en": "The move caused high costs.",
+    "s2_hint": "verursacht: Partizip II without ge- — ver- is an inseparable prefix (verursachen → hat verursacht).",
     "sent_source": "claude"
   },
   {
@@ -717,8 +813,10 @@
     "en_source": "book",
     "s1_de": "Ich kann mir ein Leben auf dem Land gut vorstellen.",
     "s1_en": "I can well imagine a life in the countryside.",
+    "s1_hint": "auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside. · mir: sich etwas vorstellen — the reflexive pronoun is Dativ (ich → mir).",
     "s2_de": "Stell dir vor, wir hätten ein eigenes Grundstück!",
     "s2_en": "Imagine we had our own piece of land!",
+    "s2_hint": "Stell dir vor: Imperativ of sich etwas vorstellen — dir is Dativ; vor is the separable prefix, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +834,10 @@
     "en_source": "book",
     "s1_de": "Sie ziehen nächsten Monat nach Hamburg.",
     "s1_en": "They're moving to Hamburg next month.",
+    "s1_hint": "nach Hamburg: nach for cities and countries without an article — direction (wohin?). · nächsten Monat: Akkusativ for time expressions without a preposition.",
     "s2_de": "Wir ziehen in eine größere Wohnung.",
     "s2_en": "We're moving into a bigger apartment.",
+    "s2_hint": "in eine größere Wohnung: in + Akkusativ — movement into a place (wohin?) with ziehen (in einer Wohnung would be Dativ = position).",
     "sent_source": "claude"
   },
   {
@@ -755,8 +855,10 @@
     "en_source": "book",
     "s1_de": "Wir sind letztes Jahr aufs Land umgezogen.",
     "s1_en": "We moved to the countryside last year.",
+    "s1_hint": "aufs Land: auf + Akkusativ (aufs = auf das) — movement to a place (wohin?). · umgezogen: Perfekt with sein (sind umgezogen) — a change of place.",
     "s2_de": "Warum seid ihr in den Vorort umgezogen?",
     "s2_en": "Why did you move to the suburb?",
+    "s2_hint": "in den Vorort: in + Akkusativ — movement to a place (wohin?) (der Vorort → den Vorort).",
     "sent_source": "claude"
   },
   {
@@ -774,8 +876,10 @@
     "en_source": "book",
     "s1_de": "Er ist mit zwanzig aus dem Elternhaus ausgezogen.",
     "s1_en": "He moved out of his parents' house at twenty.",
+    "s1_hint": "mit zwanzig: mit + age = at the age of. · aus dem Elternhaus: ausziehen aus + Dativ — aus always takes Dativ; out of a place (das → dem).",
     "s2_de": "Wann zieht ihr aus der alten Wohnung aus?",
     "s2_en": "When are you moving out of the old apartment?",
+    "s2_hint": "aus der alten Wohnung: aus always takes Dativ (die Wohnung → der Wohnung) — out of a place. · Wohnung aus: the aus at the end is the separable prefix of ausziehen.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +897,10 @@
     "en_source": "book",
     "s1_de": "Nächste Woche ziehen wir in das neue Haus ein.",
     "s1_en": "Next week we're moving into the new house.",
+    "s1_hint": "in das neue Haus: einziehen in + Akkusativ — movement into a place (wohin?). · ein: prefix of the separable verb einziehen at the end.",
     "s2_de": "In die Wohnung ist schon jemand eingezogen.",
     "s2_en": "Someone has already moved into the apartment.",
+    "s2_hint": "In die Wohnung: einziehen in + Akkusativ — movement into a place (wohin?). · eingezogen: Perfekt with sein (ist eingezogen) — a change of place.",
     "sent_source": "claude"
   },
   {
@@ -812,8 +918,10 @@
     "en_source": "book",
     "s1_de": "Das Klima auf dem Land ist sehr angenehm.",
     "s1_en": "The climate in the countryside is very pleasant.",
+    "s1_hint": "auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "s2_de": "Die Nachbarn sind angenehme Leute.",
     "s2_en": "The neighbours are pleasant people.",
+    "s2_hint": "angenehme Leute: plural without an article — adjective ending -e (Nominativ after sein).",
     "sent_source": "claude"
   },
   {
@@ -831,8 +939,10 @@
     "en_source": "book",
     "s1_de": "Auf dem Land ist das Leben ruhiger und günstiger.",
     "s1_en": "In the countryside life is quieter and cheaper.",
-    "s2_de": "Meine Großeltern leben seit immer auf dem Land.",
+    "s1_hint": "Auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside. · ruhiger und günstiger: comparative with -er.",
+    "s2_de": "Meine Großeltern leben schon immer auf dem Land.",
     "s2_en": "My grandparents have always lived in the countryside.",
+    "s2_hint": "auf dem Land: auf + Dativ — position (wo?) with leben; fixed phrase for in the countryside.",
     "sent_source": "claude"
   },
   {
@@ -850,8 +960,10 @@
     "en_source": "book",
     "s1_de": "Immer mehr Familien ziehen aufs Land.",
     "s1_en": "More and more families are moving to the countryside.",
+    "s1_hint": "aufs Land: auf + Akkusativ (aufs = auf das) — movement to a place (wohin?) with ziehen; auf dem Land = living there.",
     "s2_de": "Wir überlegen, aufs Land zu ziehen, weil die Mieten steigen.",
     "s2_en": "We're considering moving to the countryside because rents are rising.",
+    "s2_hint": "aufs Land: auf + Akkusativ (aufs = auf das) — movement to a place (wohin?). · zu ziehen: Infinitiv mit zu — this zu is not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -869,8 +981,10 @@
     "en_source": "book",
     "s1_de": "Ich bin gerade mit der Renovierung beschäftigt.",
     "s1_en": "I'm currently busy with the renovation.",
+    "s1_hint": "mit der Renovierung: beschäftigt mit + Dativ is a fixed pair (die Renovierung → der Renovierung).",
     "s2_de": "Sie ist den ganzen Tag mit dem Umzug beschäftigt.",
     "s2_en": "She's busy with the move all day.",
+    "s2_hint": "mit dem Umzug: beschäftigt mit + Dativ is a fixed pair (der → dem). · den ganzen Tag: Akkusativ for a length of time without a preposition.",
     "sent_source": "claude"
   },
   {
@@ -888,8 +1002,10 @@
     "en_source": "book",
     "s1_de": "Für die Anmeldung ist ein Ausweis erforderlich.",
     "s1_en": "For the registration an ID is required.",
+    "s1_hint": "Für die Anmeldung: für always takes Akkusativ.",
     "s2_de": "Eine Renovierung ist vor dem Einzug erforderlich.",
     "s2_en": "A renovation is required before moving in.",
+    "s2_hint": "vor dem Einzug: vor + Dativ — vor for time = before (der Einzug → dem Einzug).",
     "sent_source": "claude"
   },
   {
@@ -907,8 +1023,10 @@
     "en_source": "book",
     "s1_de": "Nach dem Umzug waren wir völlig erschöpft.",
     "s1_en": "After the move we were completely exhausted.",
+    "s1_hint": "Nach dem Umzug: nach always takes Dativ (der Umzug → dem Umzug) — nach = after (time).",
     "s2_de": "Erschöpft, aber glücklich saßen wir in der neuen Wohnung.",
     "s2_en": "Exhausted but happy, we sat in the new apartment.",
+    "s2_hint": "in der neuen Wohnung: in + Dativ — position (wo?) with sitzen, no movement (die Wohnung → der Wohnung).",
     "sent_source": "claude"
   },
   {
@@ -926,6 +1044,7 @@
     "en_source": "book",
     "s1_de": "Die öffentlichen Verkehrsmittel fahren hier selten.",
     "s1_en": "Public transport rarely runs here.",
+    "s1_hint": "Die öffentlichen Verkehrsmittel: plural after die — adjective ending -en.",
     "s2_de": "Das Gebäude ist öffentlich zugänglich.",
     "s2_en": "The building is open to the public.",
     "sent_source": "claude"
@@ -945,8 +1064,10 @@
     "en_source": "book",
     "s1_de": "Am Stadtrand findet man preiswerte Wohnungen.",
     "s1_en": "On the outskirts you find inexpensive apartments.",
+    "s1_hint": "Am Stadtrand: an + Dativ (am = an dem) — position (wo?); an for at an edge or border.",
     "s2_de": "Das Dorf ist deutlich preiswerter als die Metropole.",
     "s2_en": "The village is considerably cheaper than the metropolis.",
+    "s2_hint": "preiswerter als: comparative (-er) + als = than.",
     "sent_source": "claude"
   },
   {
@@ -964,6 +1085,7 @@
     "en_source": "book",
     "s1_de": "Wir wohnen in einer sehr ruhigen Gegend.",
     "s1_en": "We live in a very quiet area.",
+    "s1_hint": "in einer sehr ruhigen Gegend: in + Dativ — position (wo?) with wohnen, no movement (die Gegend → einer Gegend).",
     "s2_de": "Nachts ist es hier wunderbar ruhig.",
     "s2_en": "At night it's wonderfully quiet here.",
     "sent_source": "claude"
@@ -983,8 +1105,10 @@
     "en_source": "book",
     "s1_de": "Das Leben auf dem Land hat sicherlich Vorteile.",
     "s1_en": "Life in the countryside certainly has advantages.",
+    "s1_hint": "auf dem Land: auf + Dativ — position (wo?); fixed phrase for in the countryside (aufs Land = moving there).",
     "s2_de": "Sicherlich wird der Umzug anstrengend, aber er lohnt sich.",
     "s2_en": "The move will certainly be exhausting, but it's worth it.",
+    "s2_hint": "Sicherlich wird der Umzug: verb in position 2 — the adverb is first, so the subject comes after the verb.",
     "sent_source": "claude"
   },
   {
@@ -1021,8 +1145,10 @@
     "en_source": "book",
     "s1_de": "Unsere zukünftige Wohnung liegt am Stadtrand.",
     "s1_en": "Our future apartment is on the outskirts.",
+    "s1_hint": "am Stadtrand: an + Dativ (am = an dem) — position (wo?) with liegen; an for at an edge or border.",
     "s2_de": "Zukünftig möchte ich näher an der Natur leben.",
     "s2_en": "In future I'd like to live closer to nature.",
+    "s2_hint": "an der Natur: an + Dativ — position (wo?), no movement; nah an = close to (die Natur → der Natur).",
     "sent_source": "claude"
   }
 ]

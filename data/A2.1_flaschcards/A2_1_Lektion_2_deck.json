@@ -14,8 +14,10 @@
     "en_source": "book",
     "s1_de": "Die Zeitschrift liegt auf dem Couchtisch.",
     "s1_en": "The magazine is lying on the coffee table.",
+    "s1_hint": "auf dem Couchtisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface.",
     "s2_de": "Ich stelle die Tasse auf den Tisch.",
     "s2_en": "I'm putting the cup on the table.",
+    "s2_hint": "auf den Tisch: auf + Akkusativ — movement to a place (wohin?) with stellen (der Tisch → den Tisch).",
     "sent_source": "claude"
   },
   {
@@ -33,8 +35,10 @@
     "en_source": "book",
     "s1_de": "Die Wanduhr hängt an der Wand.",
     "s1_en": "The wall clock is hanging on the wall.",
+    "s1_hint": "an der Wand: an + Dativ — position (wo?) with hängen; an for a vertical surface (die Wand → der Wand).",
     "s2_de": "Ich hänge das Bild an die Wand.",
     "s2_en": "I'm hanging the picture on the wall.",
+    "s2_hint": "an die Wand: an + Akkusativ — movement to a place (wohin?); an for a vertical surface.",
     "sent_source": "claude"
   },
   {
@@ -52,8 +56,10 @@
     "en_source": "book",
     "s1_de": "Der Drucker steht hinter dem Computer.",
     "s1_en": "The printer is behind the computer.",
+    "s1_hint": "hinter dem Computer: hinter + Dativ — position (wo?) with stehen (der Computer → dem Computer).",
     "s2_de": "Die Katze läuft hinter das Sofa.",
     "s2_en": "The cat is running behind the sofa.",
+    "s2_hint": "hinter das Sofa: hinter + Akkusativ — movement to a place (wohin?) with laufen; das Sofa stays das.",
     "sent_source": "claude"
   },
   {
@@ -71,8 +77,10 @@
     "en_source": "book",
     "s1_de": "Der Geldbeutel ist in der Tasche.",
     "s1_en": "The wallet is in the bag.",
+    "s1_hint": "in der Tasche: in + Dativ — position (wo?), inside something (die Tasche → der Tasche).",
     "s2_de": "Ich lege das Magazin in die Schublade.",
     "s2_en": "I'm putting the magazine into the drawer.",
+    "s2_hint": "in die Schublade: in + Akkusativ — movement into something (wohin?) with legen.",
     "sent_source": "claude"
   },
   {
@@ -90,8 +98,10 @@
     "en_source": "book",
     "s1_de": "Der Nachttisch steht neben dem Bett.",
     "s1_en": "The nightstand is next to the bed.",
+    "s1_hint": "neben dem Bett: neben + Dativ — position (wo?) with stehen (das Bett → dem Bett).",
     "s2_de": "Stell die Lampe bitte neben den Sessel.",
     "s2_en": "Please put the lamp next to the armchair.",
+    "s2_hint": "neben den Sessel: neben + Akkusativ — movement to a place (wohin?) with stellen (der Sessel → den Sessel).",
     "sent_source": "claude"
   },
   {
@@ -109,8 +119,10 @@
     "en_source": "book",
     "s1_de": "Die Schuhe stehen unter dem Bett.",
     "s1_en": "The shoes are under the bed.",
+    "s1_hint": "unter dem Bett: unter + Dativ — position (wo?) with stehen (das Bett → dem Bett).",
     "s2_de": "Die Katze legt sich unter den Tisch.",
     "s2_en": "The cat is lying down under the table.",
+    "s2_hint": "unter den Tisch: unter + Akkusativ — movement to a place (wohin?) with sich legen (der Tisch → den Tisch).",
     "sent_source": "claude"
   },
   {
@@ -128,8 +140,10 @@
     "en_source": "book",
     "s1_de": "Über dem Sofa hängt ein Bild.",
     "s1_en": "A picture is hanging above the sofa.",
+    "s1_hint": "Über dem Sofa: über + Dativ — position (wo?) with hängen (das Sofa → dem Sofa).",
     "s2_de": "Wir hängen die Uhr über die Tür.",
     "s2_en": "We're hanging the clock above the door.",
+    "s2_hint": "über die Tür: über + Akkusativ — movement to a place (wohin?): the clock is being put there.",
     "sent_source": "claude"
   },
   {
@@ -147,8 +161,10 @@
     "en_source": "book",
     "s1_de": "Vor dem Haus steht ein Auto.",
     "s1_en": "A car is standing in front of the house.",
+    "s1_hint": "Vor dem Haus: vor + Dativ — position (wo?) with stehen (das Haus → dem Haus).",
     "s2_de": "Ich stelle die Pflanze vor das Fenster.",
     "s2_en": "I'm putting the plant in front of the window.",
+    "s2_hint": "vor das Fenster: vor + Akkusativ — movement to a place (wohin?) with stellen; das Fenster stays das.",
     "sent_source": "claude"
   },
   {
@@ -166,8 +182,10 @@
     "en_source": "book",
     "s1_de": "Der Couchtisch steht zwischen dem Sofa und dem Sessel.",
     "s1_en": "The coffee table is between the sofa and the armchair.",
+    "s1_hint": "zwischen dem Sofa und dem Sessel: zwischen + Dativ — position (wo?) with stehen; both nouns are in the Dativ.",
     "s2_de": "Ich stelle die Lampe zwischen die zwei Fenster.",
     "s2_en": "I'm putting the lamp between the two windows.",
+    "s2_hint": "zwischen die zwei Fenster: zwischen + Akkusativ — movement to a place (wohin?) with stellen; die is Akkusativ plural.",
     "sent_source": "claude"
   },
   {
@@ -179,6 +197,7 @@
     "de": "die Badewanne",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Badewannen",
     "en": "bathtub",
     "type": "word",
     "topic": "In einer Wohnung",
@@ -187,6 +206,7 @@
     "s1_en": "The bathtub is still full.",
     "s2_de": "Ich liege am Abend gern in der Badewanne.",
     "s2_en": "In the evening I like lying in the bathtub.",
+    "s2_hint": "am Abend: an + Dativ for parts of the day (am = an dem). · in der Badewanne: in + Dativ — position (wo?) with liegen.",
     "sent_source": "claude"
   },
   {
@@ -198,12 +218,14 @@
     "de": "der Backofen",
     "article": "der",
     "plural": "¨",
+    "plural_full": "die Backöfen",
     "en": "baking oven",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Die Pizza ist im Backofen.",
     "s1_en": "The pizza is in the oven.",
+    "s1_hint": "im Backofen: in + Dativ (im = in dem) — position (wo?), inside something.",
     "s2_de": "Unser Backofen ist schon sehr alt.",
     "s2_en": "Our oven is already very old.",
     "sent_source": "claude"
@@ -217,14 +239,17 @@
     "de": "der Couchtisch",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Couchtische",
     "en": "coffee table",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Auf dem Couchtisch liegen Magazine.",
     "s1_en": "There are magazines on the coffee table.",
+    "s1_hint": "Auf dem Couchtisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface.",
     "s2_de": "Wir brauchen einen neuen Couchtisch.",
     "s2_en": "We need a new coffee table.",
+    "s2_hint": "einen neuen Couchtisch: Akkusativ masculine — article and adjective both end in -en.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +261,17 @@
     "de": "die Decke",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Decken",
     "en": "ceiling",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Die Lampe hängt an der Decke.",
     "s1_en": "The lamp is hanging from the ceiling.",
+    "s1_hint": "an der Decke: an + Dativ — position (wo?) with hängen; an for something fixed to a wall or ceiling.",
     "s2_de": "Die Decke in der Wohnung ist sehr hoch.",
     "s2_en": "The ceiling in the apartment is very high.",
+    "s2_hint": "in der Wohnung: in + Dativ — position (wo?), inside (die Wohnung → der Wohnung).",
     "sent_source": "claude"
   },
   {
@@ -255,6 +283,7 @@
     "de": "der Drucker",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Drucker",
     "en": "printer",
     "type": "word",
     "topic": "In einer Wohnung",
@@ -263,6 +292,7 @@
     "s1_en": "The printer isn't working.",
     "s2_de": "Der Drucker steht neben dem Computer.",
     "s2_en": "The printer is next to the computer.",
+    "s2_hint": "neben dem Computer: neben + Dativ — position (wo?) with stehen (der Computer → dem Computer).",
     "sent_source": "claude"
   },
   {
@@ -274,14 +304,17 @@
     "de": "die Ecke",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Ecken",
     "en": "corner",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "In der Ecke steht eine Zimmerpflanze.",
     "s1_en": "There's a house plant in the corner.",
+    "s1_hint": "In der Ecke: in + Dativ — position (wo?) with stehen (die Ecke → der Ecke).",
     "s2_de": "Stell den Sessel bitte in die Ecke.",
     "s2_en": "Please put the armchair in the corner.",
+    "s2_hint": "in die Ecke: in + Akkusativ — movement to a place (wohin?) with stellen.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +326,17 @@
     "de": "der Geldbeutel",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Geldbeutel",
     "en": "purse",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Mein Geldbeutel liegt auf dem Nachttisch.",
     "s1_en": "My wallet is on the nightstand.",
+    "s1_hint": "auf dem Nachttisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface.",
     "s2_de": "Ich habe meinen Geldbeutel verloren.",
     "s2_en": "I lost my wallet.",
+    "s2_hint": "meinen Geldbeutel: Akkusativ masculine (der Geldbeutel → meinen Geldbeutel).",
     "sent_source": "claude"
   },
   {
@@ -312,12 +348,14 @@
     "de": "der Herd",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Herde",
     "en": "stove",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Die Suppe steht auf dem Herd.",
     "s1_en": "The soup is on the stove.",
+    "s1_hint": "auf dem Herd: auf + Dativ — position (wo?), on top of a surface (der Herd → dem Herd).",
     "s2_de": "Unser Herd ist ganz neu.",
     "s2_en": "Our stove is brand new.",
     "sent_source": "claude"
@@ -331,14 +369,17 @@
     "de": "das Magazin",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Magazine",
     "en": "magazine",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Ich lese gern Magazine über Sport.",
     "s1_en": "I like reading magazines about sport.",
+    "s1_hint": "über Sport: über + Akkusativ when it means about a topic (no article here, so no ending to see).",
     "s2_de": "Das Magazin liegt auf dem Couchtisch.",
     "s2_en": "The magazine is on the coffee table.",
+    "s2_hint": "auf dem Couchtisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface.",
     "sent_source": "claude"
   },
   {
@@ -350,14 +391,17 @@
     "de": "der Nachttisch",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Nachttische",
     "en": "nightstand",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Auf dem Nachttisch steht ein Wecker.",
     "s1_en": "There's an alarm clock on the nightstand.",
+    "s1_hint": "Auf dem Nachttisch: auf + Dativ — position (wo?) with stehen; auf for a horizontal surface.",
     "s2_de": "Ich lege mein Handy auf den Nachttisch.",
     "s2_en": "I'm putting my phone on the nightstand.",
+    "s2_hint": "auf den Nachttisch: auf + Akkusativ — movement to a place (wohin?) with legen (der Nachttisch → den Nachttisch).",
     "sent_source": "claude"
   },
   {
@@ -369,14 +413,17 @@
     "de": "der Platz",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Plätze",
     "en": "space / square",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "In der Küche ist nicht viel Platz.",
     "s1_en": "There isn't much space in the kitchen.",
+    "s1_hint": "In der Küche: in + Dativ — position (wo?), inside a room (die Küche → der Küche).",
     "s2_de": "Haben wir noch Platz für einen Sessel?",
     "s2_en": "Do we still have space for an armchair?",
+    "s2_hint": "für einen Sessel: für always takes Akkusativ (der Sessel → einen Sessel).",
     "sent_source": "claude"
   },
   {
@@ -388,14 +435,17 @@
     "de": "die Playstation",
     "article": "die",
     "plural": "-s",
+    "plural_full": "die Playstations",
     "en": "Playstation",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Die Playstation steht unter dem Fernseher.",
     "s1_en": "The Playstation is under the TV.",
+    "s1_hint": "unter dem Fernseher: unter + Dativ — position (wo?) with stehen (der Fernseher → dem Fernseher).",
     "s2_de": "Mein Bruder hat eine neue Playstation bekommen.",
     "s2_en": "My brother got a new Playstation.",
+    "s2_hint": "eine neue Playstation: adjective ending -e after eine — feminine Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -407,6 +457,7 @@
     "de": "das Playstationspiel",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Playstationspiele",
     "en": "Playstation game",
     "type": "word",
     "topic": "In einer Wohnung",
@@ -415,6 +466,7 @@
     "s1_en": "The Playstation game was a gift.",
     "s2_de": "Wir haben viele Playstationspiele zu Hause.",
     "s2_en": "We have a lot of Playstation games at home.",
+    "s2_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "sent_source": "claude"
   },
   {
@@ -426,6 +478,7 @@
     "de": "das Spiel",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Spiele",
     "en": "game",
     "type": "word",
     "topic": "In einer Wohnung",
@@ -434,6 +487,7 @@
     "s1_en": "The game is very funny.",
     "s2_de": "Wollen wir am Abend ein Spiel spielen?",
     "s2_en": "Shall we play a game in the evening?",
+    "s2_hint": "am Abend: an + Dativ for parts of the day (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -445,6 +499,7 @@
     "de": "der Sessel",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Sessel",
     "en": "armchair",
     "type": "word",
     "topic": "In einer Wohnung",
@@ -453,6 +508,7 @@
     "s1_en": "The armchair is very comfortable.",
     "s2_de": "Opa sitzt am liebsten im Sessel.",
     "s2_en": "Grandpa likes sitting in the armchair best.",
+    "s2_hint": "am liebsten: superlative of gern (most of all) — a fixed form, not a place. · im Sessel: in + Dativ (im = in dem) — position (wo?) with sitzen.",
     "sent_source": "claude"
   },
   {
@@ -464,12 +520,14 @@
     "de": "die Wand",
     "article": "die",
     "plural": "¨e",
+    "plural_full": "die Wände",
     "en": "wall",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "An der Wand hängen viele Bilder.",
     "s1_en": "There are a lot of pictures hanging on the wall.",
+    "s1_hint": "An der Wand: an + Dativ — position (wo?) with hängen; an for a vertical surface (die Wand → der Wand).",
     "s2_de": "Wir streichen die Wand weiß.",
     "s2_en": "We're painting the wall white.",
     "sent_source": "claude"
@@ -483,14 +541,17 @@
     "de": "die Wanduhr",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Wanduhren",
     "en": "wall clock",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Die Wanduhr hängt über der Tür.",
     "s1_en": "The wall clock hangs above the door.",
+    "s1_hint": "über der Tür: über + Dativ — position (wo?) with hängen (die Tür → der Tür).",
     "s2_de": "Unsere Wanduhr geht fünf Minuten vor.",
     "s2_en": "Our wall clock is five minutes fast.",
+    "s2_hint": "geht fünf Minuten vor: separable verb vorgehen (a clock is fast) — vor at the end is the prefix, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -502,14 +563,17 @@
     "de": "die Zeitschrift",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Zeitschriften",
     "en": "magazine",
     "type": "word",
     "topic": "In einer Wohnung",
     "en_source": "book",
     "s1_de": "Ich habe eine Zeitschrift für die Reise gekauft.",
     "s1_en": "I bought a magazine for the trip.",
+    "s1_hint": "für die Reise: für always takes Akkusativ (feminine die stays die).",
     "s2_de": "Die Zeitschriften liegen neben dem Sofa.",
     "s2_en": "The magazines are next to the sofa.",
+    "s2_hint": "neben dem Sofa: neben + Dativ — position (wo?) with liegen (das Sofa → dem Sofa).",
     "sent_source": "claude"
   },
   {
@@ -521,6 +585,7 @@
     "de": "die Zimmerpflanze",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Zimmerpflanzen",
     "en": "house plant",
     "type": "word",
     "topic": "In einer Wohnung",
@@ -529,6 +594,7 @@
     "s1_en": "The house plant needs more light.",
     "s2_de": "In der Ecke steht eine große Zimmerpflanze.",
     "s2_en": "There's a big house plant in the corner.",
+    "s2_hint": "In der Ecke: in + Dativ — position (wo?) with stehen (die Ecke → der Ecke).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +612,10 @@
     "en_source": "book",
     "s1_de": "Ich stelle die Flasche auf den Tisch.",
     "s1_en": "I'm putting the bottle on the table.",
+    "s1_hint": "auf den Tisch: auf + Akkusativ — movement to a place (wohin?) with stellen (der Tisch → den Tisch).",
     "s2_de": "Stell die Lampe bitte in die Ecke.",
     "s2_en": "Please put the lamp in the corner.",
+    "s2_hint": "in die Ecke: in + Akkusativ — movement to a place (wohin?) with stellen.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +633,10 @@
     "en_source": "book",
     "s1_de": "Der Drucker steht auf dem Schreibtisch.",
     "s1_en": "The printer is standing on the desk.",
+    "s1_hint": "auf dem Schreibtisch: auf + Dativ — position (wo?) with stehen; auf for a horizontal surface.",
     "s2_de": "Vor dem Haus stehen zwei Autos.",
     "s2_en": "Two cars are standing in front of the house.",
+    "s2_hint": "Vor dem Haus: vor + Dativ — position (wo?) with stehen (das Haus → dem Haus).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +654,10 @@
     "en_source": "book",
     "s1_de": "Ich lege das Buch auf den Nachttisch.",
     "s1_en": "I'm laying the book on the nightstand.",
+    "s1_hint": "auf den Nachttisch: auf + Akkusativ — movement to a place (wohin?) with legen (der Nachttisch → den Nachttisch).",
     "s2_de": "Leg dein Handy bitte weg.",
     "s2_en": "Please put your phone away.",
+    "s2_hint": "Leg dein Handy bitte weg: separable verb weglegen — the prefix weg goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +675,10 @@
     "en_source": "book",
     "s1_de": "Die Zeitschrift liegt auf dem Sofa.",
     "s1_en": "The magazine is lying on the sofa.",
+    "s1_hint": "auf dem Sofa: auf + Dativ — position (wo?) with liegen (das Sofa → dem Sofa).",
     "s2_de": "Mein Geldbeutel liegt noch im Auto.",
     "s2_en": "My wallet is still lying in the car.",
+    "s2_hint": "im Auto: in + Dativ (im = in dem) — position (wo?), inside something.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +696,10 @@
     "en_source": "book",
     "s1_de": "Das Bild hängt über dem Bett.",
     "s1_en": "The picture hangs above the bed.",
+    "s1_hint": "über dem Bett: über + Dativ — position (wo?) with hängen (das Bett → dem Bett).",
     "s2_de": "Ich hänge die Uhr an die Wand.",
     "s2_en": "I'm hanging the clock on the wall.",
+    "s2_hint": "an die Wand: an + Akkusativ — movement to a place (wohin?); an for a vertical surface.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +717,10 @@
     "en_source": "book",
     "s1_de": "Wir richten gerade unsere neue Wohnung ein.",
     "s1_en": "We're furnishing our new apartment right now.",
+    "s1_hint": "richten gerade unsere neue Wohnung ein: separable verb einrichten — the prefix ein goes to the end.",
     "s2_de": "Sie hat ihr Zimmer sehr gemütlich eingerichtet.",
     "s2_en": "She furnished her room very cosily.",
+    "s2_hint": "eingerichtet: participle of the separable verb einrichten — ge- goes between prefix and verb.",
     "sent_source": "claude"
   },
   {
@@ -660,8 +738,10 @@
     "en_source": "book",
     "s1_de": "Mein Wecker klingelt um halb sieben.",
     "s1_en": "My alarm clock rings at half past six.",
+    "s1_hint": "um halb sieben: um + Akkusativ for clock times.",
     "s2_de": "Es hat an der Tür geklingelt.",
     "s2_en": "The doorbell rang.",
+    "s2_hint": "an der Tür: an + Dativ — position (wo?), at the door (die Tür → der Tür).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +778,10 @@
     "en_source": "book",
     "s1_de": "Kommst du mit? - Natürlich!",
     "s1_en": "Are you coming along? - Of course!",
+    "s1_hint": "Kommst du mit: separable verb mitkommen — mit at the end is the prefix, not a preposition.",
     "s2_de": "Natürlich helfe ich dir beim Einrichten.",
     "s2_en": "Of course I'll help you with the furnishing.",
+    "s2_hint": "helfe ich dir: helfen takes Dativ (du → dir). · beim Einrichten: helfen bei + Dativ (beim = bei dem) — help with an activity; the verb is used as a noun.",
     "sent_source": "claude"
   },
   {
@@ -717,8 +799,10 @@
     "en_source": "book",
     "s1_de": "Normalerweise essen wir in der Küche.",
     "s1_en": "Normally we eat in the kitchen.",
+    "s1_hint": "in der Küche: in + Dativ — position (wo?), inside a room (die Küche → der Küche).",
     "s2_de": "Normalerweise liegt der Geldbeutel auf dem Nachttisch.",
     "s2_en": "Usually the wallet lies on the nightstand.",
+    "s2_hint": "auf dem Nachttisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +839,10 @@
     "en_source": "book",
     "s1_de": "Na gut, dann kaufen wir den Couchtisch.",
     "s1_en": "Well, all right then, let's buy the coffee table.",
+    "s1_hint": "den Couchtisch: Akkusativ masculine (der Couchtisch → den Couchtisch).",
     "s2_de": "Na gut, du darfst noch eine Stunde spielen.",
     "s2_en": "All right then, you may play for one more hour.",
+    "s2_hint": "darfst noch eine Stunde spielen: modal verb in position 2, infinitive (spielen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -774,8 +860,10 @@
     "en_source": "book",
     "s1_de": "Wir treffen uns um acht. - Alles klar.",
     "s1_en": "We're meeting at eight. - Got it.",
+    "s1_hint": "um acht: um + Akkusativ for clock times. · Wir treffen uns: reflexive verb sich treffen (wir → uns).",
     "s2_de": "Alles klar, ich stelle den Sessel in die Ecke.",
     "s2_en": "Got it, I'll put the armchair in the corner.",
+    "s2_hint": "in die Ecke: in + Akkusativ — movement to a place (wohin?) with stellen. · den Sessel: Akkusativ masculine (der Sessel → den Sessel).",
     "sent_source": "claude"
   },
   {
@@ -793,8 +881,10 @@
     "en_source": "book",
     "s1_de": "Wir haben genug Platz im Wohnzimmer.",
     "s1_en": "We have enough space in the living room.",
+    "s1_hint": "im Wohnzimmer: in + Dativ (im = in dem) — position (wo?), inside a room.",
     "s2_de": "Ich habe nicht genug Geld für einen neuen Herd.",
     "s2_en": "I don't have enough money for a new stove.",
+    "s2_hint": "für einen neuen Herd: für always takes Akkusativ (der Herd → einen neuen Herd).",
     "sent_source": "claude"
   },
   {

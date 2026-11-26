@@ -194,6 +194,16 @@ input[type="range"] { width: 100%; min-height: var(--tap); accent-color: var(--a
 .example .de-line { display: flex; align-items: flex-start; gap: 8px; font-size: 1rem; }
 .example .de-line span { padding-top: 8px; }
 .example .en-line { color: var(--text-muted); font-size: 0.88rem; margin-top: 4px; }
+/* grammar notes under an example sentence */
+.example .hint-line {
+  margin-top: 8px; padding: 2px 0 2px 10px; border-left: 3px solid var(--accent);
+  color: var(--text-muted); font-size: 0.84rem; line-height: 1.4;
+}
+.example .hint-line > div + div { margin-top: 4px; }
+.hint-frag { color: var(--text); font-weight: 600; }
+/* full plural form with its own speaker button */
+.plural-line { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
+.plural-form { color: var(--text); font-weight: 600; }
 
 .tts-btn {
   flex: none;

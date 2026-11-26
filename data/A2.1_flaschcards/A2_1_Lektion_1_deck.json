@@ -14,8 +14,10 @@
     "en_source": "book",
     "s1_de": "Ich kann heute leider nicht kommen.",
     "s1_en": "Unfortunately I can't come today.",
+    "s1_hint": "kann heute leider nicht kommen: modal verb in position 2, infinitive (kommen) at the end.",
     "s2_de": "Früher konnte ich sehr gut schwimmen.",
     "s2_en": "I used to be able to swim very well.",
+    "s2_hint": "konnte ich sehr gut schwimmen: modal verb in Präteritum, infinitive (schwimmen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -33,8 +35,10 @@
     "en_source": "book",
     "s1_de": "Wir wollen am Samstag einen Ausflug machen.",
     "s1_en": "We want to go on a trip on Saturday.",
+    "s1_hint": "am Samstag: an + Dativ for days and dates (am = an dem). · einen Ausflug: Akkusativ masculine (der Ausflug → einen Ausflug).",
     "s2_de": "Als Kind wollte ich Pilot werden.",
     "s2_en": "As a child I wanted to become a pilot.",
+    "s2_hint": "wollte ich Pilot werden: modal verb in Präteritum, infinitive (werden) at the end.",
     "sent_source": "claude"
   },
   {
@@ -52,8 +56,10 @@
     "en_source": "book",
     "s1_de": "Ich muss heute noch Hausaufgaben machen.",
     "s1_en": "I still have to do homework today.",
+    "s1_hint": "muss heute noch Hausaufgaben machen: modal verb in position 2, infinitive (machen) at the end.",
     "s2_de": "Gestern mussten wir lange auf den Bus warten.",
     "s2_en": "Yesterday we had to wait a long time for the bus.",
+    "s2_hint": "auf den Bus: warten auf + Akkusativ is a fixed pair (not für) — der Bus → den Bus.",
     "sent_source": "claude"
   },
   {
@@ -71,8 +77,10 @@
     "en_source": "book",
     "s1_de": "Hier darf man nicht rauchen.",
     "s1_en": "You're not allowed to smoke here.",
+    "s1_hint": "darf man nicht rauchen: modal verb in position 2, infinitive (rauchen) at the end.",
     "s2_de": "Als Teenager durfte ich nicht lange draußen bleiben.",
     "s2_en": "As a teenager I wasn't allowed to stay out late.",
+    "s2_hint": "durfte ich nicht lange draußen bleiben: modal verb in Präteritum, infinitive (bleiben) at the end.",
     "sent_source": "claude"
   },
   {
@@ -90,8 +98,10 @@
     "en_source": "book",
     "s1_de": "Ich mag deutsche Musik.",
     "s1_en": "I like German music.",
+    "s1_hint": "deutsche Musik: adjective ending -e — feminine noun without article, Akkusativ.",
     "s2_de": "Früher mochte ich keinen Kaffee.",
     "s2_en": "I didn't use to like coffee.",
+    "s2_hint": "keinen Kaffee: Akkusativ masculine (der Kaffee → keinen Kaffee).",
     "sent_source": "claude"
   },
   {
@@ -109,8 +119,10 @@
     "en_source": "book",
     "s1_de": "Du sollst deine Oma anrufen.",
     "s1_en": "You're supposed to call your grandma.",
+    "s1_hint": "sollst deine Oma anrufen: modal verb in position 2, infinitive (anrufen) at the end.",
     "s2_de": "Wir sollten gestern früher nach Hause kommen.",
     "s2_en": "We were supposed to come home earlier yesterday.",
+    "s2_hint": "nach Hause: fixed expression for going home (zu Hause = at home).",
     "sent_source": "claude"
   },
   {
@@ -122,14 +134,17 @@
     "de": "der Freund",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Freunde",
     "en": "friend",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Mein Freund wohnt in Hamburg.",
     "s1_en": "My friend lives in Hamburg.",
+    "s1_hint": "in Hamburg: in for being in a city (wo?) — no article, so no case ending to see.",
     "s2_de": "Am Wochenende besuche ich meine Freunde.",
     "s2_en": "At the weekend I'm visiting my friends.",
+    "s2_hint": "Am Wochenende: an + Dativ (am = an dem) — am for days, dates and the weekend.",
     "sent_source": "claude"
   },
   {
@@ -141,12 +156,14 @@
     "de": "das Gästezimmer",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Gästezimmer",
     "en": "guest room",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Ihr könnt im Gästezimmer schlafen.",
     "s1_en": "You can sleep in the guest room.",
+    "s1_hint": "im Gästezimmer: in + Dativ (im = in dem) — position (wo?), inside a room.",
     "s2_de": "Unser Gästezimmer ist leider sehr klein.",
     "s2_en": "Unfortunately our guest room is very small.",
     "sent_source": "claude"
@@ -160,14 +177,17 @@
     "de": "das Geschenk",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Geschenke",
     "en": "gift",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Das Geschenk ist für meine Mutter.",
     "s1_en": "The gift is for my mother.",
+    "s1_hint": "für meine Mutter: für always takes Akkusativ (die Mutter → meine Mutter).",
     "s2_de": "Ich habe ein schönes Geschenk bekommen.",
     "s2_en": "I got a nice gift.",
+    "s2_hint": "ein schönes Geschenk: adjective ending -es after ein — neuter noun (das Geschenk).",
     "sent_source": "claude"
   },
   {
@@ -179,12 +199,14 @@
     "de": "die Geschichte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Geschichten",
     "en": "story",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Opa erzählt immer lustige Geschichten.",
     "s1_en": "Grandpa always tells funny stories.",
+    "s1_hint": "lustige Geschichten: adjective ending -e — plural without article, Akkusativ.",
     "s2_de": "Diese Geschichte kenne ich schon.",
     "s2_en": "I already know this story.",
     "sent_source": "claude"
@@ -198,12 +220,14 @@
     "de": "die Hausaufgabe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Hausaufgaben",
     "en": "homework",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Ich mache meine Hausaufgaben nach dem Essen.",
     "s1_en": "I do my homework after dinner.",
+    "s1_hint": "nach dem Essen: nach always takes Dativ (das Essen → dem Essen) — here nach = after (time).",
     "s2_de": "Hast du die Hausaufgabe vergessen?",
     "s2_en": "Did you forget the homework?",
     "sent_source": "claude"
@@ -217,14 +241,17 @@
     "de": "der Kommilitone",
     "article": "der",
     "plural": "-n",
+    "plural_full": "die Kommilitonen",
     "en": "fellow student (male)",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Mein Kommilitone kommt aus Brasilien.",
     "s1_en": "My fellow student comes from Brazil.",
+    "s1_hint": "aus Brasilien: aus for origin (where someone comes from) — aus always takes Dativ; no article here.",
     "s2_de": "Ich lerne oft mit einem Kommilitonen.",
     "s2_en": "I often study with a fellow student.",
+    "s2_hint": "mit einem Kommilitonen: mit always takes Dativ (ein → einem); Kommilitone adds -n in every case except Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +263,17 @@
     "de": "die Kommilitonin",
     "article": "die",
     "plural": "-nen",
+    "plural_full": "die Kommilitoninnen",
     "en": "fellow student (female)",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Meine Kommilitonin hilft mir bei Mathematik.",
     "s1_en": "My fellow student helps me with maths.",
+    "s1_hint": "hilft mir: helfen takes Dativ (ich → mir). · bei Mathematik: helfen bei + Dativ — help with something; bei always takes Dativ.",
     "s2_de": "Ich habe einer Kommilitonin mein Buch geliehen.",
     "s2_en": "I lent my book to a fellow student.",
+    "s2_hint": "einer Kommilitonin: Dativ for the person who gets something (eine → einer); the thing (mein Buch) is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -255,14 +285,17 @@
     "de": "der Wecker",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Wecker",
     "en": "alarm clock",
     "type": "word",
     "topic": "Weitere wichtige Wörter",
     "en_source": "book",
     "s1_de": "Mein Wecker klingelt um sechs Uhr.",
     "s1_en": "My alarm clock rings at six o'clock.",
+    "s1_hint": "um sechs Uhr: um + Akkusativ for clock times.",
     "s2_de": "Ich habe den Wecker nicht gehört.",
     "s2_en": "I didn't hear the alarm clock.",
+    "s2_hint": "den Wecker: Akkusativ masculine (der Wecker → den Wecker).",
     "sent_source": "claude"
   },
   {
@@ -301,6 +334,7 @@
     "s1_en": "The film was really good.",
     "s2_de": "Ist das echtes Gold?",
     "s2_en": "Is that real gold?",
+    "s2_hint": "echtes Gold: adjective ending -es — neuter noun without article (das Gold).",
     "sent_source": "claude"
   },
   {
@@ -318,8 +352,10 @@
     "en_source": "book",
     "s1_de": "Eigentlich wollte ich früher schlafen gehen.",
     "s1_en": "Actually I wanted to go to sleep earlier.",
+    "s1_hint": "wollte ich früher schlafen gehen: modal verb in Präteritum, infinitives (schlafen gehen) at the end.",
     "s2_de": "Was machst du eigentlich am Wochenende?",
     "s2_en": "What are you actually doing at the weekend?",
+    "s2_hint": "am Wochenende: an + Dativ (am = an dem) — am for days, dates and the weekend.",
     "sent_source": "claude"
   },
   {
@@ -337,8 +373,10 @@
     "en_source": "book",
     "s1_de": "Früher hatte ich keinen Wecker.",
     "s1_en": "In the past I didn't have an alarm clock.",
+    "s1_hint": "keinen Wecker: Akkusativ masculine (der Wecker → keinen Wecker).",
     "s2_de": "Früher haben wir oft bei Oma übernachtet.",
     "s2_en": "We often used to stay overnight at grandma's.",
+    "s2_hint": "bei Oma: bei always takes Dativ — bei for being at a person's home.",
     "sent_source": "claude"
   },
   {
@@ -358,6 +396,7 @@
     "s1_en": "My phone is broken.",
     "s2_de": "Der Wecker war kaputt, deshalb habe ich verschlafen.",
     "s2_en": "The alarm clock was broken, that's why I overslept.",
+    "s2_hint": "deshalb habe ich verschlafen: deshalb takes position 1, so the verb (habe) comes directly after it.",
     "sent_source": "claude"
   },
   {
@@ -375,8 +414,10 @@
     "en_source": "book",
     "s1_de": "Normalerweise stehe ich um sieben auf.",
     "s1_en": "Normally I get up at seven.",
+    "s1_hint": "um sieben: um + Akkusativ for clock times. · stehe ich um sieben auf: separable verb aufstehen — auf at the end is the prefix, not a preposition.",
     "s2_de": "Normalerweise fahre ich mit dem Bus zur Uni.",
     "s2_en": "Normally I take the bus to university.",
+    "s2_hint": "mit dem Bus: mit always takes Dativ (der Bus → dem Bus). · zur Uni: zu + Dativ (zur = zu der) — zu for going to an institution.",
     "sent_source": "claude"
   },
   {
@@ -394,6 +435,7 @@
     "en_source": "book",
     "s1_de": "Wir haben stundenlang telefoniert.",
     "s1_en": "We talked on the phone for hours.",
+    "s1_hint": "haben stundenlang telefoniert: Perfekt with haben — verbs ending in -ieren form the participle without ge-.",
     "s2_de": "Er spielt stundenlang Videospiele.",
     "s2_en": "He plays video games for hours.",
     "sent_source": "claude"
@@ -415,6 +457,7 @@
     "s1_en": "Why are you so sad?",
     "s2_de": "Das Ende der Geschichte war sehr traurig.",
     "s2_en": "The end of the story was very sad.",
+    "s2_hint": "Das Ende der Geschichte: Genitiv (die Geschichte → der Geschichte) — the end of the story.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +475,10 @@
     "en_source": "book",
     "s1_de": "Ich habe ein Geschenk bekommen.",
     "s1_en": "I received a gift.",
+    "s1_hint": "habe ein Geschenk bekommen: Perfekt with haben — no ge- in the participle because of the prefix be-.",
     "s2_de": "Was hast du zum Geburtstag bekommen?",
     "s2_en": "What did you get for your birthday?",
+    "s2_hint": "zum Geburtstag: zu + Dativ (zum = zu dem) — zu for an occasion (for your birthday).",
     "sent_source": "claude"
   },
   {
@@ -451,8 +496,10 @@
     "en_source": "book",
     "s1_de": "Wir besuchen am Sonntag unsere Großeltern.",
     "s1_en": "We're visiting our grandparents on Sunday.",
+    "s1_hint": "am Sonntag: an + Dativ for days and dates (am = an dem).",
     "s2_de": "Hast du deine Freunde in London besucht?",
     "s2_en": "Did you visit your friends in London?",
+    "s2_hint": "in London: in for being in a city (wo?) — no article, so no case ending to see.",
     "sent_source": "claude"
   },
   {
@@ -470,8 +517,10 @@
     "en_source": "book",
     "s1_de": "Ich bleibe heute zu Hause.",
     "s1_en": "I'm staying at home today.",
+    "s1_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "s2_de": "Wie lange bleibt ihr in Berlin?",
     "s2_en": "How long are you staying in Berlin?",
+    "s2_hint": "in Berlin: in for being in a city (wo?) — no article, so no case ending to see.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +538,10 @@
     "en_source": "book",
     "s1_de": "Erzähl mir von deinem Wochenende!",
     "s1_en": "Tell me about your weekend!",
+    "s1_hint": "von deinem Wochenende: erzählen von + Dativ (tell about) — von always takes Dativ (das Wochenende → deinem Wochenende).",
     "s2_de": "Opa hat uns eine Geschichte erzählt.",
     "s2_en": "Grandpa told us a story.",
+    "s2_hint": "hat uns eine Geschichte erzählt: uns is Dativ (the person you tell), eine Geschichte is Akkusativ (the thing told).",
     "sent_source": "claude"
   },
   {
@@ -508,8 +559,10 @@
     "en_source": "book",
     "s1_de": "Ich schlafe immer sehr spät ein.",
     "s1_en": "I always fall asleep very late.",
+    "s1_hint": "schlafe immer sehr spät ein: separable verb einschlafen — the prefix ein goes to the end.",
     "s2_de": "Gestern bin ich vor dem Fernseher eingeschlafen.",
     "s2_en": "Yesterday I fell asleep in front of the TV.",
+    "s2_hint": "vor dem Fernseher: vor + Dativ — position (wo?), in front of the TV. · bin: Perfekt with sein — einschlafen is a change of state.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +580,10 @@
     "en_source": "book",
     "s1_de": "Das Konzert ist in Köln. Fahren wir hin?",
     "s1_en": "The concert is in Cologne. Shall we drive there?",
+    "s1_hint": "in Köln: in for being in a city (wo?) — no article. · Fahren wir hin: separable verb hinfahren — the prefix hin goes to the end.",
     "s2_de": "Wir sind gestern mit dem Zug hingefahren.",
     "s2_en": "We went there by train yesterday.",
+    "s2_hint": "mit dem Zug: mit always takes Dativ (der Zug → dem Zug). · sind: Perfekt with sein — hinfahren is a verb of movement.",
     "sent_source": "claude"
   },
   {
@@ -546,8 +601,10 @@
     "en_source": "book",
     "s1_de": "Nimm bitte einen Regenschirm mit.",
     "s1_en": "Please take an umbrella along.",
+    "s1_hint": "Nimm bitte einen Regenschirm mit: separable verb mitnehmen — mit at the end is the prefix, not a preposition.",
     "s2_de": "Ich habe mein Buch nicht mitgenommen.",
     "s2_en": "I didn't take my book along.",
+    "s2_hint": "mitgenommen: participle of the separable verb mitnehmen — ge- goes between prefix and verb.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +622,10 @@
     "en_source": "book",
     "s1_de": "Mein Vater repariert den Wecker.",
     "s1_en": "My father is repairing the alarm clock.",
+    "s1_hint": "den Wecker: Akkusativ masculine (der Wecker → den Wecker).",
     "s2_de": "Kannst du mein Fahrrad reparieren?",
     "s2_en": "Can you repair my bike?",
+    "s2_hint": "Kannst du mein Fahrrad reparieren: modal verb first in a yes/no question, infinitive (reparieren) at the end.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +643,10 @@
     "en_source": "book",
     "s1_de": "Ich telefoniere jeden Tag mit meiner Mutter.",
     "s1_en": "I talk on the phone with my mother every day.",
+    "s1_hint": "mit meiner Mutter: telefonieren mit + Dativ — mit always takes Dativ (die Mutter → meiner Mutter).",
     "s2_de": "Wir haben gestern stundenlang telefoniert.",
     "s2_en": "We talked on the phone for hours yesterday.",
+    "s2_hint": "haben gestern stundenlang telefoniert: Perfekt with haben — verbs ending in -ieren form the participle without ge-.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +664,10 @@
     "en_source": "book",
     "s1_de": "Wir übernachten bei Freunden.",
     "s1_en": "We're staying overnight with friends.",
+    "s1_hint": "bei Freunden: bei always takes Dativ — bei for staying at a person's home; Dativ plural adds -n (Freunde → Freunden).",
     "s2_de": "Darf ich am Samstag bei dir übernachten?",
     "s2_en": "May I stay overnight at your place on Saturday?",
+    "s2_hint": "am Samstag: an + Dativ for days and dates (am = an dem). · bei dir: bei always takes Dativ (du → dir) — at a person's home.",
     "sent_source": "claude"
   },
   {
@@ -622,6 +685,7 @@
     "en_source": "book",
     "s1_de": "Ich habe meinen Geldbeutel vergessen.",
     "s1_en": "I forgot my wallet.",
+    "s1_hint": "meinen Geldbeutel: Akkusativ masculine (der Geldbeutel → meinen Geldbeutel).",
     "s2_de": "Vergiss deine Hausaufgaben nicht!",
     "s2_en": "Don't forget your homework!",
     "sent_source": "claude"
@@ -641,8 +705,10 @@
     "en_source": "book",
     "s1_de": "Beeil dich, sonst verpassen wir den Bus!",
     "s1_en": "Hurry up, otherwise we'll miss the bus!",
+    "s1_hint": "den Bus: Akkusativ masculine (der Bus → den Bus).",
     "s2_de": "Ich habe heute Morgen den Zug verpasst.",
     "s2_en": "I missed the train this morning.",
+    "s2_hint": "den Zug: Akkusativ masculine (der Zug → den Zug).",
     "sent_source": "claude"
   },
   {
@@ -660,8 +726,10 @@
     "en_source": "book",
     "s1_de": "Ich habe heute leider verschlafen.",
     "s1_en": "Unfortunately I overslept today.",
+    "s1_hint": "habe heute leider verschlafen: Perfekt with haben — no ge- in the participle because of the prefix ver-.",
     "s2_de": "Wenn mein Wecker kaputt ist, verschlafe ich.",
     "s2_en": "When my alarm clock is broken, I oversleep.",
+    "s2_hint": "Wenn mein Wecker kaputt ist: verb at the end of the wenn clause; the main clause then starts with its verb (verschlafe ich).",
     "sent_source": "claude"
   },
   {
@@ -679,8 +747,10 @@
     "en_source": "book",
     "s1_de": "Wir ziehen nächsten Monat nach Berlin um.",
     "s1_en": "We're moving to Berlin next month.",
+    "s1_hint": "nach Berlin: nach for cities and countries without an article (wohin?). · um: prefix of the separable verb umziehen at the end, not a preposition.",
     "s2_de": "Sie ist letztes Jahr nach München gezogen.",
     "s2_en": "She moved to Munich last year.",
+    "s2_hint": "nach München: nach for cities and countries without an article (wohin?). · ist: Perfekt with sein — ziehen (to move) is a change of place.",
     "sent_source": "claude"
   }
 ]

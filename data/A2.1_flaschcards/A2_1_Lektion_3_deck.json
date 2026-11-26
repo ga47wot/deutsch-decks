@@ -8,14 +8,17 @@
     "de": "der Ausflug",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Ausflüge",
     "en": "short trip",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Wir machen am Sonntag einen Ausflug.",
     "s1_en": "We're going on a trip on Sunday.",
+    "s1_hint": "am Sonntag: an + Dativ for days and dates (am = an dem). · einen Ausflug: Akkusativ masculine (der Ausflug → einen Ausflug).",
     "s2_de": "Der Ausflug in die Berge war wunderschön.",
     "s2_en": "The trip to the mountains was gorgeous.",
+    "s2_hint": "in die Berge: in + Akkusativ — direction (wohin?): a trip into the mountains; die is Akkusativ plural here.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Baum",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Bäume",
     "en": "tree",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Im Garten steht ein alter Baum.",
     "s1_en": "There's an old tree in the garden.",
+    "s1_hint": "Im Garten: in + Dativ (im = in dem) — position (wo?) with stehen. · ein alter Baum: adjective ending -er after ein — masculine Nominativ.",
     "s2_de": "Im Wald gibt es sehr hohe Bäume.",
     "s2_en": "In the forest there are very tall trees.",
+    "s2_hint": "Im Wald: in + Dativ (im = in dem) — position (wo?), inside the forest. · sehr hohe Bäume: es gibt takes Akkusativ; adjective ending -e in the plural without article.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Berg",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Berge",
     "en": "mountain",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Der Berg ist über 2000 Meter hoch.",
     "s1_en": "The mountain is over 2000 metres high.",
+    "s1_hint": "über 2000 Meter: über with a number means more than — here it is not a preposition of place and changes no case.",
     "s2_de": "In den Bergen ist die Luft sehr frisch.",
     "s2_en": "In the mountains the air is very fresh.",
+    "s2_hint": "In den Bergen: in + Dativ plural — position (wo?); Dativ plural adds -n (die Berge → den Bergen).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "die Fahrt",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Fahrten",
     "en": "drive / ride",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Die Fahrt ans Meer dauert drei Stunden.",
     "s1_en": "The drive to the sea takes three hours.",
+    "s1_hint": "ans Meer: an + Akkusativ (ans = an das) — direction (wohin?); an for going to the water's edge.",
     "s2_de": "Gute Fahrt!",
     "s2_en": "Have a good trip!",
+    "s2_hint": "Gute Fahrt: adjective ending -e — feminine noun without article.",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "der Fluss",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Flüsse",
     "en": "river",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Der Rhein ist ein sehr langer Fluss.",
     "s1_en": "The Rhine is a very long river.",
+    "s1_hint": "ein sehr langer Fluss: adjective ending -er after ein — masculine Nominativ (after sein).",
     "s2_de": "Wir machen ein Picknick am Fluss.",
     "s2_en": "We're having a picnic by the river.",
+    "s2_hint": "am Fluss: an + Dativ (am = an dem) — position (wo?); an for being at the water's edge.",
     "sent_source": "claude"
   },
   {
@@ -103,6 +118,7 @@
     "de": "die Landschaft",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Landschaften",
     "en": "scenery",
     "type": "word",
     "topic": "Landschaften",
@@ -122,14 +138,17 @@
     "de": "die Luft",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "air",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Die Luft am Meer ist sehr gut.",
     "s1_en": "The air by the sea is very good.",
+    "s1_hint": "am Meer: an + Dativ (am = an dem) — position (wo?); an for being at the water's edge.",
     "s2_de": "Im Wald ist die Luft frisch.",
     "s2_en": "In the forest the air is fresh.",
+    "s2_hint": "Im Wald: in + Dativ (im = in dem) — position (wo?), inside the forest.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +160,17 @@
     "de": "das Meer",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Meere",
     "en": "ocean / sea",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Wir fahren im Sommer ans Meer.",
     "s1_en": "In summer we go to the sea.",
+    "s1_hint": "im Sommer: in + Dativ for months and seasons (im = in dem). · ans Meer: an + Akkusativ (ans = an das) — movement to a place (wohin?); an for the water's edge.",
     "s2_de": "Das Wasser im Meer ist salzig.",
     "s2_en": "The water in the sea is salty.",
+    "s2_hint": "im Meer: in + Dativ (im = in dem) — position (wo?): in the water itself (am Meer = at the seaside).",
     "sent_source": "claude"
   },
   {
@@ -160,12 +182,14 @@
     "de": "die Natur",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "nature",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Ich bin gern in der Natur.",
     "s1_en": "I like being in nature.",
+    "s1_hint": "in der Natur: in + Dativ — position (wo?), no movement (die Natur → der Natur).",
     "s2_de": "Die Natur ist hier noch ganz sauber.",
     "s2_en": "Nature is still completely clean here.",
     "sent_source": "claude"
@@ -179,14 +203,17 @@
     "de": "das Picknick",
     "article": "das",
     "plural": "-s/-e",
+    "plural_full": "die Picknicks / die Picknicke",
     "en": "picnic",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Wir machen ein Picknick auf der Wiese.",
     "s1_en": "We're having a picnic on the meadow.",
+    "s1_hint": "auf der Wiese: auf + Dativ — position (wo?); auf for an open surface (die Wiese → der Wiese).",
     "s2_de": "Für das Picknick brauchen wir noch Brot.",
     "s2_en": "For the picnic we still need bread.",
+    "s2_hint": "Für das Picknick: für always takes Akkusativ (neuter das stays das).",
     "sent_source": "claude"
   },
   {
@@ -198,14 +225,17 @@
     "de": "die Sache",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Sachen",
     "en": "thing / matter",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Pack deine Sachen für den Ausflug!",
     "s1_en": "Pack your things for the trip!",
+    "s1_hint": "für den Ausflug: für always takes Akkusativ (der Ausflug → den Ausflug).",
     "s2_de": "Das ist eine wichtige Sache.",
     "s2_en": "That's an important matter.",
+    "s2_hint": "eine wichtige Sache: adjective ending -e after eine — feminine Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -217,14 +247,17 @@
     "de": "der See",
     "article": "der",
     "plural": "-n",
+    "plural_full": "die Seen",
     "en": "lake",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Im Sommer schwimmen wir im See.",
     "s1_en": "In summer we swim in the lake.",
+    "s1_hint": "Im Sommer: in + Dativ for months and seasons (im = in dem). · im See: in + Dativ (im = in dem) — position (wo?): in the water.",
     "s2_de": "Der See liegt mitten im Wald.",
     "s2_en": "The lake is in the middle of the forest.",
+    "s2_hint": "mitten im Wald: in + Dativ (im = in dem) — position (wo?) with liegen; mitten in = in the middle of.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +269,17 @@
     "de": "die See",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "sea",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Wir machen Urlaub an der See.",
     "s1_en": "We're going on holiday to the sea.",
+    "s1_hint": "an der See: an + Dativ — position (wo?); an for being at the water's edge (die See → der See).",
     "s2_de": "An der See ist es oft windig.",
     "s2_en": "At the seaside it's often windy.",
+    "s2_hint": "An der See: an + Dativ — position (wo?); an for being at the water's edge (die See → der See).",
     "sent_source": "claude"
   },
   {
@@ -255,14 +291,17 @@
     "de": "der Strand",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Strände",
     "en": "beach",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Wir liegen den ganzen Tag am Strand.",
     "s1_en": "We lie on the beach all day.",
+    "s1_hint": "den ganzen Tag: a length of time without preposition is Akkusativ (der Tag → den ganzen Tag). · am Strand: an + Dativ (am = an dem) — position (wo?) with liegen.",
     "s2_de": "Der Strand ist im August sehr voll.",
     "s2_en": "The beach is very crowded in August.",
+    "s2_hint": "im August: in + Dativ for months and seasons (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -274,14 +313,17 @@
     "de": "das Ufer",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Ufer",
     "en": "riverside / shore",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Wir sitzen am Ufer und essen.",
     "s1_en": "We're sitting on the shore and eating.",
+    "s1_hint": "am Ufer: an + Dativ (am = an dem) — position (wo?) with sitzen; an for being at the water's edge.",
     "s2_de": "Am Ufer stehen viele Bäume.",
     "s2_en": "There are many trees on the riverside.",
+    "s2_hint": "Am Ufer: an + Dativ (am = an dem) — position (wo?) with stehen; an for being at the water's edge.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +335,17 @@
     "de": "der Wald",
     "article": "der",
     "plural": "¨er",
+    "plural_full": "die Wälder",
     "en": "forest",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Im Wald stehen viele Bäume.",
     "s1_en": "There are many trees in the forest.",
+    "s1_hint": "Im Wald: in + Dativ (im = in dem) — position (wo?) with stehen.",
     "s2_de": "Wir gehen am Samstag im Wald spazieren.",
     "s2_en": "We're going for a walk in the forest on Saturday.",
+    "s2_hint": "am Samstag: an + Dativ for days and dates (am = an dem). · im Wald: in + Dativ (im = in dem) — walking around inside the forest is wo?, not wohin.",
     "sent_source": "claude"
   },
   {
@@ -312,6 +357,7 @@
     "de": "die Wanderung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Wanderungen",
     "en": "hike",
     "type": "word",
     "topic": "Landschaften",
@@ -320,6 +366,7 @@
     "s1_en": "The hike takes four hours.",
     "s2_de": "Wir machen morgen eine Wanderung in den Bergen.",
     "s2_en": "We're going on a hike in the mountains tomorrow.",
+    "s2_hint": "in den Bergen: in + Dativ plural — position (wo?): the hike takes place there (die Berge → den Bergen).",
     "sent_source": "claude"
   },
   {
@@ -331,14 +378,17 @@
     "de": "die Wiese",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Wiesen",
     "en": "meadow",
     "type": "word",
     "topic": "Landschaften",
     "en_source": "book",
     "s1_de": "Auf der Wiese gibt es viele Blumen.",
     "s1_en": "There are many flowers on the meadow.",
+    "s1_hint": "Auf der Wiese: auf + Dativ — position (wo?); auf for an open surface (die Wiese → der Wiese).",
     "s2_de": "Die Kinder spielen auf der Wiese.",
     "s2_en": "The children are playing on the meadow.",
+    "s2_hint": "auf der Wiese: auf + Dativ — position (wo?): playing there is not movement to a place.",
     "sent_source": "claude"
   },
   {
@@ -356,6 +406,7 @@
     "en_source": "book",
     "s1_de": "Das klingt nach einem guten Plan.",
     "s1_en": "That sounds like a good plan.",
+    "s1_hint": "nach einem guten Plan: klingen nach + Dativ (to sound like) is a fixed pair — nach always takes Dativ (ein → einem).",
     "s2_de": "Deine Idee klingt sehr interessant.",
     "s2_en": "Your idea sounds very interesting.",
     "sent_source": "claude"
@@ -375,8 +426,10 @@
     "en_source": "book",
     "s1_de": "Wir fahren morgen um acht Uhr los.",
     "s1_en": "We're setting off at eight tomorrow.",
+    "s1_hint": "um acht Uhr: um + Akkusativ for clock times. · los: prefix of the separable verb losfahren — it goes to the end.",
     "s2_de": "Wann seid ihr gestern losgefahren?",
     "s2_en": "When did you set off yesterday?",
+    "s2_hint": "seid ihr gestern losgefahren: Perfekt with sein — losfahren is a verb of movement.",
     "sent_source": "claude"
   },
   {
@@ -394,8 +447,10 @@
     "en_source": "book",
     "s1_de": "Bringst du etwas zu essen mit?",
     "s1_en": "Are you bringing something to eat along?",
+    "s1_hint": "zu essen: zu + infinitive (something to eat) — not the preposition zu. · mit: prefix of the separable verb mitbringen at the end, not a preposition.",
     "s2_de": "Ich habe dir ein Geschenk mitgebracht.",
     "s2_en": "I brought you a gift.",
+    "s2_hint": "dir: Dativ for the person who gets something (du → dir); ein Geschenk is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -413,8 +468,10 @@
     "en_source": "book",
     "s1_de": "Hast du am Wochenende etwas vor?",
     "s1_en": "Do you have plans for the weekend?",
+    "s1_hint": "am Wochenende: an + Dativ (am = an dem) — am for days, dates and the weekend. · vor: prefix of the separable verb vorhaben at the end, not a preposition.",
     "s2_de": "Wir haben morgen etwas vor.",
     "s2_en": "We have plans for tomorrow.",
+    "s2_hint": "haben morgen etwas vor: separable verb vorhaben — vor at the end is the prefix, not a preposition.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +489,10 @@
     "en_source": "book",
     "s1_de": "Ich habe am Sonntag nichts vor.",
     "s1_en": "I have no plans on Sunday.",
+    "s1_hint": "am Sonntag: an + Dativ for days and dates (am = an dem). · vor: prefix of the separable verb vorhaben at the end, not a preposition.",
     "s2_de": "Wenn du nichts vorhast, komm doch mit!",
     "s2_en": "If you have no plans, come along!",
+    "s2_hint": "Wenn du nichts vorhast: verb at the end of the wenn clause — there the separable verb is written as one word (vorhast).",
     "sent_source": "claude"
   },
   {
@@ -451,8 +510,10 @@
     "en_source": "book",
     "s1_de": "Wir wandern gern in den Bergen.",
     "s1_en": "We like hiking in the mountains.",
+    "s1_hint": "in den Bergen: in + Dativ plural — position (wo?): hiking around there, not going to (die Berge → den Bergen).",
     "s2_de": "Gestern sind wir fünf Stunden gewandert.",
     "s2_en": "Yesterday we hiked for five hours.",
+    "s2_hint": "sind wir fünf Stunden gewandert: Perfekt with sein — wandern is a verb of movement.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +550,10 @@
     "en_source": "book",
     "s1_de": "Schwimmen im Fluss ist hier gefährlich.",
     "s1_en": "Swimming in the river is dangerous here.",
+    "s1_hint": "im Fluss: in + Dativ (im = in dem) — position (wo?): in the water.",
     "s2_de": "Der Weg auf den Berg ist ziemlich gefährlich.",
     "s2_en": "The path up the mountain is quite dangerous.",
+    "s2_hint": "auf den Berg: auf + Akkusativ — direction (wohin?): the way up the mountain (der Berg → den Berg).",
     "sent_source": "claude"
   },
   {
@@ -510,6 +573,7 @@
     "s1_en": "The picnic was very cosy.",
     "s2_de": "Wir haben einen gemütlichen Platz am See gefunden.",
     "s2_en": "We found a cosy spot by the lake.",
+    "s2_hint": "einen gemütlichen Platz: Akkusativ masculine — article and adjective both end in -en. · am See: an + Dativ (am = an dem) — position (wo?), at the water's edge.",
     "sent_source": "claude"
   },
   {
@@ -529,6 +593,7 @@
     "s1_en": "It's probably going to rain tomorrow.",
     "s2_de": "Wir fahren wahrscheinlich an den See.",
     "s2_en": "We're probably going to the lake.",
+    "s2_hint": "an den See: an + Akkusativ — movement to a place (wohin?); an for going to the water's edge (der See → den See).",
     "sent_source": "claude"
   },
   {
@@ -546,6 +611,7 @@
     "en_source": "book",
     "s1_de": "Nächstes Jahr kommen wir wieder.",
     "s1_en": "Next year we'll come again.",
+    "s1_hint": "Nächstes Jahr: a time expression without preposition is Akkusativ (das Jahr → nächstes Jahr).",
     "s2_de": "Es regnet schon wieder.",
     "s2_en": "It's raining again.",
     "sent_source": "claude"
@@ -565,8 +631,10 @@
     "en_source": "book",
     "s1_de": "Die Landschaft am Meer ist wunderschön.",
     "s1_en": "The scenery by the sea is gorgeous.",
+    "s1_hint": "am Meer: an + Dativ (am = an dem) — position (wo?); an for being at the water's edge.",
     "s2_de": "Wir hatten einen wunderschönen Tag in der Natur.",
     "s2_en": "We had a gorgeous day in nature.",
+    "s2_hint": "einen wunderschönen Tag: Akkusativ masculine — article and adjective both end in -en. · in der Natur: in + Dativ — position (wo?) (die Natur → der Natur).",
     "sent_source": "claude"
   }
 ]

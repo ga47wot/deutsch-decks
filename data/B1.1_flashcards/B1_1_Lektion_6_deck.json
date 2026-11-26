@@ -8,14 +8,17 @@
     "de": "der Account",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Accounts",
     "en": "account",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Ich habe meinen Account bei dem Streamingdienst gelöscht.",
     "s1_en": "I deleted my account with the streaming service.",
+    "s1_hint": "bei dem Streamingdienst: bei always takes Dativ (der Dienst → dem Dienst) — bei for at a company or provider.",
     "s2_de": "Für den Log-in brauchst du einen eigenen Account.",
     "s2_en": "For the login you need your own account.",
+    "s2_hint": "Für den Log-in: für always takes Akkusativ (der Log-in → den Log-in).",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "das Abonnement",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Abonnements",
     "en": "subscription",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Das Abonnement verlängert sich automatisch, wenn man nicht kündigt.",
     "s1_en": "The subscription renews automatically if you don't cancel.",
+    "s1_hint": "wenn man nicht kündigt: verb at the end of the wenn clause.",
     "s2_de": "Ein Abonnement für alle Dienste wäre mir zu teuer.",
     "s2_en": "A subscription for all services would be too expensive for me.",
+    "s2_hint": "für alle Dienste: für always takes Akkusativ. · zu teuer: zu + adjective means too — it is not the preposition zu here.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "das Abo",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Abos",
     "en": "subscription",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Ich habe drei Abos, obwohl ich kaum fernsehe.",
     "s1_en": "I have three subscriptions although I hardly watch TV.",
+    "s1_hint": "obwohl ich kaum fernsehe: verb at the end of the obwohl clause — the separable verb fernsehen stays in one piece there.",
     "s2_de": "Das Abo kann man jederzeit online kündigen.",
     "s2_en": "You can cancel the subscription online at any time.",
+    "s2_hint": "kann man jederzeit online kündigen: modal verb in position 2, infinitive (kündigen) at the end.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "die App",
     "article": "die",
     "plural": "-s",
+    "plural_full": "die Apps",
     "en": "application (app)",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Über die App kann man sich problemlos einloggen.",
     "s1_en": "Via the app you can log in without any problems.",
+    "s1_hint": "Über die App: über + Akkusativ — here über means via / by means of, and in that meaning it always takes Akkusativ.",
     "s2_de": "Die App wurde gestern aktualisiert.",
     "s2_en": "The app was updated yesterday.",
+    "s2_hint": "wurde gestern aktualisiert: Passiv in the past — wurde + Partizip II at the end.",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "die Ausgabe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Ausgaben",
     "en": "expense / spending",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Meine monatlichen Ausgaben für Streaming sind zu hoch.",
     "s1_en": "My monthly expenses for streaming are too high.",
+    "s1_hint": "für Streaming: für always takes Akkusativ — Ausgaben für = spending on.",
     "s2_de": "Wenn man alle Abos zusammenrechnet, sind die Ausgaben enorm.",
     "s2_en": "If you add up all the subscriptions, the expenses are enormous.",
+    "s2_hint": "Wenn man alle Abos zusammenrechnet: verb at the end of the wenn clause; the main clause then starts with its verb (sind).",
     "sent_source": "claude"
   },
   {
@@ -103,14 +118,17 @@
     "de": "die Daten",
     "article": "die",
     "plural": "Plural",
+    "plural_full": "(plural only)",
     "en": "data / information",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Daten der Kunden müssen geschützt werden.",
     "s1_en": "The customers' data must be protected.",
+    "s1_hint": "der Kunden: Genitiv plural (die Kunden → der Kunden) — shows whose data it is.",
     "s2_de": "Beim Kündigen werden alle Daten gelöscht.",
     "s2_en": "When you cancel, all data is deleted.",
+    "s2_hint": "Beim Kündigen: bei + Dativ (beim = bei dem) — beim + verb used as a noun = when / while doing something.",
     "sent_source": "claude"
   },
   {
@@ -122,12 +140,14 @@
     "de": "der Dienst",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Dienste",
     "en": "service / duty",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Dieser Dienst kostet zehn Euro im Monat.",
     "s1_en": "This service costs ten euros a month.",
+    "s1_hint": "im Monat: in + Dativ (im = in dem) — here it means per month.",
     "s2_de": "Welche Dienste nutzt du regelmäßig?",
     "s2_en": "Which services do you use regularly?",
     "sent_source": "claude"
@@ -141,14 +161,17 @@
     "de": "die Fernbedienung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Fernbedienungen",
     "en": "remote control",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Fernbedienung liegt wie immer unter dem Sofa.",
     "s1_en": "The remote control is under the sofa as always.",
+    "s1_hint": "unter dem Sofa: unter + Dativ — position (wo?), no movement (das Sofa → dem Sofa).",
     "s2_de": "Mit der Fernbedienung kann man die App direkt starten.",
     "s2_en": "With the remote control you can start the app directly.",
+    "s2_hint": "Mit der Fernbedienung: mit always takes Dativ (die Fernbedienung → der Fernbedienung).",
     "sent_source": "claude"
   },
   {
@@ -160,14 +183,17 @@
     "de": "der Fernseher",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Fernseher",
     "en": "TV (television set)",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Unser Fernseher ist mit dem Internet verbunden.",
     "s1_en": "Our TV is connected to the internet.",
+    "s1_hint": "mit dem Internet: mit always takes Dativ (das Internet → dem Internet) — verbunden mit is a fixed pair.",
     "s2_de": "Auf dem neuen Fernseher sehen Serien noch besser aus.",
     "s2_en": "On the new TV series look even better.",
+    "s2_hint": "Auf dem neuen Fernseher: auf + Dativ — position (wo?), no movement. · aus: prefix of the separable verb aussehen at the end — not the preposition aus.",
     "sent_source": "claude"
   },
   {
@@ -179,14 +205,17 @@
     "de": "die Geschwindigkeit",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Geschwindigkeiten",
     "en": "speed",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Geschwindigkeit unseres Internets reicht fürs Streaming aus.",
     "s1_en": "The speed of our internet is enough for streaming.",
+    "s1_hint": "fürs Streaming: für always takes Akkusativ (fürs = für das). · aus: prefix of the separable verb ausreichen at the end — not the preposition aus.",
     "s2_de": "Bei niedriger Geschwindigkeit stört die Werbung doppelt.",
     "s2_en": "At low speed the advertising is doubly annoying.",
+    "s2_hint": "Bei niedriger Geschwindigkeit: bei always takes Dativ — no article, so the ending -er on niedriger shows Dativ feminine; bei = when there is.",
     "sent_source": "claude"
   },
   {
@@ -198,14 +227,17 @@
     "de": "die Kundendaten",
     "article": "die",
     "plural": "Plural",
+    "plural_full": "(plural only)",
     "en": "customer data",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Firma darf die Kundendaten nicht weitergeben.",
     "s1_en": "The company is not allowed to pass on customer data.",
+    "s1_hint": "darf die Kundendaten nicht weitergeben: modal verb in position 2, infinitive (weitergeben) at the end.",
     "s2_de": "Nach der Kündigung werden die Kundendaten gelöscht.",
     "s2_en": "After cancellation the customer data is deleted.",
+    "s2_hint": "Nach der Kündigung: nach always takes Dativ (die Kündigung → der Kündigung) — nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -217,14 +249,17 @@
     "de": "der Kundenservice",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "customer service",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Kundenservice hat sich sofort bei mir gemeldet.",
     "s1_en": "Customer service contacted me immediately.",
+    "s1_hint": "bei mir: sich melden bei + Dativ is a fixed pair (ich → mir).",
     "s2_de": "Beim Kundenservice musste ich lange warten.",
     "s2_en": "At customer service I had to wait a long time.",
+    "s2_hint": "Beim Kundenservice: bei + Dativ (beim = bei dem) — bei for being at a company or office.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +271,17 @@
     "de": "der Kundendienst",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Kundendienste",
     "en": "customer service",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Kundendienst konnte mein Problem problemlos lösen.",
     "s1_en": "Customer service was able to solve my problem without difficulty.",
+    "s1_hint": "konnte mein Problem problemlos lösen: modal verb (Präteritum of können) in position 2, infinitive at the end.",
     "s2_de": "Wenden Sie sich bei Fragen an den Kundendienst.",
     "s2_en": "If you have questions, contact customer service.",
+    "s2_hint": "bei Fragen: bei always takes Dativ — here bei = in case of. · an den Kundendienst: sich wenden an + Akkusativ is a fixed pair (der → den).",
     "sent_source": "claude"
   },
   {
@@ -255,14 +293,17 @@
     "de": "die Kündigung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Kündigungen",
     "en": "cancellation / dismissal",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Kündigung muss einen Monat vorher erfolgen.",
     "s1_en": "The cancellation must be made one month in advance.",
+    "s1_hint": "einen Monat vorher: Akkusativ for an amount of time without a preposition (der Monat → einen Monat).",
     "s2_de": "Nach der Kündigung kann man den Dienst noch bis Monatsende nutzen.",
     "s2_en": "After cancellation you can still use the service until the end of the month.",
+    "s2_hint": "Nach der Kündigung: nach always takes Dativ — nach = after (time). · bis Monatsende: bis + Akkusativ = until; used without an article here.",
     "sent_source": "claude"
   },
   {
@@ -274,6 +315,7 @@
     "de": "der/das Log-in",
     "article": "der/das",
     "plural": "-s",
+    "plural_full": "die Log-ins",
     "en": "login",
     "type": "word",
     "topic": "Nomen",
@@ -282,6 +324,7 @@
     "s1_en": "The login didn't work this morning.",
     "s2_de": "Für den Log-in braucht man E-Mail und Passwort.",
     "s2_en": "For the login you need email and password.",
+    "s2_hint": "Für den Log-in: für always takes Akkusativ (der Log-in → den Log-in).",
     "sent_source": "claude"
   },
   {
@@ -293,14 +336,17 @@
     "de": "die Möglichkeit",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Möglichkeiten",
     "en": "possibility / option",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Es gibt die Möglichkeit, das Abo zu pausieren.",
     "s1_en": "There's the option of pausing the subscription.",
+    "s1_hint": "das Abo zu pausieren: Infinitiv mit zu after die Möglichkeit — this zu is not the preposition zu.",
     "s2_de": "Welche Möglichkeiten habe ich, wenn ich kündigen will?",
     "s2_en": "What options do I have if I want to cancel?",
+    "s2_hint": "wenn ich kündigen will: verb at the end of the wenn clause — the modal (will) comes last, after the infinitive.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +358,17 @@
     "de": "die Serie",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Serien",
     "en": "TV series / show",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Wir schauen gerade eine spannende Serie.",
     "s1_en": "We're currently watching an exciting series.",
+    "s1_hint": "eine spannende Serie: Akkusativ feminine — adjective ending -e after eine.",
     "s2_de": "Die Serie, die du empfohlen hast, hat mir gut gefallen.",
     "s2_en": "I really liked the series you recommended.",
+    "s2_hint": "hat mir gut gefallen: gefallen takes Dativ (ich → mir) — the thing you like is the subject.",
     "sent_source": "claude"
   },
   {
@@ -331,14 +380,17 @@
     "de": "der Schutz",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "protection",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Schutz der Kundendaten ist gesetzlich geregelt.",
     "s1_en": "The protection of customer data is regulated by law.",
+    "s1_hint": "der Kundendaten: Genitiv plural (die Kundendaten → der Kundendaten) — protection of the customer data.",
     "s2_de": "Zum Schutz des Accounts sollte man ein sicheres Passwort wählen.",
     "s2_en": "To protect the account you should choose a secure password.",
+    "s2_hint": "Zum Schutz: zu + Dativ (zum = zu dem) — zu here gives the purpose (for the protection). · des Accounts: Genitiv masculine (der Account → des Accounts).",
     "sent_source": "claude"
   },
   {
@@ -350,14 +402,17 @@
     "de": "der Service",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Services",
     "en": "service",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Service dieses Anbieters ist ausgezeichnet.",
     "s1_en": "This provider's service is excellent.",
+    "s1_hint": "dieses Anbieters: Genitiv masculine (dieser Anbieter → dieses Anbieters) — the service of this provider.",
     "s2_de": "Für den Preis erwarte ich einen besseren Service.",
     "s2_en": "For the price I expect better service.",
+    "s2_hint": "Für den Preis: für always takes Akkusativ (der Preis → den Preis).",
     "sent_source": "claude"
   },
   {
@@ -369,14 +424,17 @@
     "de": "das Streaming",
     "article": "das",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "streaming",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Streaming hat das klassische Fernsehen fast ersetzt.",
     "s1_en": "Streaming has almost replaced classic television.",
+    "s1_hint": "ersetzt: Partizip II without ge- — er- is an inseparable prefix (ersetzen → hat ersetzt).",
     "s2_de": "Fürs Streaming braucht man eine stabile Verbindung.",
     "s2_en": "For streaming you need a stable connection.",
+    "s2_hint": "Fürs Streaming: für always takes Akkusativ (fürs = für das).",
     "sent_source": "claude"
   },
   {
@@ -388,14 +446,17 @@
     "de": "der Streamingdienst",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Streamingdienste",
     "en": "streaming service",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Welcher Streamingdienst lohnt sich deiner Meinung nach?",
     "s1_en": "Which streaming service is worth it in your opinion?",
+    "s1_hint": "deiner Meinung nach: fixed expression — here nach stands after the noun and takes Dativ (die Meinung → deiner Meinung).",
     "s2_de": "Ich habe meinen Streamingdienst gewechselt, weil die Preise erhöht wurden.",
     "s2_en": "I changed my streaming service because the prices were increased.",
+    "s2_hint": "weil die Preise erhöht wurden: verb at the end of the weil clause — Passiv in the past (erhöht wurden).",
     "sent_source": "claude"
   },
   {
@@ -407,14 +468,17 @@
     "de": "die Werbung",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "advertising",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Im günstigen Abo wird Werbung gezeigt.",
     "s1_en": "In the cheap subscription advertising is shown.",
+    "s1_hint": "Im günstigen Abo: in + Dativ (im = in dem) — position (wo?), no movement. · wird Werbung gezeigt: Passiv — wird + Partizip II at the end.",
     "s2_de": "Die ständige Werbung stört mich beim Schauen.",
     "s2_en": "The constant advertising bothers me while watching.",
+    "s2_hint": "beim Schauen: bei + Dativ (beim = bei dem) — beim + verb used as a noun = when / while doing something.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +496,10 @@
     "en_source": "book",
     "s1_de": "Ich habe den Dienst nur für einen Monat abonniert.",
     "s1_en": "I subscribed to the service for just one month.",
+    "s1_hint": "für einen Monat: für always takes Akkusativ (der Monat → einen Monat) — für + a length of time.",
     "s2_de": "Welche Kanäle hast du abonniert?",
     "s2_en": "Which channels have you subscribed to?",
+    "s2_hint": "abonniert: Partizip II without ge- — verbs ending in -ieren (abonnieren → hat abonniert).",
     "sent_source": "claude"
   },
   {
@@ -451,8 +517,10 @@
     "en_source": "book",
     "s1_de": "Wir haben uns einen neuen Fernseher angeschafft.",
     "s1_en": "We got ourselves a new TV.",
+    "s1_hint": "uns einen neuen Fernseher: sich etwas anschaffen — the reflexive pronoun is Dativ (uns), the thing is Akkusativ (einen neuen Fernseher).",
     "s2_de": "Er überlegt, sich eine Powerbank anzuschaffen.",
     "s2_en": "He's considering getting himself a power bank.",
+    "s2_hint": "anzuschaffen: Infinitiv mit zu — with a separable verb, zu goes between prefix and verb (an-zu-schaffen).",
     "sent_source": "claude"
   },
   {
@@ -470,8 +538,10 @@
     "en_source": "book",
     "s1_de": "Ich gebe monatlich zu viel Geld für Abos aus.",
     "s1_en": "I spend too much money on subscriptions every month.",
+    "s1_hint": "für Abos: Geld ausgeben für + Akkusativ is a fixed pair. · aus: prefix of the separable verb ausgeben at the end — not the preposition aus.",
     "s2_de": "Für Serien würde ich nicht so viel Geld ausgeben.",
     "s2_en": "I wouldn't spend that much money on series.",
+    "s2_hint": "Für Serien: Geld ausgeben für + Akkusativ is a fixed pair. · würde ich nicht so viel Geld ausgeben: Konjunktiv II — würde + infinitive at the end.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +559,10 @@
     "en_source": "book",
     "s1_de": "Ein Streamingdienst reicht mir völlig aus.",
     "s1_en": "One streaming service is completely enough for me.",
+    "s1_hint": "reicht mir völlig aus: separable verb ausreichen — prefix aus at the end; the person is in Dativ (ich → mir).",
     "s2_de": "Die Internetgeschwindigkeit reicht für zwei Geräte aus.",
     "s2_en": "The internet speed is enough for two devices.",
+    "s2_hint": "für zwei Geräte: für always takes Akkusativ. · aus: prefix of the separable verb ausreichen at the end — not the preposition aus.",
     "sent_source": "claude"
   },
   {
@@ -508,8 +580,10 @@
     "en_source": "book",
     "s1_de": "Werbung beeinflusst unsere Entscheidungen mehr, als wir denken.",
     "s1_en": "Advertising influences our decisions more than we think.",
+    "s1_hint": "mehr, als wir denken: comparative + als — and the verb goes to the end of the als clause.",
     "s2_de": "Die Preiserhöhung hat meine Kündigung stark beeinflusst.",
     "s2_en": "The price increase strongly influenced my cancellation.",
+    "s2_hint": "beeinflusst: Partizip II without ge- — be- is an inseparable prefix (beeinflussen → hat beeinflusst).",
     "sent_source": "claude"
   },
   {
@@ -527,8 +601,10 @@
     "en_source": "book",
     "s1_de": "Ich kann mich seit gestern nicht mehr einloggen.",
     "s1_en": "I haven't been able to log in since yesterday.",
+    "s1_hint": "seit gestern: seit — started in the past and still going on, so German uses the present tense (kann).",
     "s2_de": "Loggen Sie sich mit Ihren Kundendaten ein.",
     "s2_en": "Log in with your customer data.",
+    "s2_hint": "mit Ihren Kundendaten: mit always takes Dativ — Dativ plural (Ihre → Ihren). · ein: prefix of the separable verb sich einloggen at the end.",
     "sent_source": "claude"
   },
   {
@@ -546,8 +622,10 @@
     "en_source": "book",
     "s1_de": "Vergiss nicht, dich nach dem Schauen auszuloggen.",
     "s1_en": "Don't forget to log out after watching.",
+    "s1_hint": "nach dem Schauen: nach always takes Dativ — nach = after (time). · auszuloggen: Infinitiv mit zu — zu goes between prefix and verb (aus-zu-loggen).",
     "s2_de": "Auf fremden Geräten sollte man sich immer ausloggen.",
     "s2_en": "On other people's devices you should always log out.",
+    "s2_hint": "Auf fremden Geräten: auf + Dativ — position (wo?), no movement; the -n on Geräten shows Dativ plural.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +643,10 @@
     "en_source": "book",
     "s1_de": "Man kann die Sprache in der App einstellen.",
     "s1_en": "You can set the language in the app.",
+    "s1_hint": "in der App: in + Dativ — position (wo?), inside the app, no movement (die App → der App).",
     "s2_de": "Ich habe die Untertitel auf Deutsch eingestellt.",
     "s2_en": "I set the subtitles to German.",
+    "s2_hint": "auf Deutsch: fixed expression — auf + language, without an article.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +664,10 @@
     "en_source": "book",
     "s1_de": "Der Anbieter hat die Preise schon wieder erhöht.",
     "s1_en": "The provider has increased the prices yet again.",
+    "s1_hint": "erhöht: Partizip II without ge- — er- is an inseparable prefix (erhöhen → hat erhöht).",
     "s2_de": "Wenn die Gebühr erhöht wird, kündige ich.",
     "s2_en": "If the fee is increased, I'll cancel.",
+    "s2_hint": "Wenn die Gebühr erhöht wird: verb at the end of the wenn clause (Passiv: erhöht wird); the main clause then starts with its verb (kündige).",
     "sent_source": "claude"
   },
   {
@@ -603,8 +685,10 @@
     "en_source": "book",
     "s1_de": "Für diesen Preis erwarte ich Filme ohne Werbung.",
     "s1_en": "For this price I expect films without advertising.",
+    "s1_hint": "Für diesen Preis: für always takes Akkusativ (dieser Preis → diesen Preis). · ohne Werbung: ohne always takes Akkusativ.",
     "s2_de": "Ich hatte nicht erwartet, dass die Kündigung so einfach ist.",
     "s2_en": "I hadn't expected the cancellation to be so easy.",
+    "s2_hint": "dass die Kündigung so einfach ist: verb at the end of the dass clause.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +706,10 @@
     "en_source": "book",
     "s1_de": "Ich hole mir das Abo im Angebot.",
     "s1_en": "I'm getting the subscription while it's on offer.",
+    "s1_hint": "im Angebot: in + Dativ (im = in dem) — fixed expression for on special offer. · mir: sich etwas holen — the reflexive pronoun is Dativ (ich → mir).",
     "s2_de": "Hol dir die App, dann geht der Log-in schneller.",
     "s2_en": "Get the app, then the login is faster.",
+    "s2_hint": "Hol dir die App: Imperativ of sich etwas holen — dir is Dativ, die App is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +727,10 @@
     "en_source": "book",
     "s1_de": "Klicken Sie auf den Link in der E-Mail.",
     "s1_en": "Click on the link in the email.",
+    "s1_hint": "auf den Link: klicken auf + Akkusativ is a fixed pair (der Link → den Link). · in der E-Mail: in + Dativ — position (wo?), where the link is.",
     "s2_de": "Ich habe aus Versehen auf die Werbung geklickt.",
     "s2_en": "I accidentally clicked on the advertisement.",
+    "s2_hint": "aus Versehen: fixed expression (by mistake) — aus without an article. · auf die Werbung: klicken auf + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -662,6 +750,7 @@
     "s1_en": "I cancelled my subscription yesterday.",
     "s2_de": "Man kann den Vertrag jederzeit online kündigen.",
     "s2_en": "You can cancel the contract online at any time.",
+    "s2_hint": "den Vertrag: Akkusativ masculine (der Vertrag → den Vertrag) — direct object of kündigen.",
     "sent_source": "claude"
   },
   {
@@ -681,6 +770,7 @@
     "s1_en": "Customer service solved the problem quickly.",
     "s2_de": "Das Log-in-Problem lässt sich leicht lösen.",
     "s2_en": "The login problem can be solved easily.",
+    "s2_hint": "lässt sich leicht lösen: sich lassen + infinitive = can be done — an alternative to the Passiv.",
     "sent_source": "claude"
   },
   {
@@ -698,8 +788,10 @@
     "en_source": "book",
     "s1_de": "Melden Sie sich bei unserem Kundenservice.",
     "s1_en": "Contact our customer service.",
+    "s1_hint": "bei unserem Kundenservice: sich melden bei + Dativ is a fixed pair (unser → unserem).",
     "s2_de": "Ich habe mich beim Anbieter gemeldet, aber niemand antwortet.",
     "s2_en": "I contacted the provider, but nobody answers.",
+    "s2_hint": "beim Anbieter: sich melden bei + Dativ is a fixed pair (beim = bei dem).",
     "sent_source": "claude"
   },
   {
@@ -717,8 +809,10 @@
     "en_source": "book",
     "s1_de": "Ich denke darüber nach, alle Abos zu kündigen.",
     "s1_en": "I'm thinking about cancelling all subscriptions.",
+    "s1_hint": "darüber: nachdenken über + Akkusativ is a fixed pair — darüber (da + über) points ahead to the zu clause. · nach: separable prefix of nachdenken, not the preposition.",
     "s2_de": "Hast du über mein Angebot nachgedacht?",
     "s2_en": "Have you thought about my offer?",
+    "s2_hint": "über mein Angebot: nachdenken über + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +830,10 @@
     "en_source": "book",
     "s1_de": "Wir wollen unsere Ausgaben für Streaming reduzieren.",
     "s1_en": "We want to reduce our streaming expenses.",
+    "s1_hint": "für Streaming: für always takes Akkusativ — Ausgaben für = spending on.",
     "s2_de": "Der Preis wurde um zwanzig Prozent reduziert.",
     "s2_en": "The price was reduced by twenty percent.",
+    "s2_hint": "um zwanzig Prozent: um + Akkusativ — um gives the amount of a change (reduced by 20 percent). · wurde: Passiv in the past — wurde + Partizip II at the end.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +851,10 @@
     "en_source": "book",
     "s1_de": "Am Wochenende schauen wir meistens eine Serie.",
     "s1_en": "At the weekend we usually watch a series.",
+    "s1_hint": "Am Wochenende: an + Dativ (am = an dem) — am for days and the weekend.",
     "s2_de": "Was schaust du gerade auf Netflix?",
     "s2_en": "What are you currently watching on Netflix?",
+    "s2_hint": "auf Netflix: auf for platforms, channels and websites — the name has no article.",
     "sent_source": "claude"
   },
   {
@@ -774,8 +872,10 @@
     "en_source": "book",
     "s1_de": "Ich überlege, ob sich das Abo noch lohnt.",
     "s1_en": "I'm considering whether the subscription is still worth it.",
+    "s1_hint": "ob sich das Abo noch lohnt: verb at the end of the ob clause (indirect yes/no question).",
     "s2_de": "Überleg dir gut, welchen Dienst du wählst.",
     "s2_en": "Think carefully about which service you choose.",
+    "s2_hint": "welchen Dienst du wählst: indirect question — verb at the end; welchen Dienst is Akkusativ masculine.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +893,10 @@
     "en_source": "book",
     "s1_de": "Wir können die Serie morgen weiterschauen.",
     "s1_en": "We can continue watching the series tomorrow.",
+    "s1_hint": "können die Serie morgen weiterschauen: modal verb in position 2, infinitive at the end.",
     "s2_de": "Nach der Pause haben wir einfach weitergeschaut.",
     "s2_en": "After the break we simply continued watching.",
+    "s2_hint": "Nach der Pause: nach always takes Dativ (die Pause → der Pause) — nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -812,8 +914,10 @@
     "en_source": "book",
     "s1_de": "Die viele Werbung stört mich beim Schauen sehr.",
     "s1_en": "All the advertising really bothers me while watching.",
+    "s1_hint": "beim Schauen: bei + Dativ (beim = bei dem) — beim + verb used as a noun = when / while doing something.",
     "s2_de": "Stört es dich, wenn ich die Lautstärke erhöhe?",
     "s2_en": "Does it bother you if I increase the volume?",
+    "s2_hint": "wenn ich die Lautstärke erhöhe: verb at the end of the wenn clause.",
     "sent_source": "claude"
   },
   {
@@ -831,8 +935,10 @@
     "en_source": "book",
     "s1_de": "Der Log-in hat beim zweiten Versuch geklappt.",
     "s1_en": "The login worked on the second try.",
+    "s1_hint": "beim zweiten Versuch: bei + Dativ (beim = bei dem) — bei = on the occasion of (at the second attempt).",
     "s2_de": "Hat es mit der Kündigung geklappt?",
     "s2_en": "Did the cancellation work out?",
+    "s2_hint": "mit der Kündigung: mit always takes Dativ (die Kündigung → der Kündigung) — es klappt mit = it works out with.",
     "sent_source": "claude"
   },
   {
@@ -850,6 +956,7 @@
     "en_source": "book",
     "s1_de": "Es ist ärgerlich, dass die Preise ständig erhöht werden.",
     "s1_en": "It's annoying that the prices are constantly increased.",
+    "s1_hint": "dass die Preise ständig erhöht werden: verb at the end of the dass clause — Passiv (erhöht werden).",
     "s2_de": "Die vielen Unterbrechungen sind wirklich ärgerlich.",
     "s2_en": "The many interruptions are really annoying.",
     "sent_source": "claude"
@@ -869,8 +976,10 @@
     "en_source": "book",
     "s1_de": "Das Abo ist günstig, allerdings mit viel Werbung.",
     "s1_en": "The subscription is cheap, however with a lot of advertising.",
+    "s1_hint": "mit viel Werbung: mit always takes Dativ (no article here, so you cannot see the case).",
     "s2_de": "Ich wollte kündigen, allerdings habe ich die Frist verpasst.",
     "s2_en": "I wanted to cancel; however, I missed the deadline.",
+    "s2_hint": "allerdings habe ich: allerdings is in position 1, so the verb comes before the subject (habe ich).",
     "sent_source": "claude"
   },
   {
@@ -888,8 +997,10 @@
     "en_source": "book",
     "s1_de": "Ich bin vom Kundenservice ziemlich enttäuscht.",
     "s1_en": "I'm quite disappointed by customer service.",
+    "s1_hint": "vom Kundenservice: enttäuscht von + Dativ is a fixed pair (vom = von dem).",
     "s2_de": "Von der neuen Staffel war sie sehr enttäuscht.",
     "s2_en": "She was very disappointed by the new season.",
+    "s2_hint": "Von der neuen Staffel: enttäuscht von + Dativ is a fixed pair (die Staffel → der Staffel).",
     "sent_source": "claude"
   },
   {
@@ -907,8 +1018,10 @@
     "en_source": "book",
     "s1_de": "Für Filme in 4K muss man extra bezahlen.",
     "s1_en": "For films in 4K you have to pay extra.",
+    "s1_hint": "Für Filme: für always takes Akkusativ — bezahlen für = to pay for.",
     "s2_de": "Ich habe mir extra einen größeren Fernseher gekauft.",
     "s2_en": "I especially bought myself a bigger TV.",
+    "s2_hint": "einen größeren Fernseher: Akkusativ masculine with a comparative (groß → größer, plus the ending -en).",
     "sent_source": "claude"
   },
   {
@@ -928,6 +1041,7 @@
     "s1_en": "The subscription can be cancelled anytime.",
     "s2_de": "Sie können sich jederzeit bei uns melden.",
     "s2_en": "You can contact us anytime.",
+    "s2_hint": "bei uns: sich melden bei + Dativ is a fixed pair (wir → uns).",
     "sent_source": "claude"
   },
   {
@@ -945,8 +1059,10 @@
     "en_source": "book",
     "s1_de": "Persönliche Daten sollte man nicht weitergeben.",
     "s1_en": "You shouldn't pass on personal data.",
+    "s1_hint": "sollte man nicht weitergeben: modal verb in position 2, infinitive at the end — the object stands first, so man follows the verb.",
     "s2_de": "Ich finde persönlich, dass ein Abo ausreicht.",
     "s2_en": "Personally I think one subscription is enough.",
+    "s2_hint": "dass ein Abo ausreicht: verb at the end of the dass clause — the separable verb stays in one piece (ausreicht).",
     "sent_source": "claude"
   },
   {
@@ -964,8 +1080,10 @@
     "en_source": "book",
     "s1_de": "Plötzlich hat der Log-in nicht mehr funktioniert.",
     "s1_en": "Suddenly the login stopped working.",
+    "s1_hint": "Plötzlich hat der Log-in: verb in position 2 — the adverb is first, so the subject comes after the verb.",
     "s2_de": "Der Preis wurde plötzlich um drei Euro erhöht.",
     "s2_en": "The price was suddenly increased by three euros.",
+    "s2_hint": "um drei Euro: um + Akkusativ — um gives the amount of a change (raised by three euros).",
     "sent_source": "claude"
   },
   {
@@ -985,6 +1103,7 @@
     "s1_en": "The cancellation worked without any problems.",
     "s2_de": "Man kann den Dienst problemlos auf mehreren Geräten nutzen.",
     "s2_en": "You can use the service on several devices without any problems.",
+    "s2_hint": "auf mehreren Geräten: auf + Dativ — position (wo?), no movement; Dativ plural (mehreren Geräten).",
     "sent_source": "claude"
   },
   {
@@ -1004,6 +1123,7 @@
     "s1_en": "Customer service answered immediately.",
     "s2_de": "Nach der Zahlung kann man sofort streamen.",
     "s2_en": "After payment you can stream right away.",
+    "s2_hint": "Nach der Zahlung: nach always takes Dativ (die Zahlung → der Zahlung) — nach = after (time).",
     "sent_source": "claude"
   },
   {
@@ -1021,8 +1141,10 @@
     "en_source": "book",
     "s1_de": "Zunächst war ich skeptisch, jetzt bin ich zufrieden.",
     "s1_en": "At first I was sceptical, now I'm satisfied.",
+    "s1_hint": "Zunächst war ich: verb in position 2 — the adverb is first, so the subject comes after the verb (also jetzt bin ich).",
     "s2_de": "Zunächst sollte man die kostenlosen Angebote testen.",
     "s2_en": "Initially you should test the free offers.",
+    "s2_hint": "sollte man die kostenlosen Angebote testen: modal verb (sollte = should) in position 2, infinitive at the end.",
     "sent_source": "claude"
   }
 ]

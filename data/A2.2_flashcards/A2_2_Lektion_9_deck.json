@@ -8,14 +8,17 @@
     "de": "der Alltag",
     "article": "der",
     "plural": "-e",
+    "plural_full": "(no plural)",
     "en": "everyday life",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Mein Alltag beginnt um sechs Uhr.",
     "s1_en": "My everyday life begins at six o'clock.",
+    "s1_hint": "um sechs Uhr: um + Akkusativ for clock times.",
     "s2_de": "Im Alltag spreche ich fast nur Deutsch.",
     "s2_en": "In everyday life I speak almost only German.",
+    "s2_hint": "Im Alltag: in + Dativ (im = in dem) — im Alltag = in everyday life.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Anfang",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Anfänge",
     "en": "beginning",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Am Anfang war der Kurs sehr schwer.",
     "s1_en": "At the beginning the course was very hard.",
+    "s1_hint": "Am Anfang: an + Dativ (am = an dem) — fixed time expression for at the beginning.",
     "s2_de": "Der Anfang vom Film hat mir gut gefallen.",
     "s2_en": "I liked the beginning of the film.",
+    "s2_hint": "vom Film: von + Dativ (vom = von dem) — von instead of the Genitiv (the beginning of the film). · mir: gefallen takes Dativ (ich → mir).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Anfänger",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Anfänger",
     "en": "beginner",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Dieser Kurs ist nur für Anfänger.",
     "s1_en": "This course is only for beginners.",
+    "s1_hint": "für Anfänger: für always takes Akkusativ (plural without an article, so no ending shows).",
     "s2_de": "Als Anfänger macht man viele Fehler.",
     "s2_en": "As a beginner you make a lot of mistakes.",
+    "s2_hint": "Als Anfänger: als + noun without an article = in the role of (as a beginner); it has the same case as the subject (Nominativ).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "die Anmeldung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Anmeldungen",
     "en": "registration",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Die Anmeldung ist bis Freitag möglich.",
     "s1_en": "Registration is possible until Friday.",
+    "s1_hint": "bis Freitag: bis always takes Akkusativ — until a point in time; no article with days after bis.",
     "s2_de": "Für die Anmeldung brauchen Sie ein Formular.",
     "s2_en": "For the registration you need a form.",
+    "s2_hint": "Für die Anmeldung: für always takes Akkusativ (feminine die stays die).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "der Arbeitgeber",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Arbeitgeber",
     "en": "employer",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Mein Arbeitgeber ist eine kleine Firma.",
     "s1_en": "My employer is a small company.",
+    "s1_hint": "eine kleine Firma: after sein the noun stays in the Nominativ; adjective ending -e after eine (feminine).",
     "s2_de": "Ich habe einen neuen Arbeitgeber gefunden.",
     "s2_en": "I've found a new employer.",
+    "s2_hint": "einen neuen Arbeitgeber: Akkusativ masculine (der Arbeitgeber → einen Arbeitgeber); the adjective takes -en.",
     "sent_source": "claude"
   },
   {
@@ -103,6 +118,7 @@
     "de": "die Beratung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Beratungen",
     "en": "consultation",
     "type": "word",
     "topic": "Büro und Alltag",
@@ -111,6 +127,7 @@
     "s1_en": "The consultation is free of charge.",
     "s2_de": "Ich habe morgen eine Beratung bei der Bank.",
     "s2_en": "I have a consultation at the bank tomorrow.",
+    "s2_hint": "bei der Bank: bei always takes Dativ (die Bank → der Bank) — bei for at a company or institution.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +139,17 @@
     "de": "die Datei",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Dateien",
     "en": "(computer) file",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Ich kann die Datei nicht öffnen.",
     "s1_en": "I can't open the file.",
+    "s1_hint": "öffnen: with the modal verb kann the infinitive goes to the end.",
     "s2_de": "Bitte speichern Sie die Datei auf dem Computer.",
     "s2_en": "Please save the file on the computer.",
+    "s2_hint": "auf dem Computer: speichern auf + Dativ — position (wo?): where the file is kept (der Computer → dem Computer).",
     "sent_source": "claude"
   },
   {
@@ -141,14 +161,17 @@
     "de": "der Feierabend",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Feierabende",
     "en": "end of the work day",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Nach dem Feierabend gehe ich ins Fitnessstudio.",
     "s1_en": "After work I go to the gym.",
+    "s1_hint": "Nach dem Feierabend: nach always takes Dativ (der Feierabend → dem Feierabend) — here nach means after. · ins Fitnessstudio: in + Akkusativ — movement to a place (wohin?); ins = in das.",
     "s2_de": "Mein Feierabend beginnt heute schon um drei.",
     "s2_en": "My work day ends at three today.",
+    "s2_hint": "um drei: um + Akkusativ for clock times.",
     "sent_source": "claude"
   },
   {
@@ -166,8 +189,10 @@
     "en_source": "book",
     "s1_de": "Ich mache heute früher Feierabend.",
     "s1_en": "I'm finishing work earlier today.",
+    "s1_hint": "früher: comparative of früh (earlier).",
     "s2_de": "Wollen wir langsam Feierabend machen?",
     "s2_en": "Shall we slowly finish work?",
+    "s2_hint": "machen: with the modal verb wollen the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -179,14 +204,17 @@
     "de": "das Formular",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Formulare",
     "en": "form",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Bitte füllen Sie das Formular aus.",
     "s1_en": "Please fill out the form.",
+    "s1_hint": "aus: prefix of the separable verb ausfüllen here, not the preposition aus — it goes to the end.",
     "s2_de": "Das Formular liegt schon auf Ihrem Schreibtisch.",
     "s2_en": "The form is already on your desk.",
+    "s2_hint": "auf Ihrem Schreibtisch: auf + Dativ — position (wo?) with liegen; auf for a horizontal surface (Ihr → Ihrem).",
     "sent_source": "claude"
   },
   {
@@ -198,14 +226,17 @@
     "de": "das Gehalt",
     "article": "das",
     "plural": "¨er",
+    "plural_full": "die Gehälter",
     "en": "salary",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Mein Gehalt kommt immer am Ersten.",
     "s1_en": "My salary always comes on the first.",
+    "s1_hint": "am Ersten: an + Dativ for days and dates (am = an dem) — der Erste = the first of the month.",
     "s2_de": "Das Gehalt ist für diese Arbeit zu niedrig.",
     "s2_en": "The salary is too low for this work.",
+    "s2_hint": "für diese Arbeit: für always takes Akkusativ (feminine diese stays diese). · zu niedrig: zu + adjective means too — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -217,14 +248,17 @@
     "de": "die Gehaltserhöhung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gehaltserhöhungen",
     "en": "pay raise",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Ich möchte meinen Chef nach einer Gehaltserhöhung fragen.",
     "s1_en": "I'd like to ask my boss for a pay rise.",
+    "s1_hint": "nach einer Gehaltserhöhung: fragen nach + Dativ is a fixed pair (to ask for); eine → einer. · meinen Chef: fragen takes Akkusativ for the person (der Chef → meinen Chef).",
     "s2_de": "Sie hat letzten Monat eine Gehaltserhöhung bekommen.",
     "s2_en": "She got a pay rise last month.",
+    "s2_hint": "letzten Monat: a time expression without a preposition is Akkusativ (der Monat → letzten Monat).",
     "sent_source": "claude"
   },
   {
@@ -236,14 +270,17 @@
     "de": "der Kunde",
     "article": "der",
     "plural": "-n",
+    "plural_full": "die Kunden",
     "en": "customer",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Der Kunde hat gestern angerufen.",
     "s1_en": "The customer called yesterday.",
+    "s1_hint": "angerufen: participle of the separable verb anrufen — ge goes between prefix and verb (an-ge-rufen).",
     "s2_de": "Wir beraten unsere Kunden telefonisch.",
     "s2_en": "We advise our customers by phone.",
+    "s2_hint": "unsere Kunden: beraten takes a direct Akkusativ object (here plural).",
     "sent_source": "claude"
   },
   {
@@ -255,12 +292,14 @@
     "de": "die Kursgebühr",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Kursgebühren",
     "en": "course fee / tuition",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Die Kursgebühr muss man vorher überweisen.",
     "s1_en": "You have to transfer the course fee beforehand.",
+    "s1_hint": "Die Kursgebühr: the Akkusativ object is in position 1; the modal muss stays second and the infinitive überweisen goes to the end.",
     "s2_de": "Wie hoch ist die Kursgebühr?",
     "s2_en": "How high is the course fee?",
     "sent_source": "claude"
@@ -274,12 +313,14 @@
     "de": "die Gebühr",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gebühren",
     "en": "fee",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Für die Anmeldung gibt es keine Gebühr.",
     "s1_en": "There's no fee for the registration.",
+    "s1_hint": "Für die Anmeldung: für always takes Akkusativ (feminine die stays die).",
     "s2_de": "Die Gebühr ist leider ziemlich hoch.",
     "s2_en": "Unfortunately the fee is quite high.",
     "sent_source": "claude"
@@ -293,14 +334,17 @@
     "de": "der Rentner",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Rentner",
     "en": "pensioner / retiree",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Mein Vater ist seit zwei Jahren Rentner.",
     "s1_en": "My father has been a pensioner for two years.",
+    "s1_hint": "seit zwei Jahren: seit + Dativ — started in the past and still going on; Dativ plural adds -n (Jahre → Jahren).",
     "s2_de": "Rentner bekommen hier einen Rabatt.",
     "s2_en": "Pensioners get a discount here.",
+    "s2_hint": "einen Rabatt: Akkusativ masculine (der Rabatt → einen Rabatt).",
     "sent_source": "claude"
   },
   {
@@ -312,14 +356,17 @@
     "de": "die Überstunde",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Überstunden",
     "en": "overtime / extra hour",
     "type": "word",
     "topic": "Büro und Alltag",
     "en_source": "book",
     "s1_de": "Diese Woche hatte ich zehn Überstunden.",
     "s1_en": "This week I had ten hours of overtime.",
+    "s1_hint": "Diese Woche: a time expression without a preposition is Akkusativ.",
     "s2_de": "Für jede Überstunde bekomme ich Geld.",
     "s2_en": "I get money for every hour of overtime.",
+    "s2_hint": "Für jede Überstunde: für always takes Akkusativ (feminine jede stays jede).",
     "sent_source": "claude"
   },
   {
@@ -337,8 +384,10 @@
     "en_source": "book",
     "s1_de": "Ich muss heute Überstunden machen.",
     "s1_en": "I have to work overtime today.",
+    "s1_hint": "machen: with the modal verb muss the infinitive goes to the end.",
     "s2_de": "Er macht fast jeden Tag Überstunden.",
     "s2_en": "He works overtime almost every day.",
+    "s2_hint": "jeden Tag: a time expression without a preposition is Akkusativ (der Tag → jeden Tag).",
     "sent_source": "claude"
   },
   {
@@ -356,8 +405,10 @@
     "en_source": "book",
     "s1_de": "Die Firma bietet auch Deutschkurse an.",
     "s1_en": "The company also offers German courses.",
+    "s1_hint": "an: prefix of the separable verb anbieten here, not a preposition — it goes to the end.",
     "s2_de": "Darf ich Ihnen einen Kaffee anbieten?",
     "s2_en": "May I offer you a coffee?",
+    "s2_hint": "Ihnen einen Kaffee: anbieten takes Dativ for the person (Ihnen) and Akkusativ for the thing (einen Kaffee, masculine).",
     "sent_source": "claude"
   },
   {
@@ -375,8 +426,10 @@
     "en_source": "book",
     "s1_de": "Ich drucke die Datei schnell aus.",
     "s1_en": "I'll quickly print out the file.",
+    "s1_hint": "aus: prefix of the separable verb ausdrucken here, not the preposition aus — it goes to the end.",
     "s2_de": "Haben Sie das Formular schon ausgedruckt?",
     "s2_en": "Have you printed out the form yet?",
+    "s2_hint": "ausgedruckt: participle of the separable verb ausdrucken — ge goes between prefix and verb (aus-ge-druckt).",
     "sent_source": "claude"
   },
   {
@@ -394,8 +447,10 @@
     "en_source": "book",
     "s1_de": "Bitte füllen Sie das Formular aus.",
     "s1_en": "Please fill out the form.",
+    "s1_hint": "aus: prefix of the separable verb ausfüllen here, not the preposition aus — it goes to the end.",
     "s2_de": "Ich habe die Anmeldung schon ausgefüllt.",
     "s2_en": "I've already filled out the registration.",
+    "s2_hint": "ausgefüllt: participle of the separable verb ausfüllen — ge goes between prefix and verb (aus-ge-füllt).",
     "sent_source": "claude"
   },
   {
@@ -413,8 +468,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte mich für den Kurs anmelden.",
     "s1_en": "I'd like to register for the course.",
+    "s1_hint": "für den Kurs: sich anmelden für + Akkusativ is a fixed pair (der Kurs → den Kurs). · mich: sich anmelden is reflexive (ich → mich).",
     "s2_de": "Hast du dich schon angemeldet?",
     "s2_en": "Have you registered yet?",
+    "s2_hint": "dich schon angemeldet: sich anmelden is reflexive (du → dich); participle of the separable verb: an-ge-meldet.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +489,10 @@
     "en_source": "book",
     "s1_de": "Meine Kollegin berät die Kunden am Telefon.",
     "s1_en": "My colleague advises the customers on the phone.",
+    "s1_hint": "am Telefon: an + Dativ (am = an dem) — am Telefon is the fixed phrase for on the phone.",
     "s2_de": "Die Bank hat mich sehr gut beraten.",
     "s2_en": "The bank advised me very well.",
+    "s2_hint": "mich: beraten takes Akkusativ (ich → mich); the participle beraten has no ge- (prefix be-).",
     "sent_source": "claude"
   },
   {
@@ -451,8 +510,10 @@
     "en_source": "book",
     "s1_de": "Können Sie das Formular bitte kopieren?",
     "s1_en": "Could you copy the form, please?",
+    "s1_hint": "kopieren: with the modal verb können the infinitive goes to the end.",
     "s2_de": "Ich habe die Datei auf den Computer kopiert.",
     "s2_en": "I copied the file onto the computer.",
+    "s2_hint": "auf den Computer: auf + Akkusativ — direction (wohin?): copying onto it (der Computer → den Computer).",
     "sent_source": "claude"
   },
   {
@@ -470,8 +531,10 @@
     "en_source": "book",
     "s1_de": "Ich habe letzte Woche gekündigt.",
     "s1_en": "I quit last week.",
+    "s1_hint": "letzte Woche: a time expression without a preposition is Akkusativ.",
     "s2_de": "Sie möchte ihren Vertrag kündigen.",
     "s2_en": "She'd like to cancel her contract.",
+    "s2_hint": "ihren Vertrag: Akkusativ masculine (der Vertrag → ihren Vertrag); with möchte the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +552,10 @@
     "en_source": "book",
     "s1_de": "Ich habe die Datei aus Versehen gelöscht.",
     "s1_en": "I deleted the file by accident.",
+    "s1_hint": "aus Versehen: fixed expression (by mistake); aus always takes Dativ.",
     "s2_de": "Bitte löschen Sie diese E-Mail.",
     "s2_en": "Please delete this email.",
+    "s2_hint": "löschen Sie: formal imperative — verb first, then Sie.",
     "sent_source": "claude"
   },
   {
@@ -508,8 +573,10 @@
     "en_source": "book",
     "s1_de": "Können Sie bitte das Fenster öffnen?",
     "s1_en": "Could you open the window, please?",
+    "s1_hint": "öffnen: with the modal verb können the infinitive goes to the end.",
     "s2_de": "Ich kann die Datei nicht öffnen.",
     "s2_en": "I can't open the file.",
+    "s2_hint": "öffnen: with the modal verb kann the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +594,10 @@
     "en_source": "book",
     "s1_de": "Das Büro schließt um 17 Uhr.",
     "s1_en": "The office closes at 5 p.m.",
+    "s1_hint": "um 17 Uhr: um + Akkusativ for clock times.",
     "s2_de": "Bitte schließen Sie die Datei vorher.",
     "s2_en": "Please close the file beforehand.",
+    "s2_hint": "schließen Sie: formal imperative — verb first, then Sie.",
     "sent_source": "claude"
   },
   {
@@ -546,8 +615,10 @@
     "en_source": "book",
     "s1_de": "Vergiss nicht, die Datei zu speichern!",
     "s1_en": "Don't forget to save the file!",
+    "s1_hint": "die Datei zu speichern: Infinitiv mit zu after vergessen — zu + infinitive at the end (not the preposition zu).",
     "s2_de": "Ich habe alles auf dem Computer gespeichert.",
     "s2_en": "I saved everything on the computer.",
+    "s2_hint": "auf dem Computer: speichern auf + Dativ — position (wo?): where it is kept (der Computer → dem Computer).",
     "sent_source": "claude"
   },
   {
@@ -565,8 +636,10 @@
     "en_source": "book",
     "s1_de": "Ich suche die Datei schon eine halbe Stunde.",
     "s1_en": "I've been looking for the file for half an hour.",
+    "s1_hint": "eine halbe Stunde: a duration without a preposition is in the Akkusativ.",
     "s2_de": "Wir suchen einen neuen Kollegen.",
     "s2_en": "We're looking for a new colleague.",
+    "s2_hint": "einen neuen Kollegen: Akkusativ masculine (einen … -en); Kollege adds -n outside the Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -586,6 +659,7 @@
     "s1_en": "I'll transfer the money today.",
     "s2_de": "Die Kursgebühr müssen Sie vorher überweisen.",
     "s2_en": "You have to transfer the course fee beforehand.",
+    "s2_hint": "Die Kursgebühr: the Akkusativ object is in position 1; the modal müssen stays second and the infinitive überweisen goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +677,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte die Firma wechseln.",
     "s1_en": "I'd like to change companies.",
+    "s1_hint": "wechseln: the modal verb möchte is in position 2, the infinitive goes to the end.",
     "s2_de": "Er hat letztes Jahr den Arbeitgeber gewechselt.",
     "s2_en": "He changed employers last year.",
+    "s2_hint": "den Arbeitgeber: Akkusativ masculine (der Arbeitgeber → den Arbeitgeber).",
     "sent_source": "claude"
   },
   {
@@ -622,8 +698,10 @@
     "en_source": "book",
     "s1_de": "Ich arbeite heute bis sechs Uhr.",
     "s1_en": "Today I'm working until six o'clock.",
+    "s1_hint": "bis sechs Uhr: bis always takes Akkusativ — until a point in time.",
     "s2_de": "Die Anmeldung ist bis Freitag möglich.",
     "s2_en": "Registration is possible until Friday.",
+    "s2_hint": "bis Freitag: bis always takes Akkusativ — until a point in time; no article with days after bis.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +719,10 @@
     "en_source": "book",
     "s1_de": "Ich arbeite seit drei Jahren hier.",
     "s1_en": "I've been working here for three years.",
+    "s1_hint": "seit drei Jahren: seit + Dativ — started in the past and still going on; Dativ plural adds -n (Jahre → Jahren).",
     "s2_de": "Seit Januar habe ich einen neuen Arbeitgeber.",
     "s2_en": "Since January I've had a new employer.",
+    "s2_hint": "Seit Januar: seit + Dativ — started in the past and still going on (no article, so no ending shows). · einen neuen Arbeitgeber: Akkusativ masculine; the adjective takes -en.",
     "sent_source": "claude"
   },
   {
@@ -660,6 +740,7 @@
     "en_source": "book",
     "s1_de": "Sie können mich telefonisch erreichen.",
     "s1_en": "You can reach me by phone.",
+    "s1_hint": "mich: erreichen takes Akkusativ (ich → mich); with the modal verb können the infinitive goes to the end.",
     "s2_de": "Die Beratung ist auch telefonisch möglich.",
     "s2_en": "The consultation is also possible by phone.",
     "sent_source": "claude"
@@ -679,8 +760,10 @@
     "en_source": "book",
     "s1_de": "Mein Kollege ruft ständig an.",
     "s1_en": "My colleague calls constantly.",
+    "s1_hint": "an: prefix of the separable verb anrufen here, not a preposition — it goes to the end.",
     "s2_de": "Ich muss ständig Überstunden machen.",
     "s2_en": "I constantly have to work overtime.",
+    "s2_hint": "machen: with the modal verb muss the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -698,6 +781,7 @@
     "en_source": "book",
     "s1_de": "Ich bin mit meinem Gehalt unzufrieden.",
     "s1_en": "I'm dissatisfied with my salary.",
+    "s1_hint": "mit meinem Gehalt: (un)zufrieden mit + Dativ is a fixed pair (mein Gehalt → meinem Gehalt).",
     "s2_de": "Der Kunde war sehr unzufrieden.",
     "s2_en": "The customer was very dissatisfied.",
     "sent_source": "claude"
@@ -717,8 +801,10 @@
     "en_source": "book",
     "s1_de": "Ich bin mit meiner Arbeit sehr zufrieden.",
     "s1_en": "I'm very satisfied with my work.",
+    "s1_hint": "mit meiner Arbeit: zufrieden mit + Dativ is a fixed pair (meine Arbeit → meiner Arbeit).",
     "s2_de": "Sind Sie mit der Beratung zufrieden?",
     "s2_en": "Are you satisfied with the consultation?",
+    "s2_hint": "mit der Beratung: zufrieden mit + Dativ is a fixed pair (die Beratung → der Beratung).",
     "sent_source": "claude"
   }
 ]

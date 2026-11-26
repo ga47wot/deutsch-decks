@@ -8,14 +8,17 @@
     "de": "die Anglistik",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "Anglistics / English studies",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Meine Schwester studiert Anglistik in Köln.",
     "s1_en": "My sister studies English at Cologne.",
+    "s1_hint": "in Köln: in for being in a city (wo?); no article, so no case shows.",
     "s2_de": "In der Anglistik liest man sehr viel.",
     "s2_en": "In English studies you read a great deal.",
+    "s2_hint": "In der Anglistik: in + Dativ — position (wo?), here: in a field of study (die Anglistik → der Anglistik).",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Fehler",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Fehler",
     "en": "mistake",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Ich mache noch viele Fehler beim Sprechen.",
     "s1_en": "I still make a lot of mistakes when speaking.",
+    "s1_hint": "beim Sprechen: bei + Dativ (beim = bei dem) — beim + a verb used as a noun = while doing something.",
     "s2_de": "Der Lehrer hat meinen Fehler sofort korrigiert.",
     "s2_en": "The teacher corrected my mistake immediately.",
+    "s2_hint": "meinen Fehler: Akkusativ masculine (der Fehler → meinen Fehler); korrigiert has no ge- (verb ending in -ieren).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "die Germanistik",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "German Studies",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Er hat Germanistik studiert.",
     "s1_en": "He studied German.",
+    "s1_hint": "studiert: Perfekt participle at the end; verbs ending in -ieren form it without ge-.",
     "s2_de": "In der Germanistik lernt man viel über Literatur.",
     "s2_en": "In German studies you learn a lot about literature.",
+    "s2_hint": "In der Germanistik: in + Dativ — position (wo?), here: in a field of study. · über Literatur: über + Akkusativ when it means about a topic (no article, so no ending shows).",
     "sent_source": "claude"
   },
   {
@@ -65,6 +74,7 @@
     "de": "die Grammatikaufgabe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Grammatikaufgaben",
     "en": "grammar task / exercise",
     "type": "word",
     "topic": "Sprachenlernen",
@@ -73,6 +83,7 @@
     "s1_en": "The grammar exercise was very difficult today.",
     "s2_de": "Ich mache jeden Tag eine Grammatikaufgabe.",
     "s2_en": "I do one grammar exercise every day.",
+    "s2_hint": "jeden Tag: a time expression without a preposition is Akkusativ (der Tag → jeden Tag).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +95,17 @@
     "de": "die Aufgabe",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Aufgaben",
     "en": "task / exercise",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Diese Aufgabe verstehe ich nicht.",
     "s1_en": "I don't understand this exercise.",
+    "s1_hint": "Diese Aufgabe: the Akkusativ object is in position 1, so the verb comes second and the subject ich follows it.",
     "s2_de": "Hast du die Aufgaben für morgen schon gemacht?",
     "s2_en": "Have you already done the exercises for tomorrow?",
+    "s2_hint": "für morgen: für always takes Akkusativ; morgen is an adverb, so nothing changes.",
     "sent_source": "claude"
   },
   {
@@ -103,6 +117,7 @@
     "de": "der Himmel",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Himmel",
     "en": "sky / heaven",
     "type": "word",
     "topic": "Sprachenlernen",
@@ -111,6 +126,7 @@
     "s1_en": "The sky is completely blue today.",
     "s2_de": "Am Himmel sind fast keine Wolken.",
     "s2_en": "There are almost no clouds in the sky.",
+    "s2_hint": "Am Himmel: an + Dativ — position (wo?); am Himmel is the fixed phrase for in the sky (am = an dem).",
     "sent_source": "claude"
   },
   {
@@ -122,14 +138,17 @@
     "de": "der Marathon",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Marathons",
     "en": "marathon",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Deutsch lernen ist ein Marathon, kein Sprint.",
     "s1_en": "Learning German is a marathon, not a sprint.",
+    "s1_hint": "ein Marathon, kein Sprint: after sein both nouns stay in the Nominativ (masculine: ein, kein — not einen, keinen).",
     "s2_de": "Mein Bruder läuft im Mai einen Marathon.",
     "s2_en": "My brother is running a marathon in May.",
+    "s2_hint": "im Mai: in + Dativ for months and seasons (im = in dem). · einen Marathon: Akkusativ masculine (der Marathon → einen Marathon).",
     "sent_source": "claude"
   },
   {
@@ -141,14 +160,17 @@
     "de": "die Prüfung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Prüfungen",
     "en": "exam / test",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Die Prüfung ist im Januar.",
     "s1_en": "The exam is in January.",
+    "s1_hint": "im Januar: in + Dativ for months and seasons (im = in dem).",
     "s2_de": "Ich habe die Prüfung beim zweiten Mal bestanden.",
     "s2_en": "I passed the exam on the second try.",
+    "s2_hint": "beim zweiten Mal: bei + Dativ (beim = bei dem) — beim ersten/zweiten Mal = at the first/second attempt; the adjective takes -en.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +182,17 @@
     "de": "der Podcast",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Podcasts",
     "en": "podcast",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Ich höre jeden Morgen einen deutschen Podcast.",
     "s1_en": "I listen to a German podcast every morning.",
+    "s1_hint": "einen deutschen Podcast: Akkusativ masculine (der Podcast → einen Podcast); the adjective takes -en.",
     "s2_de": "Dieser Podcast ist gut für Anfänger.",
     "s2_en": "This podcast is good for beginners.",
+    "s2_hint": "für Anfänger: für always takes Akkusativ (plural without an article, so no ending shows).",
     "sent_source": "claude"
   },
   {
@@ -179,14 +204,17 @@
     "de": "der Satz",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Sätze",
     "en": "sentence / clause",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Können Sie den Satz bitte wiederholen?",
     "s1_en": "Could you repeat the sentence, please?",
+    "s1_hint": "den Satz: Akkusativ masculine (der Satz → den Satz); with the modal verb können the infinitive goes to the end.",
     "s2_de": "Ich schreibe jeden Tag fünf Sätze auf Deutsch.",
     "s2_en": "I write five sentences in German every day.",
+    "s2_hint": "auf Deutsch: fixed expression — auf + language (in German), no article. · jeden Tag: a time expression without a preposition is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -198,14 +226,17 @@
     "de": "die Serie",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Serien",
     "en": "TV series / show",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Ich schaue Serien immer mit Untertiteln.",
     "s1_en": "I always watch series with subtitles.",
+    "s1_hint": "mit Untertiteln: mit always takes Dativ; Dativ plural adds -n (Untertitel → Untertiteln).",
     "s2_de": "Diese Serie ist auf Deutsch sehr lustig.",
     "s2_en": "This series is very funny in German.",
+    "s2_hint": "auf Deutsch: fixed expression — auf + language (in German), no article.",
     "sent_source": "claude"
   },
   {
@@ -217,14 +248,17 @@
     "de": "der Tipp",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Tipps",
     "en": "hint / tip / advice",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Hast du einen Tipp zum Vokabellernen?",
     "s1_en": "Do you have a tip for learning vocabulary?",
+    "s1_hint": "zum Vokabellernen: zu + Dativ (zum = zu dem) — zum + a verb used as a noun gives the purpose (a tip for learning vocabulary).",
     "s2_de": "Das war ein sehr guter Tipp, danke!",
     "s2_en": "That was a very good tip, thanks!",
+    "s2_hint": "ein sehr guter Tipp: adjective ending -er after ein with a masculine noun in the Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +270,17 @@
     "de": "der Untertitel",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Untertitel",
     "en": "subtitle / caption",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Ohne Untertitel verstehe ich den Film nicht.",
     "s1_en": "Without subtitles I don't understand the film.",
+    "s1_hint": "Ohne Untertitel: ohne always takes Akkusativ (no article, so no ending shows). · den Film: Akkusativ masculine (der Film → den Film).",
     "s2_de": "Mach bitte die deutschen Untertitel an.",
     "s2_en": "Please turn on the German subtitles.",
+    "s2_hint": "an: prefix of the separable verb anmachen here, not a preposition — it goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -255,14 +292,17 @@
     "de": "das Vokabelkärtchen",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Vokabelkärtchen",
     "en": "vocabulary flashcard",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Ich lerne jeden Tag zwanzig Vokabelkärtchen.",
     "s1_en": "I learn twenty flashcards every day.",
+    "s1_hint": "jeden Tag: a time expression without a preposition is Akkusativ (der Tag → jeden Tag).",
     "s2_de": "Meine Vokabelkärtchen sind alle auf dem Handy.",
     "s2_en": "All my flashcards are on my phone.",
+    "s2_hint": "auf dem Handy: auf + Dativ — position (wo?): apps and files are auf dem Handy (das Handy → dem Handy).",
     "sent_source": "claude"
   },
   {
@@ -274,12 +314,14 @@
     "de": "die Wolke",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Wolken",
     "en": "cloud",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Am Himmel ist nur eine kleine Wolke.",
     "s1_en": "There's only one small cloud in the sky.",
+    "s1_hint": "Am Himmel: an + Dativ — position (wo?); am Himmel is the fixed phrase for in the sky (am = an dem).",
     "s2_de": "Die Wolken sind heute sehr dunkel.",
     "s2_en": "The clouds are very dark today.",
     "sent_source": "claude"
@@ -293,14 +335,17 @@
     "de": "die Zeitschrift",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Zeitschriften",
     "en": "magazine",
     "type": "word",
     "topic": "Sprachenlernen",
     "en_source": "book",
     "s1_de": "Ich lese gern deutsche Zeitschriften.",
     "s1_en": "I like reading German magazines.",
+    "s1_hint": "deutsche Zeitschriften: adjective ending -e in the plural when there is no article.",
     "s2_de": "Diese Zeitschrift kommt jeden Monat.",
     "s2_en": "This magazine comes out every month.",
+    "s2_hint": "jeden Monat: a time expression without a preposition is Akkusativ (der Monat → jeden Monat).",
     "sent_source": "claude"
   },
   {
@@ -318,8 +363,10 @@
     "en_source": "book",
     "s1_de": "Die Schule bietet auch Abendkurse an.",
     "s1_en": "The school also offers evening courses.",
+    "s1_hint": "an: prefix of the separable verb anbieten here, not a preposition — it goes to the end.",
     "s2_de": "Kann ich dir einen Tee anbieten?",
     "s2_en": "Can I offer you a tea?",
+    "s2_hint": "dir einen Tee: anbieten takes Dativ for the person (dir) and Akkusativ for the thing (einen Tee, masculine).",
     "sent_source": "claude"
   },
   {
@@ -337,8 +384,10 @@
     "en_source": "book",
     "s1_de": "Ich schreibe neue Wörter immer auf.",
     "s1_en": "I always write new words down.",
+    "s1_hint": "auf: prefix of the separable verb aufschreiben here, not the preposition auf — it goes to the end.",
     "s2_de": "Hast du dir den Tipp aufgeschrieben?",
     "s2_en": "Did you write the tip down?",
+    "s2_hint": "dir den Tipp: sich etwas aufschreiben — reflexive pronoun in the Dativ (dir) + Akkusativ object (den Tipp, masculine).",
     "sent_source": "claude"
   },
   {
@@ -356,8 +405,10 @@
     "en_source": "book",
     "s1_de": "Sie berichtet von ihrer Reise nach Wien.",
     "s1_en": "She's telling us about her trip to Vienna.",
+    "s1_hint": "von ihrer Reise: berichten von + Dativ is a fixed pair (ihre Reise → ihrer Reise). · nach Wien: nach for cities and countries without an article.",
     "s2_de": "Berichte mal, wie war die Prüfung?",
     "s2_en": "Tell me, how was the exam?",
+    "s2_hint": "Berichte mal: imperative for du — verb in position 1, no pronoun.",
     "sent_source": "claude"
   },
   {
@@ -375,8 +426,10 @@
     "en_source": "book",
     "s1_de": "Ich gehe heute früh ins Bett.",
     "s1_en": "I'm going to bed early today.",
+    "s1_hint": "ins Bett: in + Akkusativ — movement to a place (wohin?); ins = in das (im Bett = position).",
     "s2_de": "Vor der Prüfung solltest du früh ins Bett gehen.",
     "s2_en": "Before the exam you should go to bed early.",
+    "s2_hint": "Vor der Prüfung: vor + Dativ in time expressions = before (die Prüfung → der Prüfung). · ins Bett: in + Akkusativ — movement to a place (wohin?); ins = in das.",
     "sent_source": "claude"
   },
   {
@@ -394,8 +447,10 @@
     "en_source": "book",
     "s1_de": "Hat es mit dem Termin geklappt?",
     "s1_en": "Did it work out with the appointment?",
+    "s1_hint": "mit dem Termin: mit always takes Dativ (der Termin → dem Termin) — es klappt mit = it works out with.",
     "s2_de": "Ich hoffe, dass es morgen klappt.",
     "s2_en": "I hope it works out tomorrow.",
+    "s2_hint": "dass es morgen klappt: verb at the end of the dass clause.",
     "sent_source": "claude"
   },
   {
@@ -413,8 +468,10 @@
     "en_source": "book",
     "s1_de": "Können Sie bitte meine Sätze korrigieren?",
     "s1_en": "Could you correct my sentences, please?",
+    "s1_hint": "korrigieren: with the modal verb können the infinitive goes to the end.",
     "s2_de": "Der Lehrer hat alle Fehler korrigiert.",
     "s2_en": "The teacher corrected all the mistakes.",
+    "s2_hint": "korrigiert: Perfekt participle at the end; verbs ending in -ieren form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +489,10 @@
     "en_source": "book",
     "s1_de": "Ich kann diese Aufgabe nicht lösen.",
     "s1_en": "I can't solve this exercise.",
+    "s1_hint": "lösen: with the modal verb kann the infinitive goes to the end.",
     "s2_de": "Wir haben das Problem zusammen gelöst.",
     "s2_en": "We solved the problem together.",
+    "s2_hint": "gelöst: Perfekt with haben; the participle goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -453,6 +512,7 @@
     "s1_en": "In the evening I like watching a series.",
     "s2_de": "Schau mal, da ist der Himmel ganz rot!",
     "s2_en": "Look, the sky is completely red over there!",
+    "s2_hint": "Schau mal: imperative for du — verb in position 1, no pronoun.",
     "sent_source": "claude"
   },
   {
@@ -470,8 +530,10 @@
     "en_source": "book",
     "s1_de": "Ich gehe heute vor elf schlafen.",
     "s1_en": "I'm going to sleep before eleven today.",
+    "s1_hint": "vor elf: vor + Dativ in time expressions = before (numbers show no ending). · schlafen: gehen + infinitive at the end (schlafen gehen = to go to bed).",
     "s2_de": "Wann bist du gestern schlafen gegangen?",
     "s2_en": "When did you go to sleep yesterday?",
+    "s2_hint": "schlafen gegangen: Perfekt with sein (bist) — gehen is a verb of movement; the infinitive schlafen stays in front of the participle.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +551,10 @@
     "en_source": "book",
     "s1_de": "Ich übe jeden Tag eine halbe Stunde Deutsch.",
     "s1_en": "I practise German for half an hour every day.",
+    "s1_hint": "jeden Tag: a time expression without a preposition is Akkusativ (der Tag → jeden Tag).",
     "s2_de": "Wir haben gestern die Aussprache geübt.",
     "s2_en": "Yesterday we practised pronunciation.",
+    "s2_hint": "geübt: Perfekt with haben; the participle goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -508,8 +572,10 @@
     "en_source": "book",
     "s1_de": "Kannst du diesen Satz übersetzen?",
     "s1_en": "Can you translate this sentence?",
+    "s1_hint": "diesen Satz: Akkusativ masculine (dieser → diesen); with the modal verb kannst the infinitive goes to the end.",
     "s2_de": "Ich habe den Text ins Englische übersetzt.",
     "s2_en": "I translated the text into English.",
+    "s2_hint": "ins Englische: übersetzen in + Akkusativ — direction, into a language (ins = in das). · den Text: Akkusativ masculine (der Text → den Text).",
     "sent_source": "claude"
   },
   {
@@ -527,8 +593,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte meine Aussprache verbessern.",
     "s1_en": "I'd like to improve my pronunciation.",
+    "s1_hint": "verbessern: the modal verb möchte is in position 2, the infinitive goes to the end.",
     "s2_de": "Mein Deutsch hat sich sehr verbessert.",
     "s2_en": "My German has improved a lot.",
+    "s2_hint": "hat sich sehr verbessert: sich verbessern is reflexive; participle without ge- (prefix ver-).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +614,10 @@
     "en_source": "book",
     "s1_de": "Ich versuche, jeden Tag zu lernen.",
     "s1_en": "I try to study every day.",
+    "s1_hint": "jeden Tag zu lernen: Infinitiv mit zu after versuchen — zu + infinitive at the end (not the preposition zu).",
     "s2_de": "Versuch es einfach noch einmal!",
     "s2_en": "Just try it again!",
+    "s2_hint": "Versuch es: imperative for du — verb stem in position 1, no pronoun.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +635,10 @@
     "en_source": "book",
     "s1_de": "Ich wiederhole die Wörter vor dem Schlafen.",
     "s1_en": "I review the words before sleeping.",
+    "s1_hint": "vor dem Schlafen: vor + Dativ in time expressions = before; Schlafen is a verb used as a noun (das Schlafen → dem Schlafen).",
     "s2_de": "Können Sie das bitte wiederholen?",
     "s2_en": "Could you repeat that, please?",
+    "s2_hint": "wiederholen: with the modal verb können the infinitive goes to the end; wiederholen (to repeat) is not separable.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +656,10 @@
     "en_source": "book",
     "s1_de": "Wir haben gestern Streit bekommen.",
     "s1_en": "We got into an argument yesterday.",
+    "s1_hint": "bekommen: Perfekt participle at the end; verbs with the prefix be- form it without ge-.",
     "s2_de": "Sie bekommen oft Streit wegen Kleinigkeiten.",
     "s2_en": "They often get into arguments over little things.",
+    "s2_hint": "wegen Kleinigkeiten: wegen + Genitiv — gives the reason; plural without an article, so no ending shows.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +677,10 @@
     "en_source": "book",
     "s1_de": "Ehrlich gesagt finde ich die Aufgabe zu schwer.",
     "s1_en": "To be honest, I find the exercise too hard.",
+    "s1_hint": "zu schwer: zu + adjective means too — it is not the preposition zu here.",
     "s2_de": "Ehrlich gesagt habe ich keine Lust.",
     "s2_en": "To be honest, I don't feel like it.",
+    "s2_hint": "Ehrlich gesagt habe ich: the phrase fills position 1, so the verb comes second and the subject ich follows it.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +698,10 @@
     "en_source": "book",
     "s1_de": "Eigentlich wollte ich heute lernen.",
     "s1_en": "Actually I wanted to study today.",
+    "s1_hint": "Eigentlich wollte ich: adverb in position 1 — the verb (Präteritum of wollen) stays second; the infinitive lernen goes to the end.",
     "s2_de": "Wie heißt das eigentlich auf Deutsch?",
     "s2_en": "What's that actually called in German?",
+    "s2_hint": "auf Deutsch: fixed expression — auf + language (in German), no article.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +719,10 @@
     "en_source": "book",
     "s1_de": "Schau mal, das ist mein Vokabelkärtchen.",
     "s1_en": "Look, that's my flashcard.",
+    "s1_hint": "Schau mal: imperative for du — verb in position 1, no pronoun.",
     "s2_de": "Wir sollten mal wieder zusammen üben.",
     "s2_en": "We should practise together again sometime.",
+    "s2_hint": "sollten: Konjunktiv II of sollen — a suggestion (we should); the infinitive üben goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -660,8 +740,10 @@
     "en_source": "book",
     "s1_de": "Ich lerne meistens am Morgen.",
     "s1_en": "I mostly study in the morning.",
+    "s1_hint": "am Morgen: an + Dativ for parts of the day (am = an dem).",
     "s2_de": "Meistens höre ich dabei einen Podcast.",
     "s2_en": "Most of the time I listen to a podcast while doing it.",
+    "s2_hint": "einen Podcast: Akkusativ masculine (der Podcast → einen Podcast).",
     "sent_source": "claude"
   },
   {
@@ -681,6 +763,7 @@
     "s1_en": "Nobody solved the exercise.",
     "s2_de": "Ich kenne hier niemanden.",
     "s2_en": "I don't know anybody here.",
+    "s2_hint": "niemanden: Akkusativ of niemand — direct object of kennen.",
     "sent_source": "claude"
   },
   {
@@ -700,6 +783,7 @@
     "s1_en": "I still have two exercises.",
     "s2_de": "Möchtest du noch einen Kaffee?",
     "s2_en": "Would you like another coffee?",
+    "s2_hint": "einen Kaffee: Akkusativ masculine (der Kaffee → einen Kaffee).",
     "sent_source": "claude"
   },
   {
@@ -719,6 +803,7 @@
     "s1_en": "He even speaks a little Japanese.",
     "s2_de": "Die Prüfung war sogar leichter als gedacht.",
     "s2_en": "The exam was even easier than expected.",
+    "s2_hint": "leichter als gedacht: comparative + als (leicht → leichter).",
     "sent_source": "claude"
   },
   {
@@ -736,8 +821,10 @@
     "en_source": "book",
     "s1_de": "Heute ist der Himmel wolkenlos.",
     "s1_en": "Today the sky is cloudless.",
+    "s1_hint": "Heute ist der Himmel: time word in position 1 — the verb stays second and the subject follows it.",
     "s2_de": "Am Wochenende soll es wolkenlos sein.",
     "s2_en": "At the weekend it's supposed to be cloudless.",
+    "s2_hint": "Am Wochenende: an + Dativ (am = an dem) — fixed time expression. · soll es wolkenlos sein: sollen here = it is forecast to be; the infinitive sein goes to the end.",
     "sent_source": "claude"
   }
 ]

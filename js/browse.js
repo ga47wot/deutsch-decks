@@ -36,7 +36,7 @@ const Browse = (() => {
     if (lesson && card._lessonLabel !== lesson) return false;
     if (topic && card.topic !== topic) return false;
     if (!q) return true;
-    const hay = (card.de + " " + card.en + " " + (card.topic || "")).toLowerCase();
+    const hay = (card.de + " " + card.en + " " + (card.topic || "") + " " + (card.plural_full || "")).toLowerCase();
     return hay.includes(q);
   }
 
@@ -66,13 +66,9 @@ const Browse = (() => {
       const star = d.parentElement && d.parentElement.querySelector(".browse-bm");
       if (star) star.hidden = !Store.isBookmarked(card.id);
     }));
-    if (card.plural) {
-      const p = document.createElement("div");
-      p.className = "word-sub";
-      p.textContent = "Plural: " + card.plural;
-      d.appendChild(p);
-    }
-    for (const [de, en] of [[card.s1_de, card.s1_en], [card.s2_de, card.s2_en]]) {
+    const pl = Study.pluralLine(card);
+    if (pl) d.appendChild(pl);
+    for (const [de, en, hint] of [[card.s1_de, card.s1_en, card.s1_hint], [card.s2_de, card.s2_en, card.s2_hint]]) {
       if (!de) continue;
       const box = document.createElement("div");
       box.className = "example";
@@ -90,6 +86,8 @@ const Browse = (() => {
         enLine.textContent = en;
         box.appendChild(enLine);
       }
+      const h = Study.hintNode(hint);
+      if (h) box.appendChild(h);
       d.appendChild(box);
     }
     const chips = document.createElement("div");

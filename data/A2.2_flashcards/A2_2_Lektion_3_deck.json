@@ -8,14 +8,17 @@
     "de": "der Abschluss",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Abschlüsse",
     "en": "graduation",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Nach dem Abschluss möchte ich in Berlin arbeiten.",
     "s1_en": "After graduation I'd like to work in Berlin.",
+    "s1_hint": "Nach dem Abschluss: nach always takes Dativ (der Abschluss → dem Abschluss) — here nach means after. · in Berlin: in for being in a city (wo?); no article, so no case shows.",
     "s2_de": "Mein Abschluss war letztes Jahr im Juli.",
     "s2_en": "My graduation was last year in July.",
+    "s2_hint": "im Juli: in + Dativ for months and seasons (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Bachelor",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Bachelor / die Bachelors",
     "en": "BA Bachelor of Arts",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Ich mache gerade meinen Bachelor in Informatik.",
     "s1_en": "I'm currently doing my bachelor's in computer science.",
+    "s1_hint": "meinen Bachelor: Akkusativ masculine (der Bachelor → meinen Bachelor). · in Informatik: in + subject of study, without an article, so no case shows.",
     "s2_de": "Der Bachelor dauert bei uns sechs Semester.",
     "s2_en": "The bachelor's takes six semesters at our university.",
+    "s2_hint": "bei uns: bei always takes Dativ (wir → uns) — bei for at our place, here: at our university.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Master",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Master",
     "en": "MA Master of Arts",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Nach dem Bachelor möchte ich noch einen Master machen.",
     "s1_en": "After the bachelor's I'd like to do a master's as well.",
+    "s1_hint": "Nach dem Bachelor: nach always takes Dativ (der Bachelor → dem Bachelor) — here nach means after. · einen Master: Akkusativ masculine (der Master → einen Master).",
     "s2_de": "Sie studiert im Master Geschichte.",
     "s2_en": "She's studying history in her master's.",
+    "s2_hint": "im Master: in + Dativ (im = in dem) — in for being in a programme or stage of study.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "die Bibliothek",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Bibliotheken",
     "en": "library",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "In der Bibliothek muss man leise sein.",
     "s1_en": "In the library you have to be quiet.",
+    "s1_hint": "In der Bibliothek: in + Dativ — position (wo?), inside a building (die Bibliothek → der Bibliothek).",
     "s2_de": "Ich lerne fast jeden Tag in der Bibliothek.",
     "s2_en": "I study in the library almost every day.",
+    "s2_hint": "in der Bibliothek: in + Dativ — position (wo?), inside a building (die Bibliothek → der Bibliothek). · jeden Tag: a time expression without a preposition is Akkusativ (der Tag → jeden Tag).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "der Campus",
     "article": "der",
     "plural": "/-se",
+    "plural_full": "die Campus / die Campusse",
     "en": "university campus",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Der Campus liegt etwas außerhalb der Stadt.",
     "s1_en": "The campus is a bit outside the city.",
+    "s1_hint": "außerhalb der Stadt: außerhalb + Genitiv (die Stadt → der Stadt) — outside of.",
     "s2_de": "Auf dem Campus gibt es ein kleines Café.",
     "s2_en": "There's a small café on campus.",
+    "s2_hint": "Auf dem Campus: auf + Dativ — position (wo?); auf for an open area or public place (der Campus → dem Campus).",
     "sent_source": "claude"
   },
   {
@@ -103,14 +118,17 @@
     "de": "das Fach",
     "article": "das",
     "plural": "¨er",
+    "plural_full": "die Fächer",
     "en": "subject (school/study)",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Mathematik ist ein schwieriges Fach.",
     "s1_en": "Mathematics is a difficult subject.",
+    "s1_hint": "ein schwieriges Fach: adjective ending -es after ein with a neuter noun (das Fach).",
     "s2_de": "Welche Fächer hast du dieses Semester?",
     "s2_en": "Which subjects do you have this semester?",
+    "s2_hint": "dieses Semester: a time expression without a preposition is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +140,17 @@
     "de": "[die] Kunst",
     "article": "die",
     "plural": "",
+    "plural_full": "(no plural)",
     "en": "arts",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "In der Schule hatte ich Kunst sehr gern.",
     "s1_en": "At school I liked art very much.",
+    "s1_hint": "In der Schule: in + Dativ — position (wo?), also for your time at school (die Schule → der Schule).",
     "s2_de": "Meine Schwester studiert Kunst in Wien.",
     "s2_en": "My sister studies art in Vienna.",
+    "s2_hint": "in Wien: in for being in a city (wo?); no article, so no case shows.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +162,17 @@
     "de": "[die] Mathematik",
     "article": "die",
     "plural": "",
+    "plural_full": "(no plural)",
     "en": "mathematics",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Mathematik war für mich immer schwierig.",
     "s1_en": "Mathematics was always difficult for me.",
+    "s1_hint": "für mich: für always takes Akkusativ (ich → mich).",
     "s2_de": "Er hat eine gute Note in Mathematik bekommen.",
     "s2_en": "He got a good grade in mathematics.",
+    "s2_hint": "in Mathematik: in + school subject, without an article, so no case shows.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +184,17 @@
     "de": "[die] Geografie/Erdkunde",
     "article": "die",
     "plural": "",
+    "plural_full": "(no plural)",
     "en": "geography",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "In Geografie lernen wir viel über andere Länder.",
     "s1_en": "In geography we learn a lot about other countries.",
+    "s1_hint": "In Geografie: in + school subject, without an article, so no case shows. · über andere Länder: über + Akkusativ when it means about a topic.",
     "s2_de": "Erdkunde war in der Schule mein Lieblingsfach.",
     "s2_en": "Geography was my favourite subject at school.",
+    "s2_hint": "in der Schule: in + Dativ — position (wo?), also for your time at school (die Schule → der Schule).",
     "sent_source": "claude"
   },
   {
@@ -179,14 +206,17 @@
     "de": "die Kenntnis",
     "article": "die",
     "plural": "-se",
+    "plural_full": "die Kenntnisse",
     "en": "knowledge (learned)",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Meine Kenntnisse in Englisch sind nicht so gut.",
     "s1_en": "My knowledge of English isn't that good.",
+    "s1_hint": "in Englisch: Kenntnisse in + Dativ is a fixed pair; a language without an article shows no ending.",
     "s2_de": "Für die Arbeit sind gute Kenntnisse in Deutsch wichtig.",
     "s2_en": "Good knowledge of German is important for the job.",
+    "s2_hint": "Für die Arbeit: für always takes Akkusativ (feminine die stays die). · in Deutsch: Kenntnisse in + Dativ is a fixed pair; no article, so no ending shows.",
     "sent_source": "claude"
   },
   {
@@ -198,14 +228,17 @@
     "de": "die Mensa",
     "article": "die",
     "plural": "-s / Mensen",
+    "plural_full": "die Mensen / die Mensas",
     "en": "canteen (at university)",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "In der Mensa gibt es heute Suppe.",
     "s1_en": "There's soup in the canteen today.",
+    "s1_hint": "In der Mensa: in + Dativ — position (wo?), inside a building (die Mensa → der Mensa).",
     "s2_de": "Wir treffen uns um zwölf in der Mensa.",
     "s2_en": "We're meeting at twelve in the canteen.",
+    "s2_hint": "um zwölf: um + Akkusativ for clock times. · in der Mensa: in + Dativ — position (wo?): the meeting takes place there (die Mensa → der Mensa).",
     "sent_source": "claude"
   },
   {
@@ -217,14 +250,17 @@
     "de": "die Note",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Noten",
     "en": "grade",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Ich habe eine gute Note in der Prüfung bekommen.",
     "s1_en": "I got a good grade in the exam.",
+    "s1_hint": "in der Prüfung: in + Dativ — position (wo?), here: in the exam (die Prüfung → der Prüfung).",
     "s2_de": "Meine Noten sind dieses Semester besser geworden.",
     "s2_en": "My grades have got better this semester.",
+    "s2_hint": "sind dieses Semester besser geworden: Perfekt with sein — werden is a change of state; besser is the comparative of gut.",
     "sent_source": "claude"
   },
   {
@@ -236,14 +272,17 @@
     "de": "der Kursraum",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Kursräume",
     "en": "course room / classroom",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Der Kursraum ist im zweiten Stock.",
     "s1_en": "The classroom is on the second floor.",
+    "s1_hint": "im zweiten Stock: in + Dativ — position (wo?) (im = in dem); the adjective takes -en in the Dativ.",
     "s2_de": "In welchem Kursraum ist der Deutschkurs?",
     "s2_en": "Which classroom is the German course in?",
+    "s2_hint": "In welchem Kursraum: in + Dativ — position (wo?); welchem is the Dativ form for a masculine noun (der Kursraum).",
     "sent_source": "claude"
   },
   {
@@ -255,12 +294,14 @@
     "de": "der Professor",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Professoren",
     "en": "professor (male)",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Der Professor hat die Prüfung schon korrigiert.",
     "s1_en": "The professor has already marked the exam.",
+    "s1_hint": "korrigiert: Perfekt participle at the end; verbs ending in -ieren form it without ge-.",
     "s2_de": "Unser Professor erklärt alles sehr gut.",
     "s2_en": "Our professor explains everything very well.",
     "sent_source": "claude"
@@ -274,14 +315,17 @@
     "de": "die Professorin",
     "article": "die",
     "plural": "-nen",
+    "plural_full": "die Professorinnen",
     "en": "professor (female)",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Die Professorin kommt aus Spanien.",
     "s1_en": "The professor comes from Spain.",
+    "s1_hint": "aus Spanien: aus always takes Dativ — aus for origin; country without an article, so no ending shows.",
     "s2_de": "Ich habe der Professorin eine E-Mail geschrieben.",
     "s2_en": "I wrote the professor an email.",
+    "s2_hint": "der Professorin: Dativ — the person you write to (die Professorin → der Professorin); eine E-Mail is the Akkusativ object.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +337,17 @@
     "de": "die Prüfung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Prüfungen",
     "en": "exam / test",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Die Prüfung war leichter als ich dachte.",
     "s1_en": "The exam was easier than I thought.",
+    "s1_hint": "leichter als ich dachte: comparative + als (leicht → leichter); the verb dachte is at the end of the als clause.",
     "s2_de": "Nächste Woche habe ich eine wichtige Prüfung.",
     "s2_en": "Next week I have an important exam.",
+    "s2_hint": "Nächste Woche: a time expression without a preposition is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +359,17 @@
     "de": "das Studium",
     "article": "das",
     "plural": "Studien",
+    "plural_full": "die Studien",
     "en": "studies / degree course",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Mein Studium dauert noch zwei Jahre.",
     "s1_en": "My studies will take another two years.",
+    "s1_hint": "zwei Jahre: a duration without a preposition is in the Akkusativ.",
     "s2_de": "Nach dem Studium möchte ich reisen.",
     "s2_en": "After my studies I'd like to travel.",
+    "s2_hint": "Nach dem Studium: nach always takes Dativ (das Studium → dem Studium) — here nach means after.",
     "sent_source": "claude"
   },
   {
@@ -331,14 +381,17 @@
     "de": "das Semester",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Semester",
     "en": "semester / term",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Im nächsten Semester habe ich weniger Kurse.",
     "s1_en": "Next semester I have fewer courses.",
+    "s1_hint": "Im nächsten Semester: in + Dativ for a period of time (im = in dem); the adjective takes -en in the Dativ.",
     "s2_de": "Das Semester beginnt im Oktober.",
     "s2_en": "The semester starts in October.",
+    "s2_hint": "im Oktober: in + Dativ for months and seasons (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -350,14 +403,17 @@
     "de": "der Sportplatz",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Sportplätze",
     "en": "sports area / field",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Auf dem Sportplatz spielen wir oft Fußball.",
     "s1_en": "We often play football on the sports field.",
+    "s1_hint": "Auf dem Sportplatz: auf + Dativ — position (wo?); auf for an open area (der Sportplatz → dem Sportplatz).",
     "s2_de": "Der Sportplatz ist hinter der Bibliothek.",
     "s2_en": "The sports field is behind the library.",
+    "s2_hint": "hinter der Bibliothek: hinter + Dativ — position (wo?), no movement (die Bibliothek → der Bibliothek).",
     "sent_source": "claude"
   },
   {
@@ -369,14 +425,17 @@
     "de": "das Stipendium",
     "article": "das",
     "plural": "Stipendien",
+    "plural_full": "die Stipendien",
     "en": "scholarship",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Sie hat ein Stipendium für ein Jahr in Frankreich bekommen.",
     "s1_en": "She got a scholarship for a year in France.",
+    "s1_hint": "für ein Jahr: für always takes Akkusativ — here for a planned length of time. · in Frankreich: in for being in a country (wo?); no article, so no case shows.",
     "s2_de": "Ohne Stipendium könnte ich nicht studieren.",
     "s2_en": "Without a scholarship I couldn't study.",
+    "s2_hint": "Ohne Stipendium: ohne always takes Akkusativ; no article here, so no ending shows. · könnte: Konjunktiv II of können — an unreal situation (I could not).",
     "sent_source": "claude"
   },
   {
@@ -388,14 +447,17 @@
     "de": "der Stundenplan",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Stundenpläne",
     "en": "(class) schedule",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Mein Stundenplan ist dieses Semester sehr voll.",
     "s1_en": "My schedule is very full this semester.",
+    "s1_hint": "dieses Semester: a time expression without a preposition is Akkusativ.",
     "s2_de": "Am Montag steht kein Kurs im Stundenplan.",
     "s2_en": "There's no course in the schedule on Monday.",
+    "s2_hint": "Am Montag: an + Dativ for days and dates (am = an dem). · im Stundenplan: in + Dativ — position (wo?), in the timetable (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -407,14 +469,17 @@
     "de": "die Tafel",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Tafeln",
     "en": "black/white board",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Der Professor schreibt die Wörter an die Tafel.",
     "s1_en": "The professor writes the words on the board.",
+    "s1_hint": "an die Tafel: an + Akkusativ — direction (wohin?): writing onto the board; an for a vertical surface.",
     "s2_de": "Kannst du das an der Tafel lesen?",
     "s2_en": "Can you read that on the board?",
+    "s2_hint": "an der Tafel: an + Dativ — position (wo?): it is already on the board (die Tafel → der Tafel).",
     "sent_source": "claude"
   },
   {
@@ -426,6 +491,7 @@
     "de": "das Whiteboard",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Whiteboards",
     "en": "white board",
     "type": "word",
     "topic": "Studieren an einer Universität",
@@ -434,6 +500,7 @@
     "s1_en": "It used to be a blackboard, today it's a whiteboard.",
     "s2_de": "Der Lehrer schreibt die Aufgaben ans Whiteboard.",
     "s2_en": "The teacher writes the exercises on the whiteboard.",
+    "s2_hint": "ans Whiteboard: an + Akkusativ — direction (wohin?): writing onto the board; ans = an das.",
     "sent_source": "claude"
   },
   {
@@ -445,14 +512,17 @@
     "de": "das Studentenwohnheim",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Studentenwohnheime",
     "en": "student dorm",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Ich wohne im Studentenwohnheim.",
     "s1_en": "I live in the student dorm.",
+    "s1_hint": "im Studentenwohnheim: in + Dativ — position (wo?) with wohnen, no movement (im = in dem).",
     "s2_de": "Im Studentenwohnheim sind die Zimmer klein, aber billig.",
     "s2_en": "In the student dorm the rooms are small but cheap.",
+    "s2_hint": "Im Studentenwohnheim: in + Dativ — position (wo?), no movement (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -464,14 +534,17 @@
     "de": "das Wohnheim",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Wohnheime",
     "en": "dormitory",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Das Wohnheim liegt direkt am Campus.",
     "s1_en": "The dormitory is right by the campus.",
+    "s1_hint": "am Campus: an + Dativ — position (wo?); an = right next to, at the edge of (am = an dem).",
     "s2_de": "Im Wohnheim habe ich viele Leute kennengelernt.",
     "s2_en": "I met a lot of people in the dormitory.",
+    "s2_hint": "Im Wohnheim: in + Dativ — position (wo?), no movement (im = in dem). · kennengelernt: participle of the separable verb kennenlernen (kennen-ge-lernt).",
     "sent_source": "claude"
   },
   {
@@ -483,14 +556,17 @@
     "de": "die WG",
     "article": "die",
     "plural": "-s",
+    "plural_full": "die WGs",
     "en": "shared apartment",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Ich wohne in einer WG mit drei Leuten.",
     "s1_en": "I live in a shared flat with three people.",
+    "s1_hint": "in einer WG: in + Dativ — position (wo?) with wohnen (eine → einer). · mit drei Leuten: mit always takes Dativ; Dativ plural adds -n (Leute → Leuten).",
     "s2_de": "In unserer WG kocht jeder einmal pro Woche.",
     "s2_en": "In our shared flat everyone cooks once a week.",
+    "s2_hint": "In unserer WG: in + Dativ — position (wo?) (unsere → unserer). · pro Woche: pro (per) takes Akkusativ and is used without an article.",
     "sent_source": "claude"
   },
   {
@@ -502,14 +578,17 @@
     "de": "der Mitbewohner",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Mitbewohner",
     "en": "roommate",
     "type": "word",
     "topic": "Studieren an einer Universität",
     "en_source": "book",
     "s1_de": "Mein Mitbewohner kommt aus Italien.",
     "s1_en": "My flatmate comes from Italy.",
+    "s1_hint": "aus Italien: aus always takes Dativ — aus for origin; country without an article, so no ending shows.",
     "s2_de": "Wir suchen einen neuen Mitbewohner.",
     "s2_en": "We're looking for a new flatmate.",
+    "s2_hint": "einen neuen Mitbewohner: Akkusativ masculine (der Mitbewohner → einen Mitbewohner); the adjective takes -en.",
     "sent_source": "claude"
   },
   {
@@ -529,6 +608,7 @@
     "s1_en": "Hi Tom, how's it going?",
     "s2_de": "Und, wie läuft's bei dir in der neuen WG?",
     "s2_en": "So, how's it going for you in the new shared flat?",
+    "s2_hint": "bei dir: bei always takes Dativ (du → dir) — bei for at your place, in your case. · in der neuen WG: in + Dativ — position (wo?); the adjective takes -en in the Dativ.",
     "sent_source": "claude"
   },
   {
@@ -548,6 +628,7 @@
     "s1_en": "How are your studies going? - Quite well, thanks.",
     "s2_de": "Sag mal, wie läuft dein Studium in München?",
     "s2_en": "Tell me, how are your studies going in Munich?",
+    "s2_hint": "in München: in for being in a city (wo?); no article, so no case shows.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +646,10 @@
     "en_source": "book",
     "s1_de": "Nächstes Jahr schließe ich mein Studium ab.",
     "s1_en": "Next year I'll finish my studies.",
+    "s1_hint": "ab: prefix of the separable verb abschließen — it goes to the end of the main clause.",
     "s2_de": "Sie hat ihr Studium mit einer guten Note abgeschlossen.",
     "s2_en": "She completed her studies with a good grade.",
+    "s2_hint": "mit einer guten Note: mit always takes Dativ (eine → einer); the adjective takes -en in the Dativ.",
     "sent_source": "claude"
   },
   {
@@ -584,8 +667,10 @@
     "en_source": "book",
     "s1_de": "Die Uni bietet dieses Semester einen Spanischkurs an.",
     "s1_en": "The university is offering a Spanish course this semester.",
+    "s1_hint": "an: prefix of the separable verb anbieten here, not a preposition — it goes to the end.",
     "s2_de": "Kann ich dir einen Kaffee anbieten?",
     "s2_en": "Can I offer you a coffee?",
+    "s2_hint": "dir einen Kaffee: anbieten takes Dativ for the person (dir) and Akkusativ for the thing (einen Kaffee, masculine).",
     "sent_source": "claude"
   },
   {
@@ -603,8 +688,10 @@
     "en_source": "book",
     "s1_de": "Ich leihe mir das Buch in der Bibliothek aus.",
     "s1_en": "I'm borrowing the book from the library.",
+    "s1_hint": "in der Bibliothek: in + Dativ — position (wo?): the borrowing happens there (die → der). · aus: prefix of the separable verb ausleihen here, not the preposition aus.",
     "s2_de": "Kann ich mir dein Fahrrad ausleihen?",
     "s2_en": "Can I borrow your bike?",
+    "s2_hint": "mir: sich etwas ausleihen — the reflexive pronoun is Dativ (mir) because dein Fahrrad is the Akkusativ object.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +709,10 @@
     "en_source": "book",
     "s1_de": "Ich habe die Prüfung bestanden!",
     "s1_en": "I passed the exam!",
+    "s1_hint": "bestanden: Perfekt participle at the end; verbs with the prefix be- form it without ge-.",
     "s2_de": "Wenn du fleißig lernst, bestehst du die Prüfung.",
     "s2_en": "If you study hard, you'll pass the exam.",
+    "s2_hint": "Wenn du fleißig lernst: verb at the end of the wenn clause; the main clause then starts with its verb (bestehst du).",
     "sent_source": "claude"
   },
   {
@@ -641,8 +730,10 @@
     "en_source": "book",
     "s1_de": "Gestern bin ich in der Bibliothek eingeschlafen.",
     "s1_en": "Yesterday I fell asleep in the library.",
+    "s1_hint": "in der Bibliothek: in + Dativ — position (wo?), no movement (die → der). · eingeschlafen: Perfekt with sein (bin) — einschlafen is a change of state.",
     "s2_de": "Ich schlafe abends immer sehr schnell ein.",
     "s2_en": "I always fall asleep very quickly in the evening.",
+    "s2_hint": "ein: prefix of the separable verb einschlafen — it goes to the end; it is not the article ein.",
     "sent_source": "claude"
   },
   {
@@ -660,8 +751,10 @@
     "en_source": "book",
     "s1_de": "Im August ziehe ich nach Hamburg um.",
     "s1_en": "In August I'm moving to Hamburg.",
+    "s1_hint": "Im August: in + Dativ for months and seasons (im = in dem). · nach Hamburg: nach for cities and countries without an article (um at the end belongs to the verb umziehen).",
     "s2_de": "Wir sind letztes Jahr in eine größere Wohnung umgezogen.",
     "s2_en": "Last year we moved into a bigger flat.",
+    "s2_hint": "in eine größere Wohnung: in + Akkusativ — movement to a place (wohin?) with umziehen; comparative größer + ending -e.",
     "sent_source": "claude"
   },
   {
@@ -679,8 +772,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte mein Deutsch verbessern.",
     "s1_en": "I'd like to improve my German.",
+    "s1_hint": "verbessern: the modal verb möchte is in position 2, the infinitive goes to the end.",
     "s2_de": "Meine Noten haben sich dieses Semester verbessert.",
     "s2_en": "My grades have improved this semester.",
+    "s2_hint": "haben sich dieses Semester verbessert: sich verbessern is reflexive; Perfekt with haben, participle without ge- (prefix ver-).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +793,10 @@
     "en_source": "book",
     "s1_de": "Wir fahren jeden Tag an der Uni vorbei.",
     "s1_en": "We drive past the university every day.",
+    "s1_hint": "an der Uni vorbei: an + Dativ … vorbei = past something (die Uni → der Uni); vorbei is the prefix of vorbeifahren.",
     "s2_de": "Der Bus ist einfach vorbeigefahren.",
     "s2_en": "The bus simply drove past.",
+    "s2_hint": "ist einfach vorbeigefahren: Perfekt with sein — vorbeifahren is a verb of movement.",
     "sent_source": "claude"
   },
   {
@@ -717,8 +814,10 @@
     "en_source": "book",
     "s1_de": "Sie ist eine sehr fleißige Studentin.",
     "s1_en": "She is a very hard-working student.",
+    "s1_hint": "eine sehr fleißige Studentin: adjective ending -e after eine with a feminine noun in the Nominativ.",
     "s2_de": "Wenn du fleißig lernst, bekommst du gute Noten.",
     "s2_en": "If you study diligently, you'll get good grades.",
+    "s2_hint": "Wenn du fleißig lernst: verb at the end of the wenn clause; the main clause then starts with its verb (bekommst du).",
     "sent_source": "claude"
   },
   {
@@ -736,8 +835,10 @@
     "en_source": "book",
     "s1_de": "Du musst unbedingt in die neue Mensa gehen.",
     "s1_en": "You absolutely have to go to the new canteen.",
+    "s1_hint": "in die neue Mensa: in + Akkusativ — movement to a place (wohin?) with gehen.",
     "s2_de": "Ich will unbedingt ein Semester im Ausland studieren.",
     "s2_en": "I definitely want to study a semester abroad.",
+    "s2_hint": "im Ausland: in + Dativ — position (wo?), no movement (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -755,8 +856,10 @@
     "en_source": "book",
     "s1_de": "Ich studiere seit zwei Jahren in Berlin.",
     "s1_en": "I've been studying in Berlin for two years.",
+    "s1_hint": "seit zwei Jahren: seit + Dativ — started in the past and still going on; Dativ plural adds -n (Jahre → Jahren). · in Berlin: in for being in a city (wo?); no article, so no case shows.",
     "s2_de": "Seit September wohne ich in einer WG.",
     "s2_en": "Since September I've been living in a shared flat.",
+    "s2_hint": "Seit September: seit + Dativ — started in the past and still going on (no article, so no ending shows). · in einer WG: in + Dativ — position (wo?) with wohnen (eine → einer).",
     "sent_source": "claude"
   },
   {
@@ -774,8 +877,10 @@
     "en_source": "book",
     "s1_de": "Vor einem Jahr habe ich mein Studium begonnen.",
     "s1_en": "A year ago I started my studies.",
+    "s1_hint": "Vor einem Jahr: vor + Dativ in time expressions = ago (ein Jahr → einem Jahr).",
     "s2_de": "Die Prüfung war vor zwei Wochen.",
     "s2_en": "The exam was two weeks ago.",
+    "s2_hint": "vor zwei Wochen: vor + Dativ in time expressions = ago; Wochen is Dativ plural.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +898,10 @@
     "en_source": "book",
     "s1_de": "Diese Woche habe ich viel zu tun.",
     "s1_en": "This week I have a lot to do.",
+    "s1_hint": "zu tun: zu + infinitive, not the preposition zu.",
     "s2_de": "Vor der Prüfung hat man immer viel zu tun.",
     "s2_en": "Before the exam you always have a lot to do.",
+    "s2_hint": "Vor der Prüfung: vor + Dativ in time expressions = before (die Prüfung → der Prüfung). · zu tun: zu + infinitive, not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -812,8 +919,10 @@
     "en_source": "book",
     "s1_de": "Ich habe noch ein paar Fragen.",
     "s1_en": "I still have a few questions.",
+    "s1_hint": "ein paar Fragen: ein paar (a few) never changes its form and is followed by a plural noun.",
     "s2_de": "Wir bleiben nur ein paar Tage in Wien.",
     "s2_en": "We're only staying a few days in Vienna.",
+    "s2_hint": "in Wien: in for being in a city (wo?); no article, so no case shows. · ein paar Tage: a duration without a preposition is in the Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -831,8 +940,10 @@
     "en_source": "book",
     "s1_de": "Der Kurs dauert nur eine halbe Stunde.",
     "s1_en": "The course only lasts half an hour.",
+    "s1_hint": "eine halbe Stunde: a duration without a preposition is in the Akkusativ (feminine, so it looks like the Nominativ).",
     "s2_de": "Ich warte schon eine halbe Stunde auf den Bus.",
     "s2_en": "I've been waiting half an hour for the bus.",
+    "s2_hint": "auf den Bus: warten auf + Akkusativ is a fixed pair (not für); der Bus → den Bus. · eine halbe Stunde: a duration without a preposition is in the Akkusativ.",
     "sent_source": "claude"
   }
 ]

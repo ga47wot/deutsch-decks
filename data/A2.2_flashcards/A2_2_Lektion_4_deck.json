@@ -8,14 +8,17 @@
     "de": "der Ausweis",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Ausweise",
     "en": "ID card in general",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Kann ich bitte Ihren Ausweis sehen?",
     "s1_en": "Can I see your ID, please?",
+    "s1_hint": "Ihren Ausweis: Akkusativ masculine (der Ausweis → Ihren Ausweis) — direct object of sehen.",
     "s2_de": "Ohne Ausweis darfst du hier nicht rein.",
     "s2_en": "Without an ID you're not allowed in here.",
+    "s2_hint": "Ohne Ausweis: ohne always takes Akkusativ; no article here, so no ending shows.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Personalausweis",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Personalausweise",
     "en": "ID card (issued by government)",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Mein Personalausweis ist nur noch ein Jahr gültig.",
     "s1_en": "My ID card is only valid for one more year.",
+    "s1_hint": "ein Jahr: a duration without a preposition is in the Akkusativ.",
     "s2_de": "Für die Bank brauchen Sie Ihren Personalausweis.",
     "s2_en": "For the bank you need your ID card.",
+    "s2_hint": "Für die Bank: für always takes Akkusativ (feminine die stays die).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Perso",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Persos",
     "en": "ID card (colloquial)",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Hast du deinen Perso dabei?",
     "s1_en": "Do you have your ID on you?",
+    "s1_hint": "deinen Perso: Akkusativ masculine (der Perso → deinen Perso).",
     "s2_de": "Mein Perso liegt noch zu Hause.",
     "s2_en": "My ID is still at home.",
+    "s2_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "der Führerschein",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Führerscheine",
     "en": "drivers license",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Mein Bruder hat seit Mai einen Führerschein.",
     "s1_en": "My brother has had a driving licence since May.",
+    "s1_hint": "seit Mai: seit + Dativ — started in the past and still going on, so the verb is in the present (hat). · einen Führerschein: Akkusativ masculine (der Führerschein → einen Führerschein).",
     "s2_de": "Den Führerschein habe ich immer im Geldbeutel.",
     "s2_en": "I always keep my driving licence in my wallet.",
+    "s2_hint": "im Geldbeutel: in + Dativ — position (wo?), inside something (im = in dem). · Den Führerschein: Akkusativ masculine object in position 1 — the verb stays second.",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "die Papiere",
     "article": "die",
     "plural": "Plural",
+    "plural_full": "(plural only)",
     "en": "papers / documents",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Ich habe alle Papiere in einer Mappe.",
     "s1_en": "I have all the papers in one folder.",
+    "s1_hint": "in einer Mappe: in + Dativ — position (wo?), inside something (eine → einer).",
     "s2_de": "Bitte bringen Sie Ihre Papiere zum Termin mit.",
     "s2_en": "Please bring your papers to the appointment.",
+    "s2_hint": "zum Termin: zu + Dativ (zum = zu dem) — zu for going to an appointment or event. · mit: prefix of the separable verb mitbringen here, not the preposition mit.",
     "sent_source": "claude"
   },
   {
@@ -103,14 +118,17 @@
     "de": "die Identität",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Identitäten",
     "en": "identity",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Mit dem Ausweis zeigt man seine Identität.",
     "s1_en": "With the ID card you show your identity.",
+    "s1_hint": "Mit dem Ausweis: mit always takes Dativ (der Ausweis → dem Ausweis).",
     "s2_de": "Die Bank prüft die Identität von jedem Kunden.",
     "s2_en": "The bank checks the identity of every customer.",
+    "s2_hint": "von jedem Kunden: von always takes Dativ — von instead of the Genitiv (of every customer); Kunde adds -n outside the Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +140,17 @@
     "de": "das Dokument",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Dokumente",
     "en": "document",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Dieses Dokument müssen Sie unterschreiben.",
     "s1_en": "You have to sign this document.",
+    "s1_hint": "unterschreiben: with the modal verb müssen the infinitive goes to the end; unterschreiben is not separable.",
     "s2_de": "Ich habe das Dokument leider verloren.",
     "s2_en": "Unfortunately I lost the document.",
+    "s2_hint": "verloren: Perfekt participle at the end; verbs with the prefix ver- form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -141,6 +162,7 @@
     "de": "die Krankenkasse",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Krankenkassen",
     "en": "health insurance company",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
@@ -149,6 +171,7 @@
     "s1_en": "My health insurance company doesn't pay for the glasses.",
     "s2_de": "Bei welcher Krankenkasse bist du?",
     "s2_en": "Which health insurance company are you with?",
+    "s2_hint": "Bei welcher Krankenkasse: bei always takes Dativ (welche → welcher) — bei for being with a company or insurer.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +183,17 @@
     "de": "die Krankenversicherung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Krankenversicherungen",
     "en": "health insurance",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "In Deutschland braucht jeder eine Krankenversicherung.",
     "s1_en": "In Germany everyone needs health insurance.",
+    "s1_hint": "In Deutschland: in for being in a country (wo?); no article, so no case shows.",
     "s2_de": "Meine Krankenversicherung kostet 200 Euro im Monat.",
     "s2_en": "My health insurance costs 200 euros a month.",
+    "s2_hint": "im Monat: in + Dativ (im = in dem) — here it means per month.",
     "sent_source": "claude"
   },
   {
@@ -179,14 +205,17 @@
     "de": "die Gesundheitskarte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Gesundheitskarten",
     "en": "health insurance card",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Bitte zeigen Sie mir Ihre Gesundheitskarte.",
     "s1_en": "Please show me your health insurance card.",
+    "s1_hint": "mir: zeigen takes Dativ for the person (ich → mir) and Akkusativ for the thing (Ihre Gesundheitskarte).",
     "s2_de": "Ich habe meine Gesundheitskarte zu Hause vergessen.",
     "s2_en": "I forgot my health insurance card at home.",
+    "s2_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "sent_source": "claude"
   },
   {
@@ -198,14 +227,17 @@
     "de": "das Passbild",
     "article": "das",
     "plural": "-er",
+    "plural_full": "die Passbilder",
     "en": "passport photo",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Für den Ausweis brauche ich ein neues Passbild.",
     "s1_en": "For the ID card I need a new passport photo.",
+    "s1_hint": "Für den Ausweis: für always takes Akkusativ (der Ausweis → den Ausweis).",
     "s2_de": "Auf dem Passbild sehe ich sehr müde aus.",
     "s2_en": "In the passport photo I look very tired.",
+    "s2_hint": "Auf dem Passbild: auf + Dativ — position (wo?); auf for what you see on a photo (das Passbild → dem Passbild). · aus: prefix of the separable verb aussehen, not the preposition aus.",
     "sent_source": "claude"
   },
   {
@@ -217,12 +249,14 @@
     "de": "der Geldschein",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Geldscheine",
     "en": "banknote / paper money",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Haben Sie es kleiner? Ich habe nur einen großen Geldschein.",
     "s1_en": "Do you have it smaller? I only have a large banknote.",
+    "s1_hint": "einen großen Geldschein: Akkusativ masculine (der Geldschein → einen Geldschein); the adjective takes -en.",
     "s2_de": "Der Automat nimmt keine Geldscheine.",
     "s2_en": "The machine doesn't take banknotes.",
     "sent_source": "claude"
@@ -236,12 +270,14 @@
     "de": "das Bargeld",
     "article": "das",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "cash",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Ich bezahle lieber mit Bargeld.",
     "s1_en": "I prefer to pay with cash.",
+    "s1_hint": "mit Bargeld: mit always takes Dativ; no article here, so no ending shows.",
     "s2_de": "Hast du genug Bargeld dabei?",
     "s2_en": "Do you have enough cash on you?",
     "sent_source": "claude"
@@ -255,14 +291,17 @@
     "de": "das Bankkonto",
     "article": "das",
     "plural": "-konten",
+    "plural_full": "die Bankkonten",
     "en": "bank account",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Ich habe mein Bankkonto bei einer Onlinebank.",
     "s1_en": "I have my bank account with an online bank.",
+    "s1_hint": "bei einer Onlinebank: bei always takes Dativ (eine → einer) — bei for at a company or bank.",
     "s2_de": "Für die Arbeit brauchst du ein Bankkonto.",
     "s2_en": "For the job you need a bank account.",
+    "s2_hint": "Für die Arbeit: für always takes Akkusativ (feminine die stays die).",
     "sent_source": "claude"
   },
   {
@@ -274,12 +313,14 @@
     "de": "das Konto",
     "article": "das",
     "plural": "Konten",
+    "plural_full": "die Konten",
     "en": "account",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Auf meinem Konto ist leider kein Geld mehr.",
     "s1_en": "Unfortunately there's no money left in my account.",
+    "s1_hint": "Auf meinem Konto: auf + Dativ — position (wo?); money is auf dem Konto, not in (mein → meinem).",
     "s2_de": "Das Konto ist kostenlos.",
     "s2_en": "The account is free of charge.",
     "sent_source": "claude"
@@ -293,14 +334,17 @@
     "de": "der Geldautomat",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Geldautomaten",
     "en": "cash machine / ATM",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Am Geldautomaten kann man Geld abheben.",
     "s1_en": "At the ATM you can withdraw money.",
+    "s1_hint": "Am Geldautomaten: an + Dativ — position (wo?), at the machine (am = an dem); Automat adds -en outside the Nominativ.",
     "s2_de": "Wo ist hier der nächste Geldautomat?",
     "s2_en": "Where's the nearest ATM around here?",
+    "s2_hint": "der nächste Geldautomat: superlative of nah (nah – näher – nächst-) with the ending -e after der.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +356,17 @@
     "de": "die Bankkarte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Bankkarten",
     "en": "bank card",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Ich habe meine Bankkarte verloren.",
     "s1_en": "I lost my bank card.",
+    "s1_hint": "verloren: Perfekt participle at the end; verbs with the prefix ver- form it without ge-.",
     "s2_de": "Mit der Bankkarte können Sie überall bezahlen.",
     "s2_en": "With the bank card you can pay everywhere.",
+    "s2_hint": "Mit der Bankkarte: mit always takes Dativ (die Bankkarte → der Bankkarte).",
     "sent_source": "claude"
   },
   {
@@ -331,14 +378,17 @@
     "de": "die Girokarte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Girokarten",
     "en": "ATM card",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Mit der Girokarte bezahle ich fast alles.",
     "s1_en": "I pay for almost everything with my debit card.",
+    "s1_hint": "Mit der Girokarte: mit always takes Dativ (die Girokarte → der Girokarte).",
     "s2_de": "Meine neue Girokarte kommt nächste Woche.",
     "s2_en": "My new debit card is coming next week.",
+    "s2_hint": "nächste Woche: a time expression without a preposition is Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -350,12 +400,14 @@
     "de": "die EC-Karte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die EC-Karten",
     "en": "ATM card",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Kann ich mit EC-Karte bezahlen?",
     "s1_en": "Can I pay by debit card?",
+    "s1_hint": "mit EC-Karte: mit always takes Dativ; no article here, so no ending shows.",
     "s2_de": "Meine EC-Karte funktioniert heute nicht.",
     "s2_en": "My debit card isn't working today.",
     "sent_source": "claude"
@@ -369,14 +421,17 @@
     "de": "die Geheimzahl",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Geheimzahlen",
     "en": "pin code",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Ich habe meine Geheimzahl vergessen.",
     "s1_en": "I've forgotten my PIN.",
+    "s1_hint": "vergessen: Perfekt participle at the end; verbs with the prefix ver- form it without ge-.",
     "s2_de": "Sagen Sie niemandem Ihre Geheimzahl.",
     "s2_en": "Don't tell anyone your PIN.",
+    "s2_hint": "niemandem: Dativ — the person you tell something (niemand → niemandem); Ihre Geheimzahl is the Akkusativ object.",
     "sent_source": "claude"
   },
   {
@@ -388,12 +443,14 @@
     "de": "die PIN",
     "article": "die",
     "plural": "-s",
+    "plural_full": "die PINs",
     "en": "pin code",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Bitte geben Sie Ihre PIN ein.",
     "s1_en": "Please enter your PIN.",
+    "s1_hint": "ein: prefix of the separable verb eingeben — it goes to the end; it is not the article ein.",
     "s2_de": "Die PIN hat vier Zahlen.",
     "s2_en": "The PIN has four digits.",
     "sent_source": "claude"
@@ -407,14 +464,17 @@
     "de": "die Verkehrsregel",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Verkehrsregeln",
     "en": "traffic regulation",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "In jedem Land gibt es andere Verkehrsregeln.",
     "s1_en": "Every country has different traffic rules.",
+    "s1_hint": "In jedem Land: in + Dativ — position (wo?), no movement (jedes Land → jedem Land).",
     "s2_de": "Man muss die Verkehrsregeln kennen.",
     "s2_en": "You have to know the traffic rules.",
+    "s2_hint": "kennen: with the modal verb muss the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -426,12 +486,14 @@
     "de": "der Verkehr",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "traffic",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Am Morgen ist hier immer viel Verkehr.",
     "s1_en": "In the morning there's always a lot of traffic here.",
+    "s1_hint": "Am Morgen: an + Dativ for parts of the day (am = an dem).",
     "s2_de": "Der Verkehr war heute wirklich schlimm.",
     "s2_en": "The traffic was really bad today.",
     "sent_source": "claude"
@@ -445,14 +507,17 @@
     "de": "die Regel",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Regeln",
     "en": "rule / regulation",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Das ist eine wichtige Regel.",
     "s1_en": "That's an important rule.",
+    "s1_hint": "eine wichtige Regel: adjective ending -e after eine with a feminine noun in the Nominativ.",
     "s2_de": "In unserer WG gibt es ein paar Regeln.",
     "s2_en": "In our shared flat there are a few rules.",
+    "s2_hint": "In unserer WG: in + Dativ — position (wo?), no movement (unsere → unserer).",
     "sent_source": "claude"
   },
   {
@@ -464,14 +529,17 @@
     "de": "die Notiz",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Notizen",
     "en": "note",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
     "en_source": "book",
     "s1_de": "Ich mache mir eine kurze Notiz.",
     "s1_en": "I'm making a short note.",
+    "s1_hint": "mir: sich etwas machen — the reflexive pronoun is Dativ (mir) because eine kurze Notiz is the Akkusativ object.",
     "s2_de": "Auf dem Tisch liegt eine Notiz für dich.",
     "s2_en": "There's a note for you on the table.",
+    "s2_hint": "Auf dem Tisch: auf + Dativ — position (wo?), no movement; auf for a horizontal surface. · für dich: für always takes Akkusativ (du → dich).",
     "sent_source": "claude"
   },
   {
@@ -483,6 +551,7 @@
     "de": "die Hälfte",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Hälften",
     "en": "half",
     "type": "word",
     "topic": "Dinge in einem Geldbeutel",
@@ -491,6 +560,7 @@
     "s1_en": "We're splitting the bill: everyone pays half.",
     "s2_de": "Die Hälfte von meinem Geld ist schon weg.",
     "s2_en": "Half of my money is already gone.",
+    "s2_hint": "von meinem Geld: von always takes Dativ (mein → meinem) — von instead of the Genitiv (half of my money).",
     "sent_source": "claude"
   },
   {
@@ -508,8 +578,10 @@
     "en_source": "book",
     "s1_de": "Ich hebe am Automaten 100 Euro ab.",
     "s1_en": "I'm withdrawing 100 euros at the machine.",
+    "s1_hint": "am Automaten: an + Dativ — position (wo?), at the machine (am = an dem). · ab: prefix of the separable verb abheben, not a preposition.",
     "s2_de": "Gestern habe ich Geld abgehoben.",
     "s2_en": "Yesterday I withdrew money.",
+    "s2_hint": "abgehoben: participle of the separable verb abheben — ge goes between prefix and verb (ab-ge-hoben).",
     "sent_source": "claude"
   },
   {
@@ -527,8 +599,10 @@
     "en_source": "book",
     "s1_de": "Sieh dir bitte dieses Dokument an.",
     "s1_en": "Please look at this document.",
+    "s1_hint": "dir: sich etwas ansehen (separable: an goes to the end) — reflexive pronoun in the Dativ; dieses Dokument is the Akkusativ object.",
     "s2_de": "Wir haben uns gestern einen Film angesehen.",
     "s2_en": "We watched a film yesterday.",
+    "s2_hint": "uns gestern einen Film angesehen: sich etwas ansehen — reflexive pronoun (Dativ) + Akkusativ object (einen Film, masculine).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +620,10 @@
     "en_source": "book",
     "s1_de": "Zieh bitte eine warme Jacke an.",
     "s1_en": "Please put on a warm jacket.",
+    "s1_hint": "an: prefix of the separable verb anziehen here, not a preposition — it goes to the end.",
     "s2_de": "Was ziehst du morgen an?",
     "s2_en": "What are you wearing tomorrow?",
+    "s2_hint": "an: prefix of the separable verb anziehen here, not a preposition — it goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +641,10 @@
     "en_source": "book",
     "s1_de": "Bitte ziehen Sie die Schuhe aus.",
     "s1_en": "Please take off your shoes.",
+    "s1_hint": "aus: prefix of the separable verb ausziehen here, not the preposition aus — it goes to the end.",
     "s2_de": "Er hat seine Jacke ausgezogen.",
     "s2_en": "He took off his jacket.",
+    "s2_hint": "ausgezogen: participle of the separable verb ausziehen — ge goes between prefix and verb (aus-ge-zogen).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +662,10 @@
     "en_source": "book",
     "s1_de": "Schreib dir die Nummer auf!",
     "s1_en": "Write the number down!",
+    "s1_hint": "auf: prefix of the separable verb aufschreiben here, not the preposition auf — it goes to the end.",
     "s2_de": "Ich habe mir alles aufgeschrieben.",
     "s2_en": "I wrote everything down.",
+    "s2_hint": "mir: sich etwas aufschreiben — the reflexive pronoun is Dativ (mir) because alles is the Akkusativ object.",
     "sent_source": "claude"
   },
   {
@@ -605,6 +685,7 @@
     "s1_en": "I'll quickly fetch my money.",
     "s2_de": "Kannst du bitte die Papiere holen?",
     "s2_en": "Can you fetch the papers, please?",
+    "s2_hint": "holen: with the modal verb kannst the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +703,10 @@
     "en_source": "book",
     "s1_de": "Ich informiere dich morgen.",
     "s1_en": "I'll inform you tomorrow.",
+    "s1_hint": "dich: informieren takes Akkusativ (du → dich).",
     "s2_de": "Die Bank hat mich über die neuen Gebühren informiert.",
     "s2_en": "The bank informed me about the new fees.",
+    "s2_hint": "über die neuen Gebühren: informieren über + Akkusativ is a fixed pair (to inform about).",
     "sent_source": "claude"
   },
   {
@@ -641,8 +724,10 @@
     "en_source": "book",
     "s1_de": "Kannst du mir 20 Euro leihen?",
     "s1_en": "Can you lend me 20 euros?",
+    "s1_hint": "mir: leihen takes Dativ for the person (ich → mir) and Akkusativ for the thing (20 Euro).",
     "s2_de": "Ich habe ihm mein Auto geliehen.",
     "s2_en": "I lent him my car.",
+    "s2_hint": "ihm: leihen takes Dativ for the person (er → ihm) and Akkusativ for the thing (mein Auto).",
     "sent_source": "claude"
   },
   {
@@ -660,8 +745,10 @@
     "en_source": "book",
     "s1_de": "Ich kann mir die PIN nicht merken.",
     "s1_en": "I can't memorise the PIN.",
+    "s1_hint": "mir: sich etwas merken — the reflexive pronoun is Dativ (mir) because die PIN is the Akkusativ object.",
     "s2_de": "Merk dir bitte diese Nummer.",
     "s2_en": "Please memorise this number.",
+    "s2_hint": "dir: sich etwas merken — the reflexive pronoun is Dativ (dir) because diese Nummer is the Akkusativ object.",
     "sent_source": "claude"
   },
   {
@@ -679,8 +766,10 @@
     "en_source": "book",
     "s1_de": "Sie müssen Ihre Identität nachweisen.",
     "s1_en": "You have to prove your identity.",
+    "s1_hint": "nachweisen: with a modal verb (müssen) the separable verb stays in one piece as an infinitive at the end.",
     "s2_de": "Mit dem Dokument kann ich meine Adresse nachweisen.",
     "s2_en": "With the document I can prove my address.",
+    "s2_hint": "Mit dem Dokument: mit always takes Dativ (das Dokument → dem Dokument).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +787,10 @@
     "en_source": "book",
     "s1_de": "Ich spare für ein neues Fahrrad.",
     "s1_en": "I'm saving for a new bike.",
+    "s1_hint": "für ein neues Fahrrad: sparen für + Akkusativ (für always takes Akkusativ); neuter ein … -es.",
     "s2_de": "Wir sparen jeden Monat 100 Euro.",
     "s2_en": "We save 100 euros every month.",
+    "s2_hint": "jeden Monat: a time expression without a preposition is Akkusativ (der Monat → jeden Monat).",
     "sent_source": "claude"
   },
   {
@@ -717,8 +808,10 @@
     "en_source": "book",
     "s1_de": "Ich überweise dir das Geld morgen.",
     "s1_en": "I'll transfer you the money tomorrow.",
+    "s1_hint": "dir das Geld: überweisen takes Dativ for the person (dir) and Akkusativ for the thing (das Geld).",
     "s2_de": "Die Firma hat mir das Geld schon überwiesen.",
     "s2_en": "The company has already transferred me the money.",
+    "s2_hint": "überwiesen: participle without ge- — überweisen is not separable; mir is Dativ (the person who gets the money).",
     "sent_source": "claude"
   },
   {
@@ -736,8 +829,10 @@
     "en_source": "book",
     "s1_de": "Ich vertraue meiner Bank.",
     "s1_en": "I trust my bank.",
+    "s1_hint": "meiner Bank: vertrauen takes Dativ (die Bank → meiner Bank).",
     "s2_de": "Du kannst mir vertrauen.",
     "s2_en": "You can trust me.",
+    "s2_hint": "mir: vertrauen takes Dativ (ich → mir).",
     "sent_source": "claude"
   },
   {
@@ -755,8 +850,10 @@
     "en_source": "book",
     "s1_de": "Was wünschst du dir zum Geburtstag?",
     "s1_en": "What do you wish for for your birthday?",
+    "s1_hint": "zum Geburtstag: zu + Dativ (zum = zu dem) — zu for an occasion (for your birthday). · dir: sich etwas wünschen — the reflexive pronoun is Dativ.",
     "s2_de": "Ich wünsche mir ein neues Handy.",
     "s2_en": "I'd like a new mobile phone.",
+    "s2_hint": "mir: sich etwas wünschen — the reflexive pronoun is Dativ (mir) because ein neues Handy is the Akkusativ object.",
     "sent_source": "claude"
   },
   {
@@ -774,6 +871,7 @@
     "en_source": "book",
     "s1_de": "Das ist ein offizielles Dokument.",
     "s1_en": "That is an official document.",
+    "s1_hint": "ein offizielles Dokument: adjective ending -es after ein with a neuter noun (das Dokument).",
     "s2_de": "Der Termin ist noch nicht offiziell.",
     "s2_en": "The appointment isn't official yet.",
     "sent_source": "claude"
@@ -795,6 +893,7 @@
     "s1_en": "This PIN isn't very safe.",
     "s2_de": "Im Internet ist Bezahlen heute ziemlich sicher.",
     "s2_en": "Paying online is quite safe these days.",
+    "s2_hint": "Im Internet: in + Dativ (im = in dem) — im Internet is the fixed phrase for on the internet.",
     "sent_source": "claude"
   },
   {
@@ -812,8 +911,10 @@
     "en_source": "book",
     "s1_de": "Ich bin noch unsicher, ob ich das machen soll.",
     "s1_en": "I'm still unsure whether I should do that.",
+    "s1_hint": "ob ich das machen soll: verb at the end of the ob clause — the modal soll comes last, after the infinitive.",
     "s2_de": "Diese Zahlung finde ich unsicher.",
     "s2_en": "I find this payment insecure.",
+    "s2_hint": "Diese Zahlung: the Akkusativ object is in position 1, so the verb comes second and the subject ich follows it.",
     "sent_source": "claude"
   }
 ]

@@ -8,14 +8,17 @@
     "de": "der Bericht",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Berichte",
     "en": "report",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Bericht über die Sprachschule war sehr positiv.",
     "s1_en": "The report about the language school was very positive.",
+    "s1_hint": "über die Sprachschule: Bericht über + Akkusativ — über meaning about always takes Akkusativ.",
     "s2_de": "Ich habe einen Bericht über meine Erfahrungen geschrieben.",
     "s2_en": "I wrote a report about my experiences.",
+    "s2_hint": "über meine Erfahrungen: Bericht über + Akkusativ — über meaning about always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "der Druck",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "pressure / stress",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Vor der Prüfung stehen viele Lerner unter Druck.",
     "s1_en": "Before the exam many learners are under pressure.",
+    "s1_hint": "Vor der Prüfung: vor + Dativ — before (time) (die Prüfung → der Prüfung). · unter Druck: fixed expression (unter Druck stehen = to be under pressure) — unter + Dativ, no article.",
     "s2_de": "Ohne Druck lernt man meistens besser.",
     "s2_en": "Without pressure you usually learn better.",
+    "s2_hint": "Ohne Druck: ohne always takes Akkusativ — usually without an article.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Eindruck",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Eindrücke",
     "en": "impression",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Mein erster Eindruck von dem Kurs war ausgezeichnet.",
     "s1_en": "My first impression of the course was excellent.",
+    "s1_hint": "von dem Kurs: Eindruck von + Dativ — von always takes Dativ (der Kurs → dem Kurs).",
     "s2_de": "Ich habe den Eindruck, dass das Tempo zu hoch ist.",
     "s2_en": "I have the impression that the pace is too high.",
+    "s2_hint": "dass das Tempo zu hoch ist: verb at the end of the dass clause; zu here means too, it is not the preposition.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "die Erfahrung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Erfahrungen",
     "en": "experience",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Sie hat gute Erfahrungen mit Intensivkursen gemacht.",
     "s1_en": "She has had good experiences with intensive courses.",
+    "s1_hint": "mit Intensivkursen: Erfahrungen machen mit + Dativ — the -n on Intensivkursen is the Dativ plural ending.",
     "s2_de": "Aus Erfahrung weiß ich, dass Wiederholen wichtig ist.",
     "s2_en": "From experience I know that reviewing is important.",
+    "s2_hint": "Aus Erfahrung: aus always takes Dativ — here aus gives the source or reason (from experience); no article. · dass Wiederholen wichtig ist: verb at the end of the dass clause.",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "der Erfahrungsbericht",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Erfahrungsberichte",
     "en": "testimonial",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Lies dir die Erfahrungsberichte durch, bevor du buchst.",
     "s1_en": "Read through the testimonials before you book.",
+    "s1_hint": "durch: prefix of the separable verb durchlesen at the end of the main clause — not the preposition durch.",
     "s2_de": "In seinem Erfahrungsbericht lobt er die Lehrer.",
     "s2_en": "In his testimonial he praises the teachers.",
+    "s2_hint": "In seinem Erfahrungsbericht: in + Dativ — position (wo?), in a text (der Erfahrungsbericht → seinem Erfahrungsbericht).",
     "sent_source": "claude"
   },
   {
@@ -103,6 +118,7 @@
     "de": "der Fortschritt",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Fortschritte",
     "en": "progress",
     "type": "word",
     "topic": "Nomen",
@@ -111,6 +127,7 @@
     "s1_en": "I'm making progress slowly but surely.",
     "s2_de": "Ohne regelmäßiges Üben sieht man kaum Fortschritte.",
     "s2_en": "Without regular practice you hardly see any progress.",
+    "s2_hint": "Ohne regelmäßiges Üben: ohne always takes Akkusativ — Üben is a verb used as a neuter noun, so the adjective ends in -es.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +139,17 @@
     "de": "die Gebühr",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Gebühren",
     "en": "fee",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Gebühr für den Intensivkurs ist ziemlich hoch.",
     "s1_en": "The fee for the intensive course is quite high.",
+    "s1_hint": "für den Intensivkurs: für always takes Akkusativ (der Intensivkurs → den Intensivkurs).",
     "s2_de": "In der Gebühr sind alle Materialien enthalten.",
     "s2_en": "All materials are included in the fee.",
+    "s2_hint": "In der Gebühr: in + Dativ — position (wo?), included in something (die Gebühr → der Gebühr).",
     "sent_source": "claude"
   },
   {
@@ -141,14 +161,17 @@
     "de": "der Intensivkurs",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Intensivkurse",
     "en": "intensive course",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Intensivkurs findet jeden Tag von neun bis eins statt.",
     "s1_en": "The intensive course takes place every day from nine to one.",
+    "s1_hint": "von neun bis eins: von ... bis for a time span (from ... to) — clock times without Uhr. · jeden Tag: a time expression without a preposition stands in the Akkusativ (der Tag → jeden Tag).",
     "s2_de": "Nach dem Intensivkurs habe ich die B1-Prüfung geschafft.",
     "s2_en": "After the intensive course I passed the B1 exam.",
+    "s2_hint": "Nach dem Intensivkurs: nach + Dativ — after (time) (der Intensivkurs → dem Intensivkurs).",
     "sent_source": "claude"
   },
   {
@@ -160,14 +183,17 @@
     "de": "der Lerntyp",
     "article": "der",
     "plural": "-en",
+    "plural_full": "die Lerntypen",
     "en": "type of learner",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Welcher Lerntyp bist du - eher visuell oder auditiv?",
     "s1_en": "What type of learner are you - more visual or auditory?",
+    "s1_hint": "Welcher Lerntyp: Nominativ after sein (welcher, not welchen).",
     "s2_de": "Nicht jeder Kurs eignet sich für jeden Lerntyp.",
     "s2_en": "Not every course is suitable for every type of learner.",
+    "s2_hint": "für jeden Lerntyp: sich eignen für + Akkusativ is a fixed pair (der Lerntyp → jeden Lerntyp).",
     "sent_source": "claude"
   },
   {
@@ -179,12 +205,14 @@
     "de": "der Nachteil",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Nachteile",
     "en": "disadvantage",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der einzige Nachteil des Kurses ist der Zeitdruck.",
     "s1_en": "The only disadvantage of the course is the time pressure.",
+    "s1_hint": "des Kurses: Genitiv (of the course) — der Kurs → des Kurses, with -es on the noun.",
     "s2_de": "Onlinekurse haben Vorteile, aber auch Nachteile.",
     "s2_en": "Online courses have advantages but also disadvantages.",
     "sent_source": "claude"
@@ -198,14 +226,17 @@
     "de": "das Niveau",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Niveaus",
     "en": "level",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Kurs ist für mein Niveau leider zu schwer.",
     "s1_en": "Unfortunately the course is too hard for my level.",
+    "s1_hint": "für mein Niveau: für always takes Akkusativ. · zu schwer: zu = too (adverb), not the preposition zu.",
     "s2_de": "Auf welchem Niveau lernst du gerade - A2 oder B1?",
     "s2_en": "At what level are you currently learning - A2 or B1?",
+    "s2_hint": "Auf welchem Niveau: auf + Dativ — position on a level (wo?), no movement (das Niveau → welchem Niveau).",
     "sent_source": "claude"
   },
   {
@@ -217,14 +248,17 @@
     "de": "die Meinung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Meinungen",
     "en": "opinion",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Meiner Meinung nach lohnt sich der Kurs auf jeden Fall.",
     "s1_en": "In my opinion the course is definitely worth it.",
+    "s1_hint": "Meiner Meinung nach: fixed expression (in my opinion) — nach + Dativ, here placed after the noun. · auf jeden Fall: fixed expression (definitely) — auf + Akkusativ, not a location.",
     "s2_de": "Deine Meinung zu dem Thema würde mich interessieren.",
     "s2_en": "Your opinion on the topic would interest me.",
+    "s2_hint": "zu dem Thema: Meinung zu + Dativ — zu always takes Dativ; here zu means on / about a topic. · würde mich interessieren: Konjunktiv II with würde + infinitive (would interest me).",
     "sent_source": "claude"
   },
   {
@@ -236,14 +270,17 @@
     "de": "das Talent",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Talente",
     "en": "talent",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Man braucht kein Talent, sondern Disziplin.",
     "s1_en": "You don't need talent, but discipline.",
+    "s1_hint": "sondern: after a negation (kein) German uses sondern for but rather, not aber.",
     "s2_de": "Sie hat ein echtes Talent für Sprachen.",
     "s2_en": "She has a real talent for languages.",
+    "s2_hint": "für Sprachen: Talent für + Akkusativ — für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -255,14 +292,17 @@
     "de": "das Tempo",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Tempos",
     "en": "speed / pace",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Das Tempo im Intensivkurs ist ziemlich hoch.",
     "s1_en": "The pace in the intensive course is quite high.",
+    "s1_hint": "im Intensivkurs: in + Dativ (im = in dem) — position (wo?), in a course.",
     "s2_de": "Jeder sollte in seinem eigenen Tempo lernen dürfen.",
     "s2_en": "Everyone should be allowed to learn at their own pace.",
+    "s2_hint": "in seinem eigenen Tempo: in + Dativ — manner (at his own pace), no movement (das Tempo → seinem eigenen Tempo).",
     "sent_source": "claude"
   },
   {
@@ -274,14 +314,17 @@
     "de": "die Ursache",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Ursachen",
     "en": "cause / reason",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Ursache für seine Probleme war der Zeitdruck.",
     "s1_en": "The cause of his problems was the time pressure.",
+    "s1_hint": "für seine Probleme: Ursache für + Akkusativ — für always takes Akkusativ.",
     "s2_de": "Man sollte zuerst die Ursache des Fehlers finden.",
     "s2_en": "You should first find the cause of the mistake.",
+    "s2_hint": "des Fehlers: Genitiv (of the mistake) — der Fehler → des Fehlers, with -s on the noun.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +336,17 @@
     "de": "der Vorteil",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Vorteile",
     "en": "advantage",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der größte Vorteil ist das kleine Lerntempo der Gruppe.",
     "s1_en": "The biggest advantage is the group's small learning pace.",
+    "s1_hint": "der Gruppe: Genitiv (of the group) — die Gruppe → der Gruppe.",
     "s2_de": "Ein Zertifikat bringt viele Vorteile bei der Jobsuche.",
     "s2_en": "A certificate brings many advantages in the job search.",
+    "s2_hint": "bei der Jobsuche: bei always takes Dativ (die Jobsuche → der Jobsuche) — bei + activity means during / when doing it.",
     "sent_source": "claude"
   },
   {
@@ -312,14 +358,17 @@
     "de": "die Wahl",
     "article": "die",
     "plural": "-",
+    "plural_full": "die Wahlen",
     "en": "choice",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Bei so vielen Kursen fällt die Wahl schwer.",
     "s1_en": "With so many courses the choice is difficult.",
+    "s1_hint": "Bei so vielen Kursen: bei always takes Dativ (Dativ plural: vielen Kursen) — here bei means with / given.",
     "s2_de": "Ich hatte keine andere Wahl, als den Kurs zu wechseln.",
     "s2_en": "I had no other choice but to change the course.",
+    "s2_hint": "als den Kurs zu wechseln: keine andere Wahl, als + zu + infinitive (no choice but to) — zu is not a preposition here.",
     "sent_source": "claude"
   },
   {
@@ -331,14 +380,17 @@
     "de": "die Werbung",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "advertisement",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Werbung verspricht schnelle Fortschritte.",
     "s1_en": "The advertisement promises fast progress.",
+    "s1_hint": "schnelle Fortschritte: adjective ending -e in the plural without an article (Akkusativ).",
     "s2_de": "Glaub nicht alles, was in der Werbung steht.",
     "s2_en": "Don't believe everything the advertisement says.",
+    "s2_hint": "in der Werbung: in + Dativ — position (wo?) (die Werbung → der Werbung). · was in der Werbung steht: relative clause with was after alles — verb at the end.",
     "sent_source": "claude"
   },
   {
@@ -350,14 +402,17 @@
     "de": "der Zeitdruck",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "time pressure",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Unter Zeitdruck mache ich viel mehr Fehler.",
     "s1_en": "Under time pressure I make many more mistakes.",
+    "s1_hint": "Unter Zeitdruck: fixed expression (under time pressure) — unter + Dativ, no article.",
     "s2_de": "Wegen des Zeitdrucks konnte er kaum wiederholen.",
     "s2_en": "Because of the time pressure he could hardly review.",
+    "s2_hint": "Wegen des Zeitdrucks: wegen + Genitiv (because of) — der Zeitdruck → des Zeitdrucks.",
     "sent_source": "claude"
   },
   {
@@ -369,14 +424,17 @@
     "de": "das Zertifikat",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Zertifikate",
     "en": "certificate",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Nach der Prüfung erhält man ein offizielles Zertifikat.",
     "s1_en": "After the exam you receive an official certificate.",
+    "s1_hint": "Nach der Prüfung: nach + Dativ — after (time) (die Prüfung → der Prüfung).",
     "s2_de": "Für das Visum braucht sie ein B1-Zertifikat.",
     "s2_en": "For the visa she needs a B1 certificate.",
+    "s2_hint": "Für das Visum: für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -394,8 +452,10 @@
     "en_source": "book",
     "s1_de": "Gib nicht auf, auch wenn es schwer ist!",
     "s1_en": "Don't give up, even if it's hard!",
+    "s1_hint": "auf: prefix of the separable verb aufgeben — it goes to the end of the clause (not the preposition auf).",
     "s2_de": "Er hat den Kurs nach zwei Wochen aufgegeben.",
     "s2_en": "He quit the course after two weeks.",
+    "s2_hint": "nach zwei Wochen: nach + Dativ — after (time).",
     "sent_source": "claude"
   },
   {
@@ -413,8 +473,10 @@
     "en_source": "book",
     "s1_de": "Die Lehrerin beantwortet jede Frage geduldig.",
     "s1_en": "The teacher patiently answers every question.",
+    "s1_hint": "jede Frage: beantworten takes a direct Akkusativ object without a preposition (compare antworten auf + Akkusativ).",
     "s2_de": "Ich habe die E-Mail der Sprachschule noch nicht beantwortet.",
     "s2_en": "I haven't answered the language school's email yet.",
+    "s2_hint": "der Sprachschule: Genitiv (of the language school) — die Sprachschule → der Sprachschule.",
     "sent_source": "claude"
   },
   {
@@ -432,8 +494,10 @@
     "en_source": "book",
     "s1_de": "Dieser Kurs eignet sich besonders für Anfänger.",
     "s1_en": "This course is especially suitable for beginners.",
+    "s1_hint": "für Anfänger: sich eignen für + Akkusativ is a fixed pair.",
     "s2_de": "Das Lehrbuch eignet sich nicht für meinen Lerntyp.",
     "s2_en": "The textbook isn't suitable for my type of learner.",
+    "s2_hint": "für meinen Lerntyp: sich eignen für + Akkusativ is a fixed pair (der Lerntyp → meinen Lerntyp).",
     "sent_source": "claude"
   },
   {
@@ -451,8 +515,10 @@
     "en_source": "book",
     "s1_de": "Am Anfang konnte ich dem Unterricht kaum folgen.",
     "s1_en": "At the beginning I could hardly follow the lessons.",
+    "s1_hint": "Am Anfang: an + Dativ (am = an dem) — fixed time expression (at the beginning). · dem Unterricht: folgen takes Dativ (der Unterricht → dem Unterricht).",
     "s2_de": "Folgen Sie einfach den Anweisungen im Buch.",
     "s2_en": "Just follow the instructions in the book.",
+    "s2_hint": "den Anweisungen: folgen takes Dativ — den with -n on the noun is Dativ plural. · im Buch: in + Dativ (im = in dem) — position (wo?).",
     "sent_source": "claude"
   },
   {
@@ -472,6 +538,7 @@
     "s1_en": "The school kept its promise.",
     "s2_de": "Er hält immer, was er verspricht.",
     "s2_en": "He always keeps what he promises.",
+    "s2_hint": "was er verspricht: relative clause with was (what) — verb at the end.",
     "sent_source": "claude"
   },
   {
@@ -489,8 +556,10 @@
     "en_source": "book",
     "s1_de": "Der Intensivkurs hat sich für mich wirklich gelohnt.",
     "s1_en": "The intensive course was really worth it for me.",
+    "s1_hint": "für mich: sich lohnen für + Akkusativ (ich → mich) — für always takes Akkusativ.",
     "s2_de": "Es lohnt sich, jeden Tag ein bisschen zu üben.",
     "s2_en": "It's worthwhile to practise a little every day.",
+    "s2_hint": "zu üben: zu + infinitive after es lohnt sich — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -508,8 +577,10 @@
     "en_source": "book",
     "s1_de": "Ich bin sicher, dass du die Prüfung schaffst.",
     "s1_en": "I'm sure you'll pass the exam.",
+    "s1_hint": "dass du die Prüfung schaffst: verb at the end of the dass clause.",
     "s2_de": "Sie hat es geschafft, in sechs Monaten B1 zu erreichen.",
     "s2_en": "She managed to reach B1 in six months.",
+    "s2_hint": "in sechs Monaten: in + Dativ for a time span (within six months) — the -n on Monaten is Dativ plural. · zu erreichen: zu + infinitive after es schaffen — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +598,10 @@
     "en_source": "book",
     "s1_de": "Das Lehrbuch kann man innerhalb von zwei Wochen umtauschen.",
     "s1_en": "You can exchange the textbook within two weeks.",
+    "s1_hint": "innerhalb von zwei Wochen: innerhalb (within) + von + Dativ — the usual form when there is no article to show the Genitiv.",
     "s2_de": "Ich habe den Gutschein gegen einen Onlinekurs umgetauscht.",
     "s2_en": "I exchanged the voucher for an online course.",
+    "s2_hint": "gegen einen Onlinekurs: umtauschen gegen + Akkusativ (exchange for) — gegen always takes Akkusativ (der Onlinekurs → einen Onlinekurs).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +619,10 @@
     "en_source": "book",
     "s1_de": "Versuch, jeden Tag zehn neue Wörter zu lernen.",
     "s1_en": "Try to learn ten new words every day.",
+    "s1_hint": "zu lernen: zu + infinitive after versuchen — not the preposition zu.",
     "s2_de": "Ich habe versucht, dem Tempo zu folgen.",
     "s2_en": "I tried to follow the pace.",
+    "s2_hint": "dem Tempo zu folgen: folgen takes Dativ (das Tempo → dem Tempo); zu + infinitive after versuchen.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +640,10 @@
     "en_source": "book",
     "s1_de": "Die Werbung verspricht mehr, als der Kurs hält.",
     "s1_en": "The advertisement promises more than the course delivers.",
+    "s1_hint": "mehr, als der Kurs hält: comparative + als (than) — als starts a clause here, so the verb goes to the end.",
     "s2_de": "Ich verspreche dir, dass ich dir beim Lernen helfe.",
     "s2_en": "I promise you that I'll help you with studying.",
+    "s2_hint": "beim Lernen: bei + Dativ (beim = bei dem) — helfen bei + verb used as a noun (help with learning). · dir: versprechen and helfen both take Dativ for the person (du → dir).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +661,10 @@
     "en_source": "book",
     "s1_de": "Vier Stunden Unterricht pro Tag sind ziemlich anstrengend.",
     "s1_en": "Four hours of lessons per day are quite exhausting.",
+    "s1_hint": "pro Tag: pro (per) is used without an article.",
     "s2_de": "So anstrengend der Kurs war, so viel habe ich gelernt.",
     "s2_en": "As exhausting as the course was, I learned that much.",
+    "s2_hint": "So anstrengend der Kurs war: so + adjective opening a clause (as exhausting as it was) — verb at the end.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +682,10 @@
     "en_source": "book",
     "s1_de": "Der Kurs ist gut, außerdem sind die Gebühren fair.",
     "s1_en": "The course is good; moreover, the fees are fair.",
+    "s1_hint": "außerdem sind die Gebühren: after außerdem the verb comes directly (position 2), then the subject.",
     "s2_de": "Außerdem bekommt man am Ende ein Zertifikat.",
     "s2_en": "Moreover, you get a certificate at the end.",
+    "s2_hint": "am Ende: an + Dativ (am = an dem) — fixed time expression (at the end).",
     "sent_source": "claude"
   },
   {
@@ -622,8 +703,10 @@
     "en_source": "book",
     "s1_de": "Die Lehrer an dieser Schule sind ausgezeichnet.",
     "s1_en": "The teachers at this school are excellent.",
+    "s1_hint": "an dieser Schule: an + Dativ — position (wo?); an for teachers and pupils of a school (die Schule → dieser Schule).",
     "s2_de": "Sie hat die Prüfung mit einem ausgezeichneten Ergebnis bestanden.",
     "s2_en": "She passed the exam with an excellent result.",
+    "s2_hint": "mit einem ausgezeichneten Ergebnis: mit always takes Dativ (das Ergebnis → einem Ergebnis); the adjective ends in -en in the Dativ.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +724,10 @@
     "en_source": "book",
     "s1_de": "Ich höre Podcasts und lerne dabei neue Wörter.",
     "s1_en": "I listen to podcasts and thereby learn new words.",
+    "s1_hint": "dabei: da + bei = while doing that — it stands for bei + the activity just mentioned.",
     "s2_de": "Er arbeitet Vollzeit und macht dabei noch einen Abendkurs.",
     "s2_en": "He works full-time and does an evening course at the same time.",
+    "s2_hint": "dabei: da + bei = while doing that — it stands for bei + the activity just mentioned.",
     "sent_source": "claude"
   },
   {
@@ -660,8 +745,10 @@
     "en_source": "book",
     "s1_de": "Der einzige Nachteil ist der hohe Preis.",
     "s1_en": "The only disadvantage is the high price.",
+    "s1_hint": "der hohe Preis: Nominativ after sein (der, not den); hoch loses its c before an ending (hoch → hohe).",
     "s2_de": "Sie war die einzige Anfängerin im Kurs.",
     "s2_en": "She was the only beginner in the course.",
+    "s2_hint": "im Kurs: in + Dativ (im = in dem) — position (wo?), in a course.",
     "sent_source": "claude"
   },
   {
@@ -679,8 +766,10 @@
     "en_source": "book",
     "s1_de": "Nach ein paar Wochen sieht man erste Fortschritte.",
     "s1_en": "After a few weeks you see the first progress.",
+    "s1_hint": "Nach ein paar Wochen: nach + Dativ — after (time); ein paar (a few) never changes its form.",
     "s2_de": "Ich habe noch ein paar Fragen zum Kurs.",
     "s2_en": "I still have a few questions about the course.",
+    "s2_hint": "zum Kurs: zu + Dativ (zum = zu dem) — Fragen zu = questions about a topic.",
     "sent_source": "claude"
   },
   {
@@ -698,8 +787,10 @@
     "en_source": "book",
     "s1_de": "Am Anfang habe ich kaum etwas verstanden.",
     "s1_en": "At the beginning I hardly understood anything.",
+    "s1_hint": "Am Anfang: an + Dativ (am = an dem) — fixed time expression (at the beginning).",
     "s2_de": "Es gibt kaum einen besseren Kurs in dieser Stadt.",
     "s2_en": "There's hardly a better course in this city.",
+    "s2_hint": "in dieser Stadt: in + Dativ — position (wo?) (die Stadt → dieser Stadt). · einen besseren Kurs: es gibt takes Akkusativ (der Kurs → einen besseren Kurs).",
     "sent_source": "claude"
   },
   {
@@ -717,8 +808,10 @@
     "en_source": "book",
     "s1_de": "Ist es möglich, den Kurs online zu machen?",
     "s1_en": "Is it possible to do the course online?",
+    "s1_hint": "den Kurs online zu machen: zu + infinitive after es ist möglich — not the preposition zu.",
     "s2_de": "Ein Wechsel des Niveaus ist jederzeit möglich.",
     "s2_en": "Changing levels is possible at any time.",
+    "s2_hint": "des Niveaus: Genitiv (of the level) — das Niveau → des Niveaus, with -s on the noun.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +829,10 @@
     "en_source": "book",
     "s1_de": "Ohne Übung ist es unmöglich, flüssig zu sprechen.",
     "s1_en": "Without practice it's impossible to speak fluently.",
+    "s1_hint": "Ohne Übung: ohne always takes Akkusativ — usually without an article. · flüssig zu sprechen: zu + infinitive after es ist unmöglich — not the preposition zu.",
     "s2_de": "Es ist doch nicht unmöglich, B1 in einem Jahr zu schaffen.",
     "s2_en": "It's not impossible to reach B1 in one year.",
+    "s2_hint": "in einem Jahr: in + Dativ for a time span (within a year) (das Jahr → einem Jahr). · zu schaffen: zu + infinitive after es ist (nicht) unmöglich — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +850,10 @@
     "en_source": "book",
     "s1_de": "Sie hat unglaubliche Fortschritte gemacht.",
     "s1_en": "She has made unbelievable progress.",
+    "s1_hint": "unglaubliche Fortschritte: adjective ending -e in the plural without an article (Akkusativ).",
     "s2_de": "Es ist unglaublich, wie schnell der Kurs voll war.",
     "s2_en": "It's unbelievable how quickly the course filled up.",
+    "s2_hint": "wie schnell der Kurs voll war: indirect question with wie — verb at the end.",
     "sent_source": "claude"
   },
   {
@@ -774,8 +871,10 @@
     "en_source": "book",
     "s1_de": "Der Kurs war teuer, aber zumindest hat er sich gelohnt.",
     "s1_en": "The course was expensive, but at least it was worth it.",
+    "s1_hint": "zumindest hat er: zumindest is in first position, so the verb comes next and the subject after it (aber does not count as a position).",
     "s2_de": "Man sollte zumindest eine halbe Stunde pro Tag üben.",
     "s2_en": "You should practise at least half an hour per day.",
+    "s2_hint": "pro Tag: pro (per) is used without an article. · eine halbe Stunde: a length of time without a preposition stands in the Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -793,8 +892,10 @@
     "en_source": "book",
     "s1_de": "Der Preis ist für diese Qualität in Ordnung.",
     "s1_en": "The price is okay for this quality.",
+    "s1_hint": "für diese Qualität: für always takes Akkusativ — here für means considering. · in Ordnung: fixed expression (okay) — no article, not a location.",
     "s2_de": "Ist es in Ordnung, wenn ich später komme?",
     "s2_en": "Is it all right if I come later?",
+    "s2_hint": "in Ordnung: fixed expression (okay) — no article, not a location. · wenn ich später komme: verb at the end of the wenn clause.",
     "sent_source": "claude"
   },
   {
@@ -812,8 +913,10 @@
     "en_source": "book",
     "s1_de": "Der Kurs kostet 300 bzw. 250 Euro mit Rabatt.",
     "s1_en": "The course costs 300 or 250 euros with a discount.",
+    "s1_hint": "mit Rabatt: mit always takes Dativ — no article here, so no case ending is visible.",
     "s2_de": "Man lernt vormittags bzw. abends, je nach Kurs.",
     "s2_en": "You study in the mornings or evenings, depending on the course.",
+    "s2_hint": "je nach Kurs: je nach + Dativ = depending on — fixed expression, here without an article.",
     "sent_source": "claude"
   },
   {
@@ -831,8 +934,10 @@
     "en_source": "book",
     "s1_de": "Der Kurs dauert ca. drei Monate.",
     "s1_en": "The course lasts approximately three months.",
+    "s1_hint": "drei Monate: a length of time without a preposition stands in the Akkusativ (so no -n on Monate).",
     "s2_de": "Im Kurs sind ca. zwölf Teilnehmer.",
     "s2_en": "There are approximately twelve participants in the course.",
+    "s2_hint": "Im Kurs: in + Dativ (im = in dem) — position (wo?), in a course.",
     "sent_source": "claude"
   },
   {
@@ -850,8 +955,10 @@
     "en_source": "book",
     "s1_de": "Ich habe den Eindruck, dass sich das Lernen lohnt.",
     "s1_en": "I have the impression that the studying is worth it.",
+    "s1_hint": "dass sich das Lernen lohnt: verb at the end of the dass clause; the reflexive pronoun sich comes right after dass.",
     "s2_de": "Sie hatte den Eindruck, dass das Tempo zu hoch war.",
     "s2_en": "She had the impression that the pace was too high.",
+    "s2_hint": "dass das Tempo zu hoch war: verb at the end of the dass clause; zu here means too, it is not the preposition.",
     "sent_source": "claude"
   },
   {
@@ -869,8 +976,10 @@
     "en_source": "book",
     "s1_de": "Ich hatte keine andere Wahl, als den Kurs zu verschieben.",
     "s1_en": "I had no other choice but to postpone the course.",
+    "s1_hint": "als den Kurs zu verschieben: keine andere Wahl, als + zu + infinitive (no choice but to) — zu is not a preposition here.",
     "s2_de": "Wenn du das Zertifikat brauchst, hast du keine Wahl.",
     "s2_en": "If you need the certificate, you have no choice.",
+    "s2_hint": "Wenn du das Zertifikat brauchst: verb at the end of the wenn clause; the main clause then starts with its verb (hast du).",
     "sent_source": "claude"
   },
   {
@@ -888,8 +997,10 @@
     "en_source": "book",
     "s1_de": "Ehrlich gesagt war mir der Kurs zu anstrengend.",
     "s1_en": "To be honest, the course was too exhausting for me.",
+    "s1_hint": "mir: Dativ for the person who finds something too much (mir zu anstrengend = too exhausting for me).",
     "s2_de": "Ehrlich gesagt habe ich kaum Zeit zum Wiederholen.",
     "s2_en": "To be honest, I hardly have time to review.",
+    "s2_hint": "zum Wiederholen: zu + Dativ (zum = zu dem) + verb used as a noun — Zeit zum = time for doing something.",
     "sent_source": "claude"
   },
   {
@@ -907,8 +1018,10 @@
     "en_source": "book",
     "s1_de": "Meiner Meinung nach ist der Preis gerechtfertigt.",
     "s1_en": "In my opinion the price is justified.",
+    "s1_hint": "Meiner Meinung nach: fixed expression (in my opinion) — nach + Dativ, here placed after the noun.",
     "s2_de": "Meiner Meinung nach lernt man in kleinen Gruppen besser.",
     "s2_en": "In my opinion you learn better in small groups.",
+    "s2_hint": "Meiner Meinung nach: fixed expression (in my opinion) — nach + Dativ, here placed after the noun. · in kleinen Gruppen: in + Dativ plural (kleinen) — position (wo?), no movement.",
     "sent_source": "claude"
   },
   {
@@ -926,8 +1039,10 @@
     "en_source": "book",
     "s1_de": "Ein Abendkurs kommt für mich nicht infrage.",
     "s1_en": "An evening course is not an option for me.",
+    "s1_hint": "für mich: infrage kommen für + Akkusativ (ich → mich) — für always takes Akkusativ.",
     "s2_de": "Welche Kurse kommen für dich infrage?",
     "s2_en": "Which courses are an option for you?",
+    "s2_hint": "für dich: infrage kommen für + Akkusativ (du → dich) — für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -945,8 +1060,10 @@
     "en_source": "book",
     "s1_de": "Ich habe es eilig, weil der Kurs gleich beginnt.",
     "s1_en": "I'm in a hurry because the course starts soon.",
+    "s1_hint": "weil der Kurs gleich beginnt: verb at the end of the weil clause.",
     "s2_de": "Wer es eilig hat, sollte einen Intensivkurs wählen.",
     "s2_en": "Those who are in a hurry should choose an intensive course.",
+    "s2_hint": "Wer es eilig hat: wer clause (whoever) — the verb goes to the end; the main clause then starts with its verb (sollte).",
     "sent_source": "claude"
   },
   {
@@ -964,8 +1081,10 @@
     "en_source": "book",
     "s1_de": "Die Lehrerin nimmt Rücksicht auf langsamere Lerner.",
     "s1_en": "The teacher shows consideration for slower learners.",
+    "s1_hint": "auf langsamere Lerner: Rücksicht nehmen auf + Akkusativ is a fixed pair — the ending -e on langsamere shows Akkusativ plural.",
     "s2_de": "Man sollte Rücksicht auf die anderen Teilnehmer nehmen.",
     "s2_en": "You should show consideration for the other participants.",
+    "s2_hint": "auf die anderen Teilnehmer: Rücksicht nehmen auf + Akkusativ is a fixed pair (die = Akkusativ plural; Dativ would be den).",
     "sent_source": "claude"
   },
   {
@@ -983,8 +1102,10 @@
     "en_source": "book",
     "s1_de": "Wir üben Lesen, Hören, Schreiben usw.",
     "s1_en": "We practise reading, listening, writing and so on.",
+    "s1_hint": "Lesen, Hören, Schreiben: verbs used as nouns are neuter and written with a capital letter.",
     "s2_de": "Im Preis sind Bücher, Tests usw. enthalten.",
     "s2_en": "Books, tests and so on are included in the price.",
+    "s2_hint": "Im Preis: in + Dativ (im = in dem) — position (wo?), included in something.",
     "sent_source": "claude"
   },
   {
@@ -1002,8 +1123,10 @@
     "en_source": "book",
     "s1_de": "Der Kurs deckt Grammatik, Wortschatz etc. ab.",
     "s1_en": "The course covers grammar, vocabulary etc.",
+    "s1_hint": "ab: prefix of the separable verb abdecken — it goes to the end of the clause (not the preposition ab).",
     "s2_de": "Man braucht Stifte, Papier etc. für den Unterricht.",
     "s2_en": "You need pens, paper etc. for the lessons.",
+    "s2_hint": "für den Unterricht: für always takes Akkusativ (der Unterricht → den Unterricht).",
     "sent_source": "claude"
   },
   {
@@ -1021,8 +1144,10 @@
     "en_source": "book",
     "s1_de": "Es gibt viele Lernwege, z.B. Podcasts oder Serien.",
     "s1_en": "There are many ways to learn, e.g. podcasts or series.",
+    "s1_hint": "z.B.: short for zum Beispiel — a fixed expression (zum = zu dem), not a direction.",
     "s2_de": "Manche Kurse, z.B. der Intensivkurs, finden täglich statt.",
     "s2_en": "Some courses, e.g. the intensive course, take place daily.",
+    "s2_hint": "z.B.: short for zum Beispiel — a fixed expression (zum = zu dem), not a direction. · statt: prefix of the separable verb stattfinden at the end — not the preposition statt.",
     "sent_source": "claude"
   }
 ]

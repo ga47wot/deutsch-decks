@@ -8,14 +8,17 @@
     "de": "die Allergie gegen + Akk",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Allergien",
     "en": "allergy (to)",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Meine Kollegin hat eine Allergie gegen Nüsse, deshalb koche ich ohne.",
     "s1_en": "My colleague has a nut allergy, so I cook without them.",
+    "s1_hint": "gegen Nüsse: Allergie gegen + Akkusativ is a fixed pair — gegen always takes Akkusativ. · deshalb koche ich: after deshalb the verb comes directly (verb in position 2).",
     "s2_de": "Wusstest du, dass er eine Allergie gegen Katzen hat?",
     "s2_en": "Did you know that he has an allergy to cats?",
+    "s2_hint": "gegen Katzen: Allergie gegen + Akkusativ is a fixed pair — gegen always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "die Blume",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Blumen",
     "en": "flower",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Als Gastgeschenk bringen viele Deutsche Blumen mit.",
     "s1_en": "As a host gift many Germans bring flowers.",
+    "s1_hint": "mit: prefix of the separable verb mitbringen — it goes to the end of the clause (not the preposition mit).",
     "s2_de": "Er hat seiner Gastgeberin einen Strauß Blumen geschenkt.",
     "s2_en": "He gave his hostess a bouquet of flowers.",
+    "s2_hint": "seiner Gastgeberin: Dativ for the person who receives something (schenken + Dativ person + Akkusativ thing).",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "die Einladung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Einladungen",
     "en": "invitation",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Ich habe die Einladung angenommen, obwohl ich wenig Zeit habe.",
     "s1_en": "I accepted the invitation although I have little time.",
+    "s1_hint": "obwohl ich wenig Zeit habe: verb at the end of the obwohl clause.",
     "s2_de": "Vielen Dank für die Einladung zum Abendessen!",
     "s2_en": "Thank you very much for the invitation to dinner!",
+    "s2_hint": "für die Einladung: für always takes Akkusativ. · zum Abendessen: Einladung zu + Dativ is a fixed pair (zum = zu dem) — zu for an event or activity.",
     "sent_source": "claude"
   },
   {
@@ -65,14 +74,17 @@
     "de": "der Gast",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Gäste",
     "en": "guest",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Die Gäste sollten pünktlich kommen, weil das in Deutschland üblich ist.",
     "s1_en": "Guests should arrive on time because that's customary in Germany.",
+    "s1_hint": "in Deutschland: in + Dativ — position (wo?); a country name without an article shows no case ending. · weil das in Deutschland üblich ist: verb at the end of the weil clause.",
     "s2_de": "Als Gast bringt man meistens eine Kleinigkeit mit.",
     "s2_en": "As a guest you usually bring a little something.",
+    "s2_hint": "Als Gast: als + noun without article = in the role of (as a guest) — same case as the word it refers to (man, Nominativ).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +96,17 @@
     "de": "der Gastgeber",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Gastgeber",
     "en": "host",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Der Gastgeber hat das ganze Essen selbst zubereitet.",
     "s1_en": "The host prepared all the food himself.",
+    "s1_hint": "zubereitet: Partizip of the separable verb zubereiten — no ge-, because bereiten already has the prefix be-.",
     "s2_de": "Ein guter Gastgeber kümmert sich um seine Gäste.",
     "s2_en": "A good host looks after his guests.",
+    "s2_hint": "um seine Gäste: sich kümmern um + Akkusativ is a fixed pair — um always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -103,14 +118,17 @@
     "de": "die Haustür",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Haustüren",
     "en": "front door",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "An der Haustür zieht man in vielen Familien die Schuhe aus.",
     "s1_en": "At the front door you take your shoes off in many families.",
+    "s1_hint": "An der Haustür: an + Dativ — position (wo?); an for being right at a door or edge. · in vielen Familien: in + Dativ plural (vielen) — position (wo?), no movement.",
     "s2_de": "Er hat mich bis zur Haustür begleitet.",
     "s2_en": "He accompanied me to the front door.",
+    "s2_hint": "bis zur Haustür: bis zu + Dativ (zur = zu der) — as far as a place; the Dativ comes from zu.",
     "sent_source": "claude"
   },
   {
@@ -122,6 +140,7 @@
     "de": "das Muss",
     "article": "das",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "necessity / must",
     "type": "word",
     "topic": "Nomen",
@@ -130,6 +149,7 @@
     "s1_en": "A host gift isn't a must, but it's customary.",
     "s2_de": "Pünktlichkeit ist bei Geschäftsterminen ein absolutes Muss.",
     "s2_en": "Punctuality is an absolute must at business appointments.",
+    "s2_hint": "bei Geschäftsterminen: bei always takes Dativ (the -n on Geschäftsterminen is the Dativ plural ending) — bei = at / on the occasion of.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +161,17 @@
     "de": "die Praline",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Pralinen",
     "en": "chocolate praline",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Statt Blumen kann man auch eine Schachtel Pralinen mitbringen.",
     "s1_en": "Instead of flowers you can also bring a box of pralines.",
+    "s1_hint": "Statt Blumen: statt = instead of, normally + Genitiv — there is no article here, so no case ending is visible.",
     "s2_de": "Die Pralinen, die du mitgebracht hast, waren sehr lecker.",
     "s2_en": "The pralines you brought were very tasty.",
+    "s2_hint": "die du mitgebracht hast: relative clause — die refers to Pralinen (plural), and the verb goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +183,17 @@
     "de": "die Pünktlichkeit",
     "article": "die",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "punctuality",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Pünktlichkeit spielt in Deutschland eine große Rolle.",
     "s1_en": "Punctuality plays a big role in Germany.",
+    "s1_hint": "in Deutschland: in + Dativ — position (wo?); a country name without an article shows no case ending.",
     "s2_de": "Obwohl er Pünktlichkeit wichtig findet, kommt er oft zu spät.",
     "s2_en": "Although he thinks punctuality is important, he's often late.",
+    "s2_hint": "Obwohl er Pünktlichkeit wichtig findet: verb at the end of the obwohl clause; the main clause then starts with its verb (kommt er). · zu spät: zu = too (adverb), not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -179,14 +205,17 @@
     "de": "die Schachtel",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Schachteln",
     "en": "box / pack",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Ich habe eine Schachtel Pralinen als Gastgeschenk gekauft.",
     "s1_en": "I bought a box of pralines as a host gift.",
+    "s1_hint": "eine Schachtel Pralinen: quantity + noun stand directly together — no von and no Genitiv (a box of chocolates).",
     "s2_de": "In der Schachtel waren nur noch zwei Pralinen.",
     "s2_en": "There were only two pralines left in the box.",
+    "s2_hint": "In der Schachtel: in + Dativ — position (wo?), inside something (die Schachtel → der Schachtel).",
     "sent_source": "claude"
   },
   {
@@ -198,14 +227,17 @@
     "de": "die Sorge",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Sorgen",
     "en": "worries",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Du musst dir keine Sorgen machen, wenn du etwas später kommst.",
     "s1_en": "You don't have to worry if you arrive a little later.",
+    "s1_hint": "dir: sich Sorgen machen uses the reflexive pronoun in the Dativ (mir, dir), because Sorgen is already the Akkusativ object.",
     "s2_de": "Seine größte Sorge war, dass das Essen nicht reicht.",
     "s2_en": "His biggest worry was that the food wouldn't be enough.",
+    "s2_hint": "dass das Essen nicht reicht: verb at the end of the dass clause.",
     "sent_source": "claude"
   },
   {
@@ -223,6 +255,7 @@
     "en_source": "book",
     "s1_de": "Keine Sorge, ich habe an die Getränke gedacht.",
     "s1_en": "Don't worry, I remembered the drinks.",
+    "s1_hint": "an die Getränke: denken an + Akkusativ is a fixed pair.",
     "s2_de": "Keine Sorge! Wir schaffen das rechtzeitig.",
     "s2_en": "Don't worry! We'll manage it in time.",
     "sent_source": "claude"
@@ -236,14 +269,17 @@
     "de": "der Vegetarier",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Vegetarier",
     "en": "vegetarian",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Sag mir vorher Bescheid, ob Vegetarier unter den Gästen sind.",
     "s1_en": "Let me know beforehand whether there are vegetarians among the guests.",
+    "s1_hint": "unter den Gästen: unter + Dativ plural (den Gästen) — here unter means among; position, no movement.",
     "s2_de": "Als Vegetarier isst er weder Fleisch noch Fisch.",
     "s2_en": "As a vegetarian he eats neither meat nor fish.",
+    "s2_hint": "Als Vegetarier: als + noun without article = in the role of (as a vegetarian) — same case as the word it refers to (er, Nominativ).",
     "sent_source": "claude"
   },
   {
@@ -255,14 +291,17 @@
     "de": "das Verhalten",
     "article": "das",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "behavior",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Sein Verhalten beim Abendessen war sehr höflich.",
     "s1_en": "His behaviour at dinner was very polite.",
+    "s1_hint": "beim Abendessen: bei + Dativ (beim = bei dem) — bei + activity means during / at (at dinner).",
     "s2_de": "In jeder Kultur gibt es Regeln für das richtige Verhalten.",
     "s2_en": "In every culture there are rules for correct behaviour.",
+    "s2_hint": "In jeder Kultur: in + Dativ — position (wo?) (die Kultur → jeder Kultur). · für das richtige Verhalten: für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -274,14 +313,17 @@
     "de": "die Verspätung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Verspätungen",
     "en": "delay / lateness",
     "type": "word",
     "topic": "Nomen",
     "en_source": "book",
     "s1_de": "Bei einer Verspätung sollte man dem Gastgeber rechtzeitig Bescheid geben.",
     "s1_en": "In case of a delay you should let the host know in time.",
+    "s1_hint": "Bei einer Verspätung: bei always takes Dativ — here bei means in case of. · dem Gastgeber: Dativ for the person you tell (jemandem Bescheid geben).",
     "s2_de": "Er hat sich für seine Verspätung entschuldigt.",
     "s2_en": "He apologised for being late.",
+    "s2_hint": "für seine Verspätung: sich entschuldigen für + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -299,8 +341,10 @@
     "en_source": "book",
     "s1_de": "Der Gastgeber hat uns sofort etwas zu trinken angeboten.",
     "s1_en": "The host offered us something to drink right away.",
+    "s1_hint": "etwas zu trinken: zu + infinitive after etwas (something to drink) — not the preposition zu.",
     "s2_de": "Darf ich Ihnen einen Platz anbieten?",
     "s2_en": "May I offer you a seat?",
+    "s2_hint": "Ihnen einen Platz: anbieten takes Dativ for the person (Ihnen) and Akkusativ for the thing (einen Platz).",
     "sent_source": "claude"
   },
   {
@@ -318,8 +362,10 @@
     "en_source": "book",
     "s1_de": "Man kann ein Glas Wein höflich ablehnen, ohne unhöflich zu wirken.",
     "s1_en": "You can politely decline a glass of wine without seeming rude.",
+    "s1_hint": "ohne unhöflich zu wirken: ohne + zu + infinitive = without doing something — a clause, not the preposition ohne + noun.",
     "s2_de": "Sie hat die Einladung abgelehnt, weil sie arbeiten muss.",
     "s2_en": "She declined the invitation because she has to work.",
+    "s2_hint": "weil sie arbeiten muss: in the weil clause the modal verb goes to the very end, after the infinitive.",
     "sent_source": "claude"
   },
   {
@@ -337,8 +383,10 @@
     "en_source": "book",
     "s1_de": "Ich habe die Einladung gern angenommen.",
     "s1_en": "I gladly accepted the invitation.",
+    "s1_hint": "angenommen: Partizip of the separable verb annehmen — ge goes between prefix and verb (an-ge-nommen).",
     "s2_de": "Warum hast du das Geschenk nicht angenommen?",
     "s2_en": "Why didn't you accept the gift?",
+    "s2_hint": "angenommen: Partizip of the separable verb annehmen — ge goes between prefix and verb (an-ge-nommen).",
     "sent_source": "claude"
   },
   {
@@ -356,8 +404,10 @@
     "en_source": "book",
     "s1_de": "In Deutschland sollte man ein paar Regeln beachten, wenn man eingeladen ist.",
     "s1_en": "In Germany you should mind a few rules when you're invited.",
+    "s1_hint": "In Deutschland: in + Dativ — position (wo?); a country name without an article shows no case ending. · wenn man eingeladen ist: verb at the end of the wenn clause.",
     "s2_de": "Beachten Sie bitte, dass die Gäste erst um acht kommen.",
     "s2_en": "Please note that the guests aren't coming until eight.",
+    "s2_hint": "um acht: um + Akkusativ for clock times.",
     "sent_source": "claude"
   },
   {
@@ -375,8 +425,10 @@
     "en_source": "book",
     "s1_de": "Ich habe mich beim Gastgeber für den schönen Abend bedankt.",
     "s1_en": "I thanked the host for the lovely evening.",
+    "s1_hint": "beim Gastgeber: sich bedanken bei + Dativ (beim = bei dem) — bei for the person you thank. · für den schönen Abend: sich bedanken für + Akkusativ — für for the reason (der Abend → den Abend).",
     "s2_de": "Vergiss nicht, dich für die Einladung zu bedanken.",
     "s2_en": "Don't forget to say thank you for the invitation.",
+    "s2_hint": "für die Einladung: sich bedanken für + Akkusativ is a fixed pair. · zu bedanken: zu + infinitive after vergessen — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -394,8 +446,10 @@
     "en_source": "book",
     "s1_de": "Sie haben uns zum Abendessen eingeladen.",
     "s1_en": "They invited us to dinner.",
+    "s1_hint": "zum Abendessen: einladen zu + Dativ is a fixed pair (zum = zu dem).",
     "s2_de": "Wen lädst du zu deiner Party ein?",
     "s2_en": "Who are you inviting to your party?",
+    "s2_hint": "zu deiner Party: einladen zu + Dativ is a fixed pair (die Party → deiner Party). · Wen: Akkusativ of wer — the person you invite is the direct object.",
     "sent_source": "claude"
   },
   {
@@ -413,8 +467,10 @@
     "en_source": "book",
     "s1_de": "Er hat sich entschuldigt, weil er zu spät gekommen ist.",
     "s1_en": "He apologised because he arrived late.",
+    "s1_hint": "weil er zu spät gekommen ist: ist at the end of the weil clause — kommen forms the Perfekt with sein.",
     "s2_de": "Wenn man etwas kaputt macht, sollte man sich entschuldigen.",
     "s2_en": "If you break something, you should apologise.",
+    "s2_hint": "Wenn man etwas kaputt macht: verb at the end of the wenn clause; the main clause then starts with its verb (sollte man).",
     "sent_source": "claude"
   },
   {
@@ -432,8 +488,10 @@
     "en_source": "book",
     "s1_de": "Bitte informieren Sie uns über Ihre Allergien.",
     "s1_en": "Please inform us about your allergies.",
+    "s1_hint": "über Ihre Allergien: informieren über + Akkusativ is a fixed pair — über meaning about always takes Akkusativ.",
     "s2_de": "Ich habe die Gäste über die neue Adresse informiert.",
     "s2_en": "I informed the guests about the new address.",
+    "s2_hint": "über die neue Adresse: informieren über + Akkusativ is a fixed pair — über meaning about always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -451,8 +509,10 @@
     "en_source": "book",
     "s1_de": "Für das Gastgeschenk musst du nicht viel Geld ausgeben.",
     "s1_en": "You don't have to spend a lot of money on the host gift.",
+    "s1_hint": "Für das Gastgeschenk: Geld ausgeben für + Akkusativ — für always takes Akkusativ.",
     "s2_de": "Er gibt jeden Monat zu viel für Restaurants aus.",
     "s2_en": "He spends too much on restaurants every month.",
+    "s2_hint": "für Restaurants: ausgeben für + Akkusativ — für always takes Akkusativ. · jeden Monat: a time expression without a preposition stands in the Akkusativ (der Monat → jeden Monat).",
     "sent_source": "claude"
   },
   {
@@ -470,8 +530,10 @@
     "en_source": "book",
     "s1_de": "Bitte teilen Sie uns rechtzeitig mit, ob Sie kommen.",
     "s1_en": "Please let us know in time whether you're coming.",
+    "s1_hint": "mit: prefix of the separable verb mitteilen at the end of the main clause — not the preposition mit.",
     "s2_de": "Sie hat mir mitgeteilt, dass sie Vegetarierin ist.",
     "s2_en": "She informed me that she's a vegetarian.",
+    "s2_hint": "mir: mitteilen takes Dativ for the person you tell (ich → mir).",
     "sent_source": "claude"
   },
   {
@@ -489,8 +551,10 @@
     "en_source": "book",
     "s1_de": "Was soll ich zur Party mitbringen?",
     "s1_en": "What should I bring along to the party?",
+    "s1_hint": "zur Party: zu + Dativ (zur = zu der) — zu for going to an event.",
     "s2_de": "Er hat eine Flasche Wein mitgebracht, obwohl das kein Muss war.",
     "s2_en": "He brought a bottle of wine although it wasn't a must.",
+    "s2_hint": "obwohl das kein Muss war: verb at the end of the obwohl clause.",
     "sent_source": "claude"
   },
   {
@@ -508,8 +572,10 @@
     "en_source": "book",
     "s1_de": "In Deutschland bleibt man beim Essen sitzen, bis alle fertig sind.",
     "s1_en": "In Germany you remain seated at the meal until everyone is finished.",
+    "s1_hint": "In Deutschland: in + Dativ — position (wo?); a country name without an article shows no case ending. · beim Essen: bei + Dativ (beim = bei dem) — bei + activity means during (while eating). · bis alle fertig sind: bis is a conjunction here (until) — verb at the end.",
     "s2_de": "Bleiben Sie bitte sitzen, ich hole den Nachtisch.",
     "s2_en": "Please remain seated, I'll get the dessert.",
+    "s2_hint": "den Nachtisch: Akkusativ masculine (der Nachtisch → den Nachtisch) — direct object of holen.",
     "sent_source": "claude"
   },
   {
@@ -527,8 +593,10 @@
     "en_source": "book",
     "s1_de": "Wir haben uns den ganzen Abend über Reisen unterhalten.",
     "s1_en": "We talked about travelling the whole evening.",
+    "s1_hint": "über Reisen: sich unterhalten über + Akkusativ is a fixed pair (talk about). · den ganzen Abend: a time expression without a preposition stands in the Akkusativ (how long?).",
     "s2_de": "Er unterhält sich gern mit den anderen Gästen.",
     "s2_en": "He likes chatting with the other guests.",
+    "s2_hint": "mit den anderen Gästen: sich unterhalten mit + Dativ — mit always takes Dativ (Dativ plural: den and the -n on Gästen).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +614,10 @@
     "en_source": "book",
     "s1_de": "Wie verhält man sich richtig, wenn man in Deutschland eingeladen ist?",
     "s1_en": "How do you behave correctly when you're invited in Germany?",
+    "s1_hint": "in Deutschland: in + Dativ — position (wo?); a country name without an article shows no case ending. · wenn man in Deutschland eingeladen ist: verb at the end of the wenn clause.",
     "s2_de": "Die Kinder haben sich beim Abendessen sehr gut verhalten.",
     "s2_en": "The children behaved very well at dinner.",
+    "s2_hint": "beim Abendessen: bei + Dativ (beim = bei dem) — bei + activity means during / at (at dinner).",
     "sent_source": "claude"
   },
   {
@@ -565,8 +635,10 @@
     "en_source": "book",
     "s1_de": "Der Gastgeber hat uns zuerst die Wohnung gezeigt.",
     "s1_en": "The host showed us the apartment first.",
+    "s1_hint": "uns: Dativ — zeigen takes Dativ for the person and Akkusativ for the thing shown (die Wohnung).",
     "s2_de": "Kannst du mir zeigen, wo das Bad ist?",
     "s2_en": "Can you show me where the bathroom is?",
+    "s2_hint": "wo das Bad ist: indirect question — the verb goes to the end (not wo ist das Bad).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +656,10 @@
     "en_source": "book",
     "s1_de": "Sie hat das ganze Menü allein zubereitet.",
     "s1_en": "She prepared the whole meal by herself.",
+    "s1_hint": "zubereitet: Partizip of the separable verb zubereiten — no ge-, because bereiten already has the prefix be-.",
     "s2_de": "Während ich das Essen zubereite, kannst du den Tisch decken.",
     "s2_en": "While I prepare the food, you can set the table.",
+    "s2_hint": "Während ich das Essen zubereite: während is a conjunction here (while) — verb at the end, and the separable verb stays together.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +677,10 @@
     "en_source": "book",
     "s1_de": "Ich bin allergisch gegen Nüsse, deshalb frage ich immer nach.",
     "s1_en": "I'm allergic to nuts, so I always ask.",
+    "s1_hint": "gegen Nüsse: allergisch gegen + Akkusativ is a fixed pair — gegen always takes Akkusativ. · nach: prefix of the separable verb nachfragen at the end — not the preposition nach.",
     "s2_de": "Ist jemand von euch allergisch gegen bestimmte Lebensmittel?",
     "s2_en": "Is any of you allergic to certain foods?",
+    "s2_hint": "von euch: von always takes Dativ (ihr → euch) — jemand von = one of a group. · gegen bestimmte Lebensmittel: allergisch gegen + Akkusativ is a fixed pair.",
     "sent_source": "claude"
   },
   {
@@ -622,8 +698,10 @@
     "en_source": "book",
     "s1_de": "Zu einer Einladung sollte man pünktlich erscheinen.",
     "s1_en": "You should arrive punctually to an invitation.",
+    "s1_hint": "Zu einer Einladung: zu always takes Dativ (die Einladung → einer Einladung) — zu for going to an event.",
     "s2_de": "Obwohl er pünktlich losgefahren ist, kam er zu spät.",
     "s2_en": "Although he left on time, he arrived late.",
+    "s2_hint": "Obwohl er pünktlich losgefahren ist: verb at the end of the obwohl clause — losfahren forms the Perfekt with sein.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +719,10 @@
     "en_source": "book",
     "s1_de": "Sag mir bitte rechtzeitig Bescheid, wenn du nicht kommen kannst.",
     "s1_en": "Please let me know in time if you can't come.",
+    "s1_hint": "wenn du nicht kommen kannst: in the wenn clause the modal verb goes to the very end, after the infinitive.",
     "s2_de": "Wir sind rechtzeitig angekommen, obwohl viel Verkehr war.",
     "s2_en": "We arrived in time although there was a lot of traffic.",
+    "s2_hint": "sind rechtzeitig angekommen: ankommen forms the Perfekt with sein (movement to a place).",
     "sent_source": "claude"
   },
   {
@@ -662,6 +742,7 @@
     "s1_en": "Thanks, I'm really full, the food was excellent.",
     "s2_de": "Wenn man satt ist, darf man höflich ablehnen.",
     "s2_en": "When you're full, you may politely decline.",
+    "s2_hint": "Wenn man satt ist: verb at the end of the wenn clause; the main clause then starts with its verb (darf man).",
     "sent_source": "claude"
   },
   {
@@ -679,8 +760,10 @@
     "en_source": "book",
     "s1_de": "Während des Essens spricht man nicht über Probleme.",
     "s1_en": "During the meal you don't talk about problems.",
+    "s1_hint": "Während des Essens: während + Genitiv (das Essen → des Essens) — during. · über Probleme: sprechen über + Akkusativ is a fixed pair (talk about).",
     "s2_de": "Während ich koche, kannst du dich mit den Gästen unterhalten.",
     "s2_en": "While I cook, you can chat with the guests.",
+    "s2_hint": "mit den Gästen: sich unterhalten mit + Dativ — mit always takes Dativ (Dativ plural den Gästen). · Während ich koche: während as a conjunction (while) — verb at the end; no Genitiv here.",
     "sent_source": "claude"
   },
   {
@@ -698,8 +781,10 @@
     "en_source": "book",
     "s1_de": "In Deutschland ist es üblich, ein Gastgeschenk mitzubringen.",
     "s1_en": "In Germany it's common to bring a host gift.",
+    "s1_hint": "In Deutschland: in + Dativ — position (wo?); a country name without an article shows no case ending. · mitzubringen: zu + infinitive — with a separable verb zu goes between prefix and verb (mit-zu-bringen).",
     "s2_de": "Ist es bei euch üblich, die Schuhe auszuziehen?",
     "s2_en": "Is it common at your place to take your shoes off?",
+    "s2_hint": "bei euch: bei always takes Dativ (ihr → euch) — bei + person = at your place / where you live. · auszuziehen: zu + infinitive — with a separable verb zu goes between prefix and verb (aus-zu-ziehen).",
     "sent_source": "claude"
   },
   {
@@ -717,8 +802,10 @@
     "en_source": "book",
     "s1_de": "Er ist unzufrieden, obwohl der Abend eigentlich schön war.",
     "s1_en": "He's dissatisfied although the evening was actually nice.",
+    "s1_hint": "obwohl der Abend eigentlich schön war: verb at the end of the obwohl clause.",
     "s2_de": "Mit dem Service im Restaurant waren wir unzufrieden.",
     "s2_en": "We were dissatisfied with the service at the restaurant.",
+    "s2_hint": "Mit dem Service: unzufrieden mit + Dativ is a fixed pair (der Service → dem Service). · im Restaurant: in + Dativ (im = in dem) — position (wo?), inside a building.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +823,10 @@
     "en_source": "book",
     "s1_de": "Die Gastgeberin war zufrieden, weil alles geklappt hat.",
     "s1_en": "The hostess was satisfied because everything worked out.",
+    "s1_hint": "weil alles geklappt hat: verb at the end of the weil clause.",
     "s2_de": "Bist du mit dem Ergebnis zufrieden?",
     "s2_en": "Are you satisfied with the result?",
+    "s2_hint": "mit dem Ergebnis: zufrieden mit + Dativ is a fixed pair (das Ergebnis → dem Ergebnis).",
     "sent_source": "claude"
   }
 ]

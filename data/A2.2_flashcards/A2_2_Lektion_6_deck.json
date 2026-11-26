@@ -8,14 +8,17 @@
     "de": "der Account",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Accounts",
     "en": "account",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Ich habe keinen Account bei Facebook.",
     "s1_en": "I don't have a Facebook account.",
+    "s1_hint": "bei Facebook: bei always takes Dativ — bei for at a company or service. · keinen Account: Akkusativ masculine (der Account → keinen Account).",
     "s2_de": "Mein Account wurde leider gelöscht.",
     "s2_en": "Unfortunately my account was deleted.",
+    "s2_hint": "wurde leider gelöscht: Passiv in the past = wurde + participle at the end.",
     "sent_source": "claude"
   },
   {
@@ -27,14 +30,17 @@
     "de": "die App",
     "article": "die",
     "plural": "-s",
+    "plural_full": "die Apps",
     "en": "application",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Diese App ist gut zum Deutschlernen.",
     "s1_en": "This app is good for learning German.",
+    "s1_hint": "zum Deutschlernen: zu + Dativ (zum = zu dem) — zum + a verb used as a noun gives the purpose (good for learning German).",
     "s2_de": "Ich habe die App gestern installiert.",
     "s2_en": "I installed the app yesterday.",
+    "s2_hint": "installiert: Perfekt participle at the end; verbs ending in -ieren form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -46,14 +52,17 @@
     "de": "der Download",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Downloads",
     "en": "download",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Der Download dauert nur zwei Minuten.",
     "s1_en": "The download only takes two minutes.",
+    "s1_hint": "zwei Minuten: a duration without a preposition is in the Akkusativ.",
     "s2_de": "Der Download hat leider nicht funktioniert.",
     "s2_en": "Unfortunately the download didn't work.",
+    "s2_hint": "funktioniert: Perfekt participle at the end; verbs ending in -ieren form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -71,8 +80,10 @@
     "en_source": "book",
     "s1_de": "Ich lade das Foto schnell runter.",
     "s1_en": "I'll quickly download the photo.",
+    "s1_hint": "runter: prefix of the separable verb runterladen — it goes to the end.",
     "s2_de": "Hast du die App schon runtergeladen?",
     "s2_en": "Have you downloaded the app yet?",
+    "s2_hint": "runtergeladen: participle of the separable verb runterladen — ge goes between prefix and verb (runter-ge-laden).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +95,17 @@
     "de": "der Upload",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Uploads",
     "en": "upload",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Der Upload ist bei mir immer sehr langsam.",
     "s1_en": "The upload is always very slow for me.",
+    "s1_hint": "bei mir: bei always takes Dativ (ich → mir) — bei for at my place, in my case.",
     "s2_de": "Nach dem Upload kann man das Video sehen.",
     "s2_en": "After the upload you can see the video.",
+    "s2_hint": "Nach dem Upload: nach always takes Dativ (der Upload → dem Upload) — here nach means after.",
     "sent_source": "claude"
   },
   {
@@ -109,8 +123,10 @@
     "en_source": "book",
     "s1_de": "Ich lade das Video auf YouTube hoch.",
     "s1_en": "I'm uploading the video to YouTube.",
+    "s1_hint": "auf YouTube: auf for platforms and websites; no article, so no case shows. · hoch: prefix of the separable verb hochladen — it goes to the end.",
     "s2_de": "Sie hat gestern viele Fotos hochgeladen.",
     "s2_en": "She uploaded a lot of photos yesterday.",
+    "s2_hint": "hochgeladen: participle of the separable verb hochladen — ge goes between prefix and verb (hoch-ge-laden).",
     "sent_source": "claude"
   },
   {
@@ -122,14 +138,17 @@
     "de": "der/die Erwachsene",
     "article": "der/die",
     "plural": "",
+    "plural_full": "die Erwachsenen",
     "en": "grown up",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Erwachsene benutzen soziale Medien anders als Jugendliche.",
     "s1_en": "Grown-ups use social media differently from teenagers.",
+    "s1_hint": "anders als Jugendliche: anders als = differently from; Erwachsene and Jugendliche are adjectives used as nouns and take adjective endings.",
     "s2_de": "Für Erwachsene kostet der Kurs 50 Euro.",
     "s2_en": "For adults the course costs 50 euros.",
+    "s2_hint": "Für Erwachsene: für always takes Akkusativ; Erwachsene is an adjective used as a noun (plural without article: -e).",
     "sent_source": "claude"
   },
   {
@@ -141,14 +160,17 @@
     "de": "der/die Jugendliche",
     "article": "der/die",
     "plural": "",
+    "plural_full": "die Jugendlichen",
     "en": "teenager",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Viele Jugendliche sind den ganzen Tag online.",
     "s1_en": "Many teenagers are online all day.",
+    "s1_hint": "den ganzen Tag: a duration without a preposition is in the Akkusativ (der Tag → den ganzen Tag).",
     "s2_de": "Diese Plattform ist besonders bei Jugendlichen beliebt.",
     "s2_en": "This platform is especially popular with teenagers.",
+    "s2_hint": "bei Jugendlichen: beliebt bei + Dativ is a fixed pair (popular with); Jugendlichen is Dativ plural.",
     "sent_source": "claude"
   },
   {
@@ -160,14 +182,17 @@
     "de": "die Installation",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Installationen",
     "en": "installation",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Die Installation dauert nur eine Minute.",
     "s1_en": "The installation only takes a minute.",
+    "s1_hint": "eine Minute: a duration without a preposition is in the Akkusativ.",
     "s2_de": "Nach der Installation musst du dich anmelden.",
     "s2_en": "After the installation you have to log in.",
+    "s2_hint": "Nach der Installation: nach always takes Dativ (die Installation → der Installation) — here nach means after. · dich anmelden: sich anmelden is reflexive (du → dich).",
     "sent_source": "claude"
   },
   {
@@ -185,8 +210,10 @@
     "en_source": "book",
     "s1_de": "Ich installiere die App auf meinem Handy.",
     "s1_en": "I'm installing the app on my phone.",
+    "s1_hint": "auf meinem Handy: auf + Dativ — position (wo?): apps are auf dem Handy (mein → meinem).",
     "s2_de": "Wer hat Windows auf deinem Computer installiert?",
     "s2_en": "Who installed Windows on your computer?",
+    "s2_hint": "auf deinem Computer: auf + Dativ — position (wo?): programs are auf dem Computer (dein → deinem).",
     "sent_source": "claude"
   },
   {
@@ -198,12 +225,14 @@
     "de": "der Internetnutzer",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Internetnutzer",
     "en": "Internet user",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Die Zahl der Internetnutzer wird immer größer.",
     "s1_en": "The number of Internet users keeps growing.",
+    "s1_hint": "Die Zahl der Internetnutzer: Genitiv plural (die → der) — the number of internet users.",
     "s2_de": "Viele Internetnutzer lesen keine Kommentare.",
     "s2_en": "Many Internet users don't read comments.",
     "sent_source": "claude"
@@ -217,6 +246,7 @@
     "de": "der Nutzer",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Nutzer",
     "en": "user",
     "type": "word",
     "topic": "Internet & soziale Medien",
@@ -225,6 +255,7 @@
     "s1_en": "This platform has millions of users.",
     "s2_de": "Jeder Nutzer braucht einen Account.",
     "s2_en": "Every user needs an account.",
+    "s2_hint": "einen Account: Akkusativ masculine (der Account → einen Account).",
     "sent_source": "claude"
   },
   {
@@ -236,6 +267,7 @@
     "de": "der Kommentar",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Kommentare",
     "en": "comment",
     "type": "word",
     "topic": "Internet & soziale Medien",
@@ -261,8 +293,10 @@
     "en_source": "book",
     "s1_de": "Ich kommentiere selten im Internet.",
     "s1_en": "I rarely comment online.",
+    "s1_hint": "im Internet: in + Dativ (im = in dem) — im Internet is the fixed phrase for on the internet.",
     "s2_de": "Larissa hat den Post gestern kommentiert.",
     "s2_en": "Larissa commented on the post yesterday.",
+    "s2_hint": "den Post: Akkusativ masculine (der Post → den Post); kommentiert has no ge- (verb ending in -ieren).",
     "sent_source": "claude"
   },
   {
@@ -274,14 +308,17 @@
     "de": "die Kommunikation",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Kommunikationen",
     "en": "communication",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Die Kommunikation im Team funktioniert gut.",
     "s1_en": "Communication in the team works well.",
+    "s1_hint": "im Team: in + Dativ — position (wo?), inside a group (im = in dem).",
     "s2_de": "Soziale Medien haben die Kommunikation verändert.",
     "s2_en": "Social media have changed communication.",
+    "s2_hint": "verändert: Perfekt participle at the end; verbs with the prefix ver- form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -299,8 +336,10 @@
     "en_source": "book",
     "s1_de": "Wir kommunizieren meistens über WhatsApp.",
     "s1_en": "We mostly communicate via WhatsApp.",
+    "s1_hint": "über WhatsApp: über + Akkusativ = via, by means of a channel (no article, so no ending shows).",
     "s2_de": "Im Büro kommunizieren wir viel per E-Mail.",
     "s2_en": "At the office we communicate a lot by email.",
+    "s2_hint": "Im Büro: in + Dativ — position (wo?), no movement (im = in dem). · per E-Mail: per (by) is used without an article.",
     "sent_source": "claude"
   },
   {
@@ -312,6 +351,7 @@
     "de": "der Like",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Likes",
     "en": "like",
     "type": "word",
     "topic": "Internet & soziale Medien",
@@ -320,6 +360,7 @@
     "s1_en": "My photo already has a hundred likes.",
     "s2_de": "Für einen Like muss man nur klicken.",
     "s2_en": "For a like you only have to click.",
+    "s2_hint": "Für einen Like: für always takes Akkusativ (der Like → einen Like).",
     "sent_source": "claude"
   },
   {
@@ -331,12 +372,14 @@
     "de": "der Link",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Links",
     "en": "link",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Kannst du mir den Link schicken?",
     "s1_en": "Can you send me the link?",
+    "s1_hint": "mir den Link: schicken takes Dativ for the person (mir) and Akkusativ for the thing (den Link, masculine).",
     "s2_de": "Dieser Link funktioniert leider nicht.",
     "s2_en": "Unfortunately this link doesn't work.",
     "sent_source": "claude"
@@ -356,8 +399,10 @@
     "en_source": "book",
     "s1_de": "Soziale Medien sind bei Jugendlichen sehr beliebt.",
     "s1_en": "Social media are very popular with teenagers.",
+    "s1_hint": "bei Jugendlichen: beliebt bei + Dativ is a fixed pair (popular with); Jugendlichen is Dativ plural.",
     "s2_de": "Ich verbringe zu viel Zeit mit sozialen Medien.",
     "s2_en": "I spend too much time on social media.",
+    "s2_hint": "mit sozialen Medien: mit always takes Dativ; Dativ plural without an article: adjective ending -en. · zu viel Zeit: zu + viel means too much — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -369,14 +414,17 @@
     "de": "das soziale Netzwerk",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die sozialen Netzwerke",
     "en": "social network",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Welches soziale Netzwerk benutzt du am meisten?",
     "s1_en": "Which social network do you use most?",
+    "s1_hint": "am meisten: superlative of viel (viel – mehr – am meisten) — not a place or time.",
     "s2_de": "In diesem sozialen Netzwerk habe ich keinen Account.",
     "s2_en": "I don't have an account on this social network.",
+    "s2_hint": "In diesem sozialen Netzwerk: in + Dativ — position (wo?) (dieses → diesem; the adjective takes -en). · keinen Account: Akkusativ masculine (der Account → keinen Account).",
     "sent_source": "claude"
   },
   {
@@ -388,14 +436,17 @@
     "de": "das Netzwerk",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Netzwerke",
     "en": "network",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Das Netzwerk im Büro ist heute sehr langsam.",
     "s1_en": "The network at the office is very slow today.",
+    "s1_hint": "im Büro: in + Dativ — position (wo?), no movement (im = in dem).",
     "s2_de": "Ich kann mich mit dem Netzwerk nicht verbinden.",
     "s2_en": "I can't connect to the network.",
+    "s2_hint": "mit dem Netzwerk: sich verbinden mit + Dativ (mit always takes Dativ; das Netzwerk → dem Netzwerk).",
     "sent_source": "claude"
   },
   {
@@ -407,14 +458,17 @@
     "de": "die Plattform",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Plattformen",
     "en": "platform",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Diese Plattform ist in Deutschland am beliebtesten.",
     "s1_en": "This platform is the most popular in Germany.",
+    "s1_hint": "in Deutschland: in for being in a country (wo?); no article, so no case shows. · am beliebtesten: superlative (am …-sten) — not a place.",
     "s2_de": "Auf welcher Plattform siehst du Videos?",
     "s2_en": "On which platform do you watch videos?",
+    "s2_hint": "Auf welcher Plattform: auf + Dativ — position (wo?); auf for platforms and websites (welche → welcher).",
     "sent_source": "claude"
   },
   {
@@ -426,14 +480,17 @@
     "de": "der Post",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Posts",
     "en": "post",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Ihr Post hat viele Kommentare bekommen.",
     "s1_en": "Her post got a lot of comments.",
+    "s1_hint": "bekommen: Perfekt participle at the end; verbs with the prefix be- form it without ge-.",
     "s2_de": "Für diesen Post hat sie zwei Stunden Fotos gemacht.",
     "s2_en": "For this post she took photos for two hours.",
+    "s2_hint": "Für diesen Post: für always takes Akkusativ (dieser Post → diesen Post). · zwei Stunden: a duration without a preposition is in the Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -451,6 +508,7 @@
     "en_source": "book",
     "s1_de": "Ich poste fast nie Fotos von mir.",
     "s1_en": "I almost never post photos of myself.",
+    "s1_hint": "von mir: von always takes Dativ (ich → mir) — Fotos von mir = photos of me.",
     "s2_de": "Was hast du gestern gepostet?",
     "s2_en": "What did you post yesterday?",
     "sent_source": "claude"
@@ -464,6 +522,7 @@
     "de": "das Profil",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Profile",
     "en": "profile",
     "type": "word",
     "topic": "Internet & soziale Medien",
@@ -472,6 +531,7 @@
     "s1_en": "My profile isn't public.",
     "s2_de": "Kannst du mir dein Profil zeigen?",
     "s2_en": "Can you show me your profile?",
+    "s2_hint": "mir dein Profil: zeigen takes Dativ for the person (mir) and Akkusativ for the thing (dein Profil).",
     "sent_source": "claude"
   },
   {
@@ -483,14 +543,17 @@
     "de": "das Profilbild",
     "article": "das",
     "plural": "-er",
+    "plural_full": "die Profilbilder",
     "en": "profile picture",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Dein Profilbild gefällt mir sehr gut.",
     "s1_en": "I really like your profile picture.",
+    "s1_hint": "mir: gefallen takes Dativ (ich → mir) — the thing you like is the subject.",
     "s2_de": "Ich möchte mein Profilbild ändern.",
     "s2_en": "I'd like to change my profile picture.",
+    "s2_hint": "ändern: the modal verb möchte is in position 2, the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -502,14 +565,17 @@
     "de": "der Sender",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Sender",
     "en": "sender / broadcaster",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Der Sender einer Nachricht ist nicht immer klar.",
     "s1_en": "The sender of a message isn't always clear.",
+    "s1_hint": "einer Nachricht: Genitiv (die Nachricht → einer Nachricht) — the sender of a message.",
     "s2_de": "Bei diesem Sender läuft abends immer ein Film.",
     "s2_en": "On this channel there's always a film in the evening.",
+    "s2_hint": "Bei diesem Sender: bei always takes Dativ (dieser → diesem) — bei for at a company; here: on this channel.",
     "sent_source": "claude"
   },
   {
@@ -521,6 +587,7 @@
     "de": "der Empfänger",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Empfänger",
     "en": "recipient / receiver",
     "type": "word",
     "topic": "Internet & soziale Medien",
@@ -529,6 +596,7 @@
     "s1_en": "The recipient has already read the message.",
     "s2_de": "Wer ist der Empfänger von dieser E-Mail?",
     "s2_en": "Who is the recipient of this email?",
+    "s2_hint": "von dieser E-Mail: von always takes Dativ (diese → dieser) — von instead of the Genitiv (of this e-mail).",
     "sent_source": "claude"
   },
   {
@@ -540,14 +608,17 @@
     "de": "die Richtung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Richtungen",
     "en": "direction",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Kommunikation geht in beide Richtungen.",
     "s1_en": "Communication goes in both directions.",
+    "s1_hint": "in beide Richtungen: in + Akkusativ — direction (wohin?).",
     "s2_de": "In welche Richtung muss ich gehen?",
     "s2_en": "Which direction do I have to go in?",
+    "s2_hint": "In welche Richtung: in + Akkusativ — direction (wohin?) with gehen.",
     "sent_source": "claude"
   },
   {
@@ -559,14 +630,17 @@
     "de": "der Unterschied",
     "article": "der",
     "plural": "-e",
+    "plural_full": "die Unterschiede",
     "en": "difference",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Was ist der Unterschied zwischen den beiden Apps?",
     "s1_en": "What's the difference between the two apps?",
+    "s1_hint": "zwischen den beiden Apps: zwischen + Dativ — no movement (wo?); die Apps → den Apps (Dativ plural).",
     "s2_de": "Zwischen Sender und Empfänger gibt es einen großen Unterschied.",
     "s2_en": "There's a big difference between sender and recipient.",
+    "s2_hint": "Zwischen Sender und Empfänger: zwischen + Dativ (no articles, so no ending shows). · einen großen Unterschied: es gibt + Akkusativ (masculine: einen … -en).",
     "sent_source": "claude"
   },
   {
@@ -578,6 +652,7 @@
     "de": "die Verbindung",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Verbindungen",
     "en": "connection",
     "type": "word",
     "topic": "Internet & soziale Medien",
@@ -586,6 +661,7 @@
     "s1_en": "The connection is very bad today.",
     "s2_de": "Ohne Verbindung kann ich nichts hochladen.",
     "s2_en": "Without a connection I can't upload anything.",
+    "s2_hint": "Ohne Verbindung: ohne always takes Akkusativ; no article here, so no ending shows.",
     "sent_source": "claude"
   },
   {
@@ -597,14 +673,17 @@
     "de": "die Webseite",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Webseiten",
     "en": "website",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Diese Webseite finde ich sehr praktisch.",
     "s1_en": "I find this website very practical.",
+    "s1_hint": "Diese Webseite: the Akkusativ object is in position 1, so the verb comes second and the subject ich follows it.",
     "s2_de": "Auf der Webseite steht alles Wichtige.",
     "s2_en": "Everything important is on the website.",
+    "s2_hint": "Auf der Webseite: auf + Dativ — position (wo?); auf for websites and platforms (die Webseite → der Webseite).",
     "sent_source": "claude"
   },
   {
@@ -616,6 +695,7 @@
     "de": "der YouTube-Kanal",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die YouTube-Kanäle",
     "en": "YouTube channel",
     "type": "word",
     "topic": "Internet & soziale Medien",
@@ -624,6 +704,7 @@
     "s1_en": "His YouTube channel has a lot of subscribers.",
     "s2_de": "Welchem YouTube-Kanal folgst du?",
     "s2_en": "Which YouTube channel do you follow?",
+    "s2_hint": "Welchem YouTube-Kanal: folgen takes Dativ (welcher → welchem).",
     "sent_source": "claude"
   },
   {
@@ -635,12 +716,14 @@
     "de": "der Kanal",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Kanäle",
     "en": "channel",
     "type": "word",
     "topic": "Internet & soziale Medien",
     "en_source": "book",
     "s1_de": "Ich folge keinem Kanal auf YouTube.",
     "s1_en": "I don't follow any channel on YouTube.",
+    "s1_hint": "keinem Kanal: folgen takes Dativ (kein Kanal → keinem Kanal). · auf YouTube: auf for platforms and websites; no article, so no case shows.",
     "s2_de": "Dieser Kanal hat gute Playlists.",
     "s2_en": "This channel has good playlists.",
     "sent_source": "claude"
@@ -660,8 +743,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte diesen Kanal abonnieren.",
     "s1_en": "I'd like to subscribe to this channel.",
+    "s1_hint": "diesen Kanal: Akkusativ masculine (dieser → diesen) — direct object of abonnieren.",
     "s2_de": "Wie viele Leute haben deinen Kanal abonniert?",
     "s2_en": "How many people have subscribed to your channel?",
+    "s2_hint": "deinen Kanal: Akkusativ masculine (dein → deinen); abonniert has no ge- (verb ending in -ieren).",
     "sent_source": "claude"
   },
   {
@@ -679,8 +764,10 @@
     "en_source": "book",
     "s1_de": "Klick bitte den Link an.",
     "s1_en": "Please click the link.",
+    "s1_hint": "an: prefix of the separable verb anklicken here, not a preposition — it goes to the end.",
     "s2_de": "Ich habe das falsche Bild angeklickt.",
     "s2_en": "I clicked the wrong picture.",
+    "s2_hint": "angeklickt: participle of the separable verb anklicken — ge goes between prefix and verb (an-ge-klickt).",
     "sent_source": "claude"
   },
   {
@@ -698,8 +785,10 @@
     "en_source": "book",
     "s1_de": "Ich beantworte die Kommentare am Abend.",
     "s1_en": "I answer the comments in the evening.",
+    "s1_hint": "am Abend: an + Dativ for parts of the day (am = an dem). · die Kommentare: beantworten takes a direct Akkusativ object (but: antworten auf + Akkusativ).",
     "s2_de": "Diese Frage konnte ChatGPT nicht beantworten.",
     "s2_en": "ChatGPT couldn't answer this question.",
+    "s2_hint": "Diese Frage: Akkusativ object in position 1 — the verb konnte stays second, the infinitive beantworten goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -719,6 +808,7 @@
     "s1_en": "Information flows very quickly today.",
     "s2_de": "Der Rhein fließt durch mehrere Länder.",
     "s2_en": "The Rhine flows through several countries.",
+    "s2_hint": "durch mehrere Länder: durch always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -736,8 +826,10 @@
     "en_source": "book",
     "s1_de": "Ich folge ihr auf Instagram.",
     "s1_en": "I follow her on Instagram.",
+    "s1_hint": "ihr: folgen takes Dativ (sie → ihr). · auf Instagram: auf for platforms and websites; no article, so no case shows.",
     "s2_de": "Wir folgen keinen Kanälen auf YouTube.",
     "s2_en": "We don't follow any channels on YouTube.",
+    "s2_hint": "keinen Kanälen: folgen takes Dativ — Dativ plural: keinen and -n on the noun (Kanäle → Kanälen). · auf YouTube: auf for platforms and websites; no article, so no case shows.",
     "sent_source": "claude"
   },
   {
@@ -755,8 +847,10 @@
     "en_source": "book",
     "s1_de": "Zusammen formen sie ein großes Netzwerk.",
     "s1_en": "Together they form a big network.",
+    "s1_hint": "ein großes Netzwerk: adjective ending -es after ein with a neuter noun (das Netzwerk).",
     "s2_de": "Aus den Buchstaben kann man ein Wort formen.",
     "s2_en": "You can form a word from the letters.",
+    "s2_hint": "Aus den Buchstaben: aus always takes Dativ (plural die → den) — aus for what something is made from.",
     "sent_source": "claude"
   },
   {
@@ -774,8 +868,10 @@
     "en_source": "book",
     "s1_de": "Die App funktioniert auf meinem Handy nicht.",
     "s1_en": "The app doesn't work on my phone.",
+    "s1_hint": "auf meinem Handy: auf + Dativ — position (wo?): apps are auf dem Handy (mein → meinem).",
     "s2_de": "Hat der Upload funktioniert?",
     "s2_en": "Did the upload work?",
+    "s2_hint": "funktioniert: Perfekt participle at the end; verbs ending in -ieren form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -793,6 +889,7 @@
     "en_source": "book",
     "s1_de": "Ich like fast jeden Post von ihr.",
     "s1_en": "I like almost every post of hers.",
+    "s1_hint": "von ihr: von always takes Dativ (sie → ihr) — von for whose something is. · jeden Post: Akkusativ masculine (jeder → jeden).",
     "s2_de": "Er hat mein Profilbild geliket.",
     "s2_en": "He liked my profile picture.",
     "sent_source": "claude"
@@ -812,8 +909,10 @@
     "en_source": "book",
     "s1_de": "Ich bin allergisch gegen Katzen.",
     "s1_en": "I'm allergic to cats.",
+    "s1_hint": "gegen Katzen: allergisch gegen + Akkusativ is a fixed pair (gegen always takes Akkusativ).",
     "s2_de": "Sie ist allergisch gegen Milch.",
     "s2_en": "She's allergic to milk.",
+    "s2_hint": "gegen Milch: allergisch gegen + Akkusativ is a fixed pair (gegen always takes Akkusativ).",
     "sent_source": "claude"
   },
   {
@@ -831,6 +930,7 @@
     "en_source": "book",
     "s1_de": "Diese App ist besonders bei Jugendlichen beliebt.",
     "s1_en": "This app is especially popular with teenagers.",
+    "s1_hint": "bei Jugendlichen: beliebt bei + Dativ is a fixed pair (popular with); Jugendlichen is Dativ plural.",
     "s2_de": "Der Kommentar war besonders unfreundlich.",
     "s2_en": "The comment was especially unfriendly.",
     "sent_source": "claude"
@@ -850,8 +950,10 @@
     "en_source": "book",
     "s1_de": "Ich höre gern klassische Musik.",
     "s1_en": "I like listening to classical music.",
+    "s1_hint": "klassische Musik: adjective ending -e for a feminine noun without an article (Akkusativ looks like Nominativ).",
     "s2_de": "Das ist ein ganz klassischer Fehler.",
     "s2_en": "That's a really classic mistake.",
+    "s2_hint": "ein ganz klassischer Fehler: adjective ending -er after ein with a masculine noun in the Nominativ.",
     "sent_source": "claude"
   },
   {
@@ -869,8 +971,10 @@
     "en_source": "book",
     "s1_de": "Normalerweise lese ich keine Kommentare.",
     "s1_en": "Normally I don't read comments.",
+    "s1_hint": "Normalerweise lese ich: an adverb in position 1 — the verb stays second and the subject follows it.",
     "s2_de": "Ich bin normalerweise um acht online.",
     "s2_en": "I'm usually online at eight.",
+    "s2_hint": "um acht: um + Akkusativ for clock times.",
     "sent_source": "claude"
   },
   {
@@ -890,6 +994,7 @@
     "s1_en": "This exercise is quite difficult.",
     "s2_de": "Es ist schwierig, weniger Zeit online zu verbringen.",
     "s2_en": "It's difficult to spend less time online.",
+    "s2_hint": "weniger Zeit online zu verbringen: Infinitiv mit zu after Es ist schwierig — zu + infinitive at the end (not the preposition zu).",
     "sent_source": "claude"
   },
   {
@@ -907,8 +1012,10 @@
     "en_source": "book",
     "s1_de": "Ich bin gerade unterwegs und rufe später zurück.",
     "s1_en": "I'm on the way right now and will call back later.",
+    "s1_hint": "zurück: prefix of the separable verb zurückrufen — it goes to the end.",
     "s2_de": "Unterwegs benutze ich das Handy für alles.",
     "s2_en": "On the go I use my phone for everything.",
+    "s2_hint": "für alles: für always takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -945,8 +1052,10 @@
     "en_source": "book",
     "s1_de": "Man kann auf der ganzen Welt kommunizieren.",
     "s1_en": "You can communicate all over the world.",
+    "s1_hint": "auf der ganzen Welt: auf + Dativ — position (wo?); auf der Welt is the fixed phrase (not in); the adjective takes -en.",
     "s2_de": "Auf der ganzen Welt benutzen Leute soziale Medien.",
     "s2_en": "All over the world people use social media.",
+    "s2_hint": "Auf der ganzen Welt: auf + Dativ — position (wo?); auf der Welt is the fixed phrase (not in); the adjective takes -en.",
     "sent_source": "claude"
   }
 ]

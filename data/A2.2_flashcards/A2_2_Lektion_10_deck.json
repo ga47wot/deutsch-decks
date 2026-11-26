@@ -8,12 +8,14 @@
     "de": "der Anschluss",
     "article": "der",
     "plural": "¨e",
+    "plural_full": "die Anschlüsse",
     "en": "connector",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Mein Handy hat einen anderen Anschluss.",
     "s1_en": "My phone has a different connector.",
+    "s1_hint": "einen anderen Anschluss: Akkusativ masculine (der Anschluss → einen Anschluss); the adjective takes -en.",
     "s2_de": "Der Anschluss passt leider nicht.",
     "s2_en": "Unfortunately the connector doesn't fit.",
     "sent_source": "claude"
@@ -27,6 +29,7 @@
     "de": "der Akku",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Akkus",
     "en": "rechargeable battery",
     "type": "word",
     "topic": "Elektronik",
@@ -35,6 +38,7 @@
     "s1_en": "My battery is empty again.",
     "s2_de": "Der Akku hält nur noch zwei Stunden.",
     "s2_en": "The battery only lasts two hours now.",
+    "s2_hint": "zwei Stunden: a duration without a preposition is in the Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -46,6 +50,7 @@
     "de": "das Display",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Displays",
     "en": "display",
     "type": "word",
     "topic": "Elektronik",
@@ -54,6 +59,7 @@
     "s1_en": "The display is broken.",
     "s2_de": "Dieses Smartphone hat ein sehr großes Display.",
     "s2_en": "This smartphone has a very big display.",
+    "s2_hint": "ein sehr großes Display: adjective ending -es after ein with a neuter noun (das Display).",
     "sent_source": "claude"
   },
   {
@@ -65,14 +71,17 @@
     "de": "das Internetcafe",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Internetcafes",
     "en": "cybercafe",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Früher gab es hier ein Internetcafe.",
     "s1_en": "There used to be a cybercafé here.",
+    "s1_hint": "gab es: Präteritum of es gibt (there was); es gibt takes Akkusativ.",
     "s2_de": "Im Internetcafe kann man auch drucken.",
     "s2_en": "In the cybercafé you can print too.",
+    "s2_hint": "Im Internetcafe: in + Dativ — position (wo?), inside a place (im = in dem).",
     "sent_source": "claude"
   },
   {
@@ -84,14 +93,17 @@
     "de": "das Kabel",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Kabel",
     "en": "cable",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Hast du ein Kabel für mein Handy?",
     "s1_en": "Do you have a cable for my phone?",
+    "s1_hint": "für mein Handy: für always takes Akkusativ (neuter mein stays mein).",
     "s2_de": "Das Kabel ist zu kurz.",
     "s2_en": "The cable is too short.",
+    "s2_hint": "zu kurz: zu + adjective means too — it is not the preposition zu here.",
     "sent_source": "claude"
   },
   {
@@ -103,14 +115,17 @@
     "de": "das Ladegerät",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Ladegeräte",
     "en": "charger",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Ich habe mein Ladegerät zu Hause vergessen.",
     "s1_en": "I forgot my charger at home.",
+    "s1_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "s2_de": "Kann ich dein Ladegerät kurz haben?",
     "s2_en": "Can I have your charger for a moment?",
+    "s2_hint": "haben: with the modal verb kann the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -122,14 +137,17 @@
     "de": "das Licht",
     "article": "das",
     "plural": "-",
+    "plural_full": "die Lichter",
     "en": "light",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Mach bitte das Licht aus.",
     "s1_en": "Please turn off the light.",
+    "s1_hint": "aus: prefix of the separable verb ausmachen here, not the preposition aus — it goes to the end.",
     "s2_de": "Das Licht im Zimmer ist zu hell.",
     "s2_en": "The light in the room is too bright.",
+    "s2_hint": "im Zimmer: in + Dativ — position (wo?), inside a room (im = in dem). · zu hell: zu + adjective means too — not the preposition zu.",
     "sent_source": "claude"
   },
   {
@@ -141,14 +159,17 @@
     "de": "das Mobiltelefon",
     "article": "das",
     "plural": "-e",
+    "plural_full": "die Mobiltelefone",
     "en": "cell phone",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Früher hieß es Mobiltelefon, heute sagt man Handy.",
     "s1_en": "It used to be called a mobile telephone, today people say Handy.",
+    "s1_hint": "Früher hieß es: time word in position 1 — the verb (hieß, Präteritum of heißen) stays second and the subject follows it.",
     "s2_de": "Mein erstes Mobiltelefon war sehr groß.",
     "s2_en": "My first mobile phone was very big.",
+    "s2_hint": "Mein erstes Mobiltelefon: adjective ending -es after mein with a neuter noun (das Mobiltelefon).",
     "sent_source": "claude"
   },
   {
@@ -160,14 +181,17 @@
     "de": "die Powerbank",
     "article": "die",
     "plural": "-s",
+    "plural_full": "die Powerbanks",
     "en": "powerbank",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Ich nehme unterwegs immer eine Powerbank mit.",
     "s1_en": "I always take a power bank with me when I'm out.",
+    "s1_hint": "mit: prefix of the separable verb mitnehmen here, not the preposition mit — it goes to the end.",
     "s2_de": "Mit der Powerbank kann ich das Handy überall aufladen.",
     "s2_en": "With the power bank I can charge my phone anywhere.",
+    "s2_hint": "Mit der Powerbank: mit always takes Dativ (die Powerbank → der Powerbank). · aufladen: with the modal verb kann the separable verb stays in one piece at the end.",
     "sent_source": "claude"
   },
   {
@@ -179,14 +203,17 @@
     "de": "der Schalter",
     "article": "der",
     "plural": "-",
+    "plural_full": "die Schalter",
     "en": "switch",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Der Schalter für das Licht ist neben der Tür.",
     "s1_en": "The switch for the light is next to the door.",
+    "s1_hint": "für das Licht: für always takes Akkusativ (neuter das stays das). · neben der Tür: neben + Dativ — position (wo?), no movement (die Tür → der Tür).",
     "s2_de": "Drück bitte auf den Schalter.",
     "s2_en": "Please press the switch.",
+    "s2_hint": "auf den Schalter: drücken auf + Akkusativ — pressing onto something (der Schalter → den Schalter).",
     "sent_source": "claude"
   },
   {
@@ -198,6 +225,7 @@
     "de": "das Smartphone",
     "article": "das",
     "plural": "-s",
+    "plural_full": "die Smartphones",
     "en": "smartphone",
     "type": "word",
     "topic": "Elektronik",
@@ -217,6 +245,7 @@
     "de": "die Steckdose",
     "article": "die",
     "plural": "-n",
+    "plural_full": "die Steckdosen",
     "en": "[power] socket / outlet",
     "type": "word",
     "topic": "Elektronik",
@@ -225,6 +254,7 @@
     "s1_en": "Where's a socket here?",
     "s2_de": "Die Steckdose ist hinter dem Sofa.",
     "s2_en": "The socket is behind the sofa.",
+    "s2_hint": "hinter dem Sofa: hinter + Dativ — position (wo?), no movement (das Sofa → dem Sofa).",
     "sent_source": "claude"
   },
   {
@@ -236,6 +266,7 @@
     "de": "der Strom",
     "article": "der",
     "plural": "-",
+    "plural_full": "(no plural)",
     "en": "power / electricity",
     "type": "word",
     "topic": "Elektronik",
@@ -244,6 +275,7 @@
     "s1_en": "Electricity is very expensive today.",
     "s2_de": "Ohne Strom funktioniert gar nichts.",
     "s2_en": "Without electricity nothing works at all.",
+    "s2_hint": "Ohne Strom: ohne always takes Akkusativ; no article here, so no ending shows.",
     "sent_source": "claude"
   },
   {
@@ -255,6 +287,7 @@
     "de": "der Touchscreen",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Touchscreens",
     "en": "touchscreen",
     "type": "word",
     "topic": "Elektronik",
@@ -263,6 +296,7 @@
     "s1_en": "The touchscreen isn't responding any more.",
     "s2_de": "Smartphones mit Touchscreen gibt es seit 2007.",
     "s2_en": "Smartphones with a touchscreen have existed since 2007.",
+    "s2_hint": "mit Touchscreen: mit always takes Dativ (no article, so no ending shows). · seit 2007: seit + Dativ — started in the past and still true; years stand without an article.",
     "sent_source": "claude"
   },
   {
@@ -274,14 +308,17 @@
     "de": "die Qualität",
     "article": "die",
     "plural": "-en",
+    "plural_full": "die Qualitäten",
     "en": "quality",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Die Qualität von diesem Kabel ist schlecht.",
     "s1_en": "The quality of this cable is bad.",
+    "s1_hint": "von diesem Kabel: von always takes Dativ (dieses → diesem) — von instead of the Genitiv (the quality of this cable).",
     "s2_de": "Beim Videocall war die Qualität sehr gut.",
     "s2_en": "During the video call the quality was very good.",
+    "s2_hint": "Beim Videocall: bei + Dativ (beim = bei dem) — bei for during an activity or event.",
     "sent_source": "claude"
   },
   {
@@ -293,14 +330,17 @@
     "de": "der Videocall",
     "article": "der",
     "plural": "-s",
+    "plural_full": "die Videocalls",
     "en": "video call",
     "type": "word",
     "topic": "Elektronik",
     "en_source": "book",
     "s1_de": "Wir machen morgen einen Videocall.",
     "s1_en": "We're having a video call tomorrow.",
+    "s1_hint": "einen Videocall: Akkusativ masculine (der Videocall → einen Videocall).",
     "s2_de": "Der Videocall hat leider nicht funktioniert.",
     "s2_en": "Unfortunately the video call didn't work.",
+    "s2_hint": "funktioniert: Perfekt participle at the end; verbs ending in -ieren form it without ge-.",
     "sent_source": "claude"
   },
   {
@@ -318,8 +358,10 @@
     "en_source": "book",
     "s1_de": "Mach bitte das Licht an.",
     "s1_en": "Please turn on the light.",
+    "s1_hint": "an: prefix of the separable verb anmachen here, not a preposition — it goes to the end.",
     "s2_de": "Ich habe den Computer schon angemacht.",
     "s2_en": "I've already turned on the computer.",
+    "s2_hint": "angemacht: participle of the separable verb anmachen (an-ge-macht); den Computer is Akkusativ masculine.",
     "sent_source": "claude"
   },
   {
@@ -337,8 +379,10 @@
     "en_source": "book",
     "s1_de": "Mach bitte den Fernseher aus.",
     "s1_en": "Please turn off the television.",
+    "s1_hint": "den Fernseher: Akkusativ masculine (der → den); aus at the end is the prefix of ausmachen, not the preposition aus.",
     "s2_de": "Hast du das Licht ausgemacht?",
     "s2_en": "Did you turn off the light?",
+    "s2_hint": "ausgemacht: participle of the separable verb ausmachen — ge goes between prefix and verb (aus-ge-macht).",
     "sent_source": "claude"
   },
   {
@@ -356,8 +400,10 @@
     "en_source": "book",
     "s1_de": "Ich lade mein Handy jeden Abend auf.",
     "s1_en": "I charge my phone every evening.",
+    "s1_hint": "auf: prefix of the separable verb aufladen here, not the preposition auf — it goes to the end.",
     "s2_de": "Der Akku ist noch nicht ganz aufgeladen.",
     "s2_en": "The battery isn't fully charged yet.",
+    "s2_hint": "aufgeladen: participle of the separable verb aufladen (auf-ge-laden); with ist it describes a state (is charged).",
     "sent_source": "claude"
   },
   {
@@ -375,8 +421,10 @@
     "en_source": "book",
     "s1_de": "Beeil dich, der Bus kommt gleich!",
     "s1_en": "Hurry up, the bus is coming soon!",
+    "s1_hint": "Beeil dich: sich beeilen is reflexive — in the du imperative the pronoun dich follows the verb.",
     "s2_de": "Ich muss mich heute Morgen sehr beeilen.",
     "s2_en": "I have to hurry a lot this morning.",
+    "s2_hint": "mich: sich beeilen is reflexive (ich → mich); with the modal verb muss the infinitive goes to the end.",
     "sent_source": "claude"
   },
   {
@@ -394,8 +442,10 @@
     "en_source": "book",
     "s1_de": "Wir chatten fast jeden Tag.",
     "s1_en": "We chat almost every day.",
+    "s1_hint": "jeden Tag: a time expression without a preposition is Akkusativ (der Tag → jeden Tag).",
     "s2_de": "Ich habe gestern lange mit ihr gechattet.",
     "s2_en": "I chatted with her for a long time yesterday.",
+    "s2_hint": "mit ihr: mit always takes Dativ (sie → ihr).",
     "sent_source": "claude"
   },
   {
@@ -413,8 +463,10 @@
     "en_source": "book",
     "s1_de": "Ich möchte mich für die Verspätung entschuldigen.",
     "s1_en": "I'd like to apologise for the delay.",
+    "s1_hint": "für die Verspätung: sich entschuldigen für + Akkusativ is a fixed pair — für the thing you are sorry about.",
     "s2_de": "Er hat sich bei seiner Kollegin entschuldigt.",
     "s2_en": "He apologised to his colleague.",
+    "s2_hint": "bei seiner Kollegin: sich entschuldigen bei + Dativ is a fixed pair — bei the person you apologise to (seine → seiner).",
     "sent_source": "claude"
   },
   {
@@ -432,8 +484,10 @@
     "en_source": "book",
     "s1_de": "Ich kann mein Handy nicht mit dem Laptop verbinden.",
     "s1_en": "I can't connect my phone to the laptop.",
+    "s1_hint": "mit dem Laptop: verbinden mit + Dativ (mit always takes Dativ; der Laptop → dem Laptop).",
     "s2_de": "Können Sie mich bitte mit Frau Meier verbinden?",
     "s2_en": "Could you connect me with Ms Meier, please?",
+    "s2_hint": "mit Frau Meier: verbinden mit + Dativ (a name shows no ending). · mich: Akkusativ object of verbinden (ich → mich).",
     "sent_source": "claude"
   },
   {
@@ -451,8 +505,10 @@
     "en_source": "book",
     "s1_de": "Ich komme in einer halben Stunde zurück.",
     "s1_en": "I'll come back in half an hour.",
+    "s1_hint": "in einer halben Stunde: in + Dativ in time expressions = in half an hour's time (eine → einer; the adjective takes -en).",
     "s2_de": "Wann bist du gestern zurückgekommen?",
     "s2_en": "When did you come back yesterday?",
+    "s2_hint": "zurückgekommen: Perfekt with sein (bist) — a verb of movement.",
     "sent_source": "claude"
   },
   {
@@ -472,6 +528,7 @@
     "s1_en": "It's only eight o'clock.",
     "s2_de": "Der Bus kommt erst in zwanzig Minuten.",
     "s2_en": "The bus isn't coming for another twenty minutes.",
+    "s2_hint": "in zwanzig Minuten: in + Dativ in time expressions = in twenty minutes' time (from now).",
     "sent_source": "claude"
   },
   {
@@ -491,6 +548,7 @@
     "s1_en": "It's already ten o'clock!",
     "s2_de": "Ich habe das Handy schon aufgeladen.",
     "s2_en": "I've already charged the phone.",
+    "s2_hint": "aufgeladen: participle of the separable verb aufladen — ge goes between prefix and verb (auf-ge-laden).",
     "sent_source": "claude"
   },
   {
@@ -546,8 +604,10 @@
     "en_source": "book",
     "s1_de": "Manche Handys haben keinen Kopfhöreranschluss.",
     "s1_en": "Some phones have no headphone connector.",
+    "s1_hint": "keinen Kopfhöreranschluss: Akkusativ masculine (kein → keinen).",
     "s2_de": "Manche Leute finden das Display zu klein.",
     "s2_en": "Some people find the display too small.",
+    "s2_hint": "zu klein: zu + adjective means too — it is not the preposition zu here.",
     "sent_source": "claude"
   },
   {
@@ -565,8 +625,10 @@
     "en_source": "book",
     "s1_de": "Ich suche ein passendes Kabel für mein Handy.",
     "s1_en": "I'm looking for a suitable cable for my phone.",
+    "s1_hint": "für mein Handy: für always takes Akkusativ (neuter mein stays mein). · ein passendes Kabel: adjective ending -es after ein with a neuter noun.",
     "s2_de": "Hast du ein passendes Ladegerät?",
     "s2_en": "Do you have a suitable charger?",
+    "s2_hint": "ein passendes Ladegerät: adjective ending -es after ein with a neuter noun (das Ladegerät).",
     "sent_source": "claude"
   },
   {
@@ -584,8 +646,10 @@
     "en_source": "book",
     "s1_de": "Ich bin gerade unterwegs zur Arbeit.",
     "s1_en": "I'm on my way to work right now.",
+    "s1_hint": "zur Arbeit: zu + Dativ (zur = zu der) — zu for going to an activity or institution.",
     "s2_de": "Unterwegs habe ich immer eine Powerbank dabei.",
     "s2_en": "When I'm out I always have a power bank with me.",
+    "s2_hint": "Unterwegs habe ich: adverb in position 1 — the verb stays second and the subject follows it.",
     "sent_source": "claude"
   },
   {
@@ -603,8 +667,10 @@
     "en_source": "book",
     "s1_de": "Heutzutage hat fast jeder ein Smartphone.",
     "s1_en": "Nowadays almost everyone has a smartphone.",
+    "s1_hint": "Heutzutage hat fast jeder: time word in position 1 — the verb stays second and the subject follows it.",
     "s2_de": "Heutzutage telefoniert man weniger als früher.",
     "s2_en": "Nowadays people phone less than they used to.",
+    "s2_hint": "weniger als früher: comparative + als (wenig → weniger).",
     "sent_source": "claude"
   },
   {
@@ -622,8 +688,10 @@
     "en_source": "book",
     "s1_de": "Früher hatte ich ein sehr altes Handy.",
     "s1_en": "In the old days I had a very old phone.",
+    "s1_hint": "ein sehr altes Handy: adjective ending -es after ein with a neuter noun (das Handy).",
     "s2_de": "Früher gab es keine Smartphones.",
     "s2_en": "There were no smartphones in the old days.",
+    "s2_hint": "gab es: Präteritum of es gibt (there was / there were); es gibt takes Akkusativ.",
     "sent_source": "claude"
   },
   {
@@ -641,8 +709,10 @@
     "en_source": "book",
     "s1_de": "Damals war alles viel langsamer.",
     "s1_en": "Back then everything was much slower.",
+    "s1_hint": "viel langsamer: comparative (langsam → langsamer); viel + comparative = much slower.",
     "s2_de": "Damals hatte ich noch kein Internet zu Hause.",
     "s2_en": "Back then I didn't have internet at home yet.",
+    "s2_hint": "zu Hause: fixed expression for at home (nach Hause = going home).",
     "sent_source": "claude"
   },
   {
@@ -660,8 +730,10 @@
     "en_source": "book",
     "s1_de": "Ich lade mein Handy meistens nachts auf.",
     "s1_en": "I mostly charge my phone at night.",
+    "s1_hint": "auf: prefix of the separable verb aufladen here, not the preposition auf — it goes to the end.",
     "s2_de": "Meistens telefoniere ich über den Laptop.",
     "s2_en": "Mostly I make calls via the laptop.",
+    "s2_hint": "über den Laptop: über + Akkusativ = via, by means of a device or channel (der Laptop → den Laptop).",
     "sent_source": "claude"
   },
   {
@@ -698,6 +770,7 @@
     "en_source": "book",
     "s1_de": "Es gibt verschiedene Ladegeräte.",
     "s1_en": "There are different chargers.",
+    "s1_hint": "verschiedene Ladegeräte: es gibt + Akkusativ; adjective ending -e in the plural when there is no article.",
     "s2_de": "Die beiden Handys sind ganz verschieden.",
     "s2_en": "The two phones are completely different.",
     "sent_source": "claude"
@@ -717,8 +790,10 @@
     "en_source": "book",
     "s1_de": "Ich werde ungeduldig, wenn der Akku langsam lädt.",
     "s1_en": "I get impatient when the battery charges slowly.",
+    "s1_hint": "wenn der Akku langsam lädt: verb at the end of the wenn clause.",
     "s2_de": "Sei nicht so ungeduldig!",
     "s2_en": "Don't be so impatient!",
+    "s2_hint": "Sei: imperative of sein for du (irregular form).",
     "sent_source": "claude"
   }
 ]
