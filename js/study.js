@@ -286,6 +286,11 @@ const Study = (() => {
     $("btn-flip").hidden = true;
     $("grade-buttons").hidden = false;
     gradeLabels();
+    // Speak the German word as part of the Show-answer tap itself (a user
+    // gesture — keep this synchronous). Never the English. Settings can turn it off.
+    if (Store.getSettings().speakOnFlip !== false && current.de) {
+      TTS.speak(current.de, $("card-back").querySelector(".word-line .tts-btn"));
+    }
   }
 
   function gradeCurrent(g) {

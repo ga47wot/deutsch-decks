@@ -2,7 +2,7 @@
 "use strict";
 
 const App = (() => {
-  const VERSION = "1.6.2";
+  const VERSION = "1.6.3";
   const $ = (id) => document.getElementById(id);
 
   /* ================= modal ================= */
@@ -522,6 +522,7 @@ const App = (() => {
     $("rate-slider").value = s.rate;
     $("rate-value").textContent = s.rate.toFixed(2).replace(/0$/, "");
     renderNewPerDay();
+    $("speak-on-flip").checked = s.speakOnFlip !== false;
     const rs = $("reset-deck-select");
     rs.innerHTML = "";
     for (const d of Decks.all()) rs.add(new Option(d.title, d.id));
@@ -722,6 +723,9 @@ const App = (() => {
       const rate = Number(e.target.value);
       Store.saveSettings({ rate });
       $("rate-value").textContent = rate.toFixed(2).replace(/0$/, "");
+    });
+    $("speak-on-flip").addEventListener("change", (e) => {
+      Store.saveSettings({ speakOnFlip: e.target.checked });
     });
     $("btn-test-voice").addEventListener("click", () => {
       TTS.speak("Guten Tag! Ich bin deine deutsche Stimme.", $("btn-test-voice"));

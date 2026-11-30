@@ -87,9 +87,11 @@ everything else is optional and displayed when present.
   (privacy rule). The "My answer was also correct" override covers valid
   phrasings missing from `alt`; prefer adding common variants to `alt`.
 - Speech: the correct German answer is spoken by the Check tap/Enter itself
-  (a user gesture; `settings.speakAnswer`, default on). This is the only place
-  speech starts without tapping a 🔊 button — keep it synchronous in that
-  handler and never speak the English.
+  (a user gesture; `settings.speakAnswer`, default on). Together with the
+  flashcard Show-answer tap (`settings.speakOnFlip`, default on, speaks
+  `card.de` in `Study.flip()`), these are the only places speech starts
+  without tapping a 🔊 button — keep both synchronous in their tap handlers
+  and never speak the English.
 - Grading (in `commit()`): correct at the first go without a hint = Easy
   (stays away for days — do NOT send it through the 1 min/10 min flashcard
   learning steps, the user found the resulting repeats annoying); correct with
@@ -122,7 +124,8 @@ everything else is optional and displayed when present.
   hides downloaded Enhanced/Premium voices from `getVoices()`), selectedDecks, newPerDay
   (number; Settings → Study offers 10/20/30/50/100, `9999` = "No limit"; read it
   only via `Store.newPerDay()` / `Store.newAllowance()`), theme,
-  practiceLevel (1–6), practiceThemes (ids; empty = all), speakAnswer
+  practiceLevel (1–6), practiceThemes (ids; empty = all), speakAnswer,
+  speakOnFlip
 - `dd.customDecks.v1` — manually imported decks
 - `dd.newCount.v1` — per-day new-card counter
 - `dd.bookmarks.v1` — array of bookmarked card ids (included in export/import)
@@ -163,7 +166,10 @@ and the site URL is unchanged.
 6. Direction switch: EN→DE shows English front, German back.
 7. TTS: speaker buttons on `de`, `s1_de`, `s2_de`; German voices only in the
    picker; rate slider 0.7–1.1; no autoplay of anything (only documented
-   exception: the Check tap in sentence practice speaks the correct German).
+   exceptions, both user taps: the Check tap in sentence practice speaks the
+   correct German, and Show answer on a flashcard speaks the German word —
+   in both directions, in Review and Cram, and not when "Speak the German
+   word when I tap Show answer" is unticked; a new card appearing stays silent).
 8. Export progress downloads JSON; re-import shows preview and asks before
    overwriting.
 9. Offline: load once, DevTools → Network → Offline, reload — app and decks

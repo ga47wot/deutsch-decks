@@ -22,6 +22,7 @@ const Store = (() => {
     practiceLevel: 1,        // sentence practice: stage 1–6
     practiceThemes: [],      // sentence practice: selected theme ids
     speakAnswer: true,       // sentence practice: speak correct German on Check tap
+    speakOnFlip: true,       // flashcards: speak the German word on the Show-answer tap
   };
 
   function readJSON(key, fallback) {
