@@ -2,7 +2,7 @@
 "use strict";
 
 const App = (() => {
-  const VERSION = "1.6.1";
+  const VERSION = "1.6.2";
   const $ = (id) => document.getElementById(id);
 
   /* ================= modal ================= */
@@ -487,13 +487,18 @@ const App = (() => {
         ? " Last test: speech started. If you heard nothing, check the ring/silent switch and media volume."
         : " Last test: speech did NOT start" + (st.error ? " (error: " + st.error + ")" : "") + ".";
     }
-    note.textContent = voices.length + " German voice(s) available." + diag;
+    note.textContent = voices.length + " German voice(s) listed." + diag +
+      " Downloaded a better voice that is not in the list? Choose \"Phone's own German voice\"" +
+      " and tick that voice in the phone's settings (iPhone: Accessibility → Spoken Content → Voices → Deutsch).";
     const current = Store.getSettings().voiceURI;
+    sel.add(new Option("Automatic", ""));
+    sel.add(new Option("Phone's own German voice (for downloaded voices)", TTS.SYSTEM_VOICE));
     for (const v of voices) {
       const opt = new Option(v.name + " (" + v.lang + ")", v.voiceURI);
       sel.add(opt);
     }
-    if (current && voices.some(v => v.voiceURI === current)) sel.value = current;
+    sel.value = current === TTS.SYSTEM_VOICE ? TTS.SYSTEM_VOICE
+      : current && voices.some(v => v.voiceURI === current) ? current : "";
   }
 
   function renderNewPerDay() {

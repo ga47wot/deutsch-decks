@@ -45,6 +45,13 @@ const TTS = (() => {
     };
   }
 
+  /* settings.voiceURI === SYSTEM_VOICE: set no voice at all, only lang="de-DE",
+   * so the OS speaks with its own default German voice. On iOS that is the
+   * voice ticked under Spoken Content → Voices → Deutsch, which can be an
+   * Enhanced/Premium download that Safari does not list in getVoices(). */
+  const SYSTEM_VOICE = "system";
+  function useSystemVoice() { return Store.getSettings().voiceURI === SYSTEM_VOICE; }
+
   /* Always choose from a fresh voice list: iOS invalidates old voice objects. */
   function pickVoice() {
     const fresh = filterGerman(synth.getVoices());
@@ -83,7 +90,7 @@ const TTS = (() => {
   function makeUtterance(text, btn, withVoice) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "de-DE";
-    if (withVoice) {
+    if (withVoice && !useSystemVoice()) {
       const voice = pickVoice();
       if (voice) u.voice = voice;
     }
@@ -171,5 +178,5 @@ const TTS = (() => {
     });
   }
 
-  return { supported, refreshVoices, getGermanVoices, getLastError, getStatus, speak, stop, button };
+  return { supported, refreshVoices, getGermanVoices, getLastError, getStatus, speak, stop, button, SYSTEM_VOICE };
 })();

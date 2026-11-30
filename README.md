@@ -149,6 +149,10 @@ Troubleshooting:
   starts from a tap, which iOS requires.
 - *Wrong language or robotic voice:* pick a different `de-*` voice in Settings;
   install a higher-quality voice in the OS settings.
+- *Downloaded Enhanced/Premium voice is not in the app's list (iPhone):* iOS
+  often hides downloaded voices from web apps. Tick the voice under Spoken
+  Content → Voices → Deutsch, then choose **Phone's own German voice** in the
+  app — the app then names no voice and lets the phone use its own choice.
 
 ## Backing up / restoring progress
 

@@ -117,7 +117,9 @@ everything else is optional and displayed when present.
 
 - `dd.progress.v1` — `{ [cardId]: {st, step, ef, ivl, due, reps, lapses, last} }`
   (also holds sentence-practice records under `SP-…` ids)
-- `dd.settings.v1` — direction, rate, voiceURI, selectedDecks, newPerDay
+- `dd.settings.v1` — direction, rate, voiceURI (null = automatic, `"system"` =
+  set no voice, only `lang="de-DE"`, so the OS uses its own German voice — iOS
+  hides downloaded Enhanced/Premium voices from `getVoices()`), selectedDecks, newPerDay
   (number; Settings → Study offers 10/20/30/50/100, `9999` = "No limit"; read it
   only via `Store.newPerDay()` / `Store.newAllowance()`), theme,
   practiceLevel (1–6), practiceThemes (ids; empty = all), speakAnswer
