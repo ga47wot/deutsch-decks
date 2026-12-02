@@ -3,7 +3,7 @@
  */
 "use strict";
 
-const CACHE_VERSION = "dd-v1.6.3";
+const CACHE_VERSION = "dd-v1.6.4";
 const PRACTICE_DIR = "data/practice/";
 const PRACTICE_INDEX = PRACTICE_DIR + "index.json";
 const CATALOGUE = "data/YGT_deck-index.json";
@@ -26,6 +26,7 @@ const SHELL = [
   "js/browse.js",
   "js/sentcheck.js",
   "js/sentences.js",
+  "js/chat.js",
   "js/app.js",
   "manifest.webmanifest",
   "icons/icon-192.png",

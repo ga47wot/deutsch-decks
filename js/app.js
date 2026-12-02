@@ -2,7 +2,7 @@
 "use strict";
 
 const App = (() => {
-  const VERSION = "1.6.3";
+  const VERSION = "1.6.4";
   const $ = (id) => document.getElementById(id);
 
   /* ================= modal ================= */
@@ -523,6 +523,7 @@ const App = (() => {
     $("rate-value").textContent = s.rate.toFixed(2).replace(/0$/, "");
     renderNewPerDay();
     $("speak-on-flip").checked = s.speakOnFlip !== false;
+    Chat.renderSettings();
     const rs = $("reset-deck-select");
     rs.innerHTML = "";
     for (const d of Decks.all()) rs.add(new Option(d.title, d.id));
@@ -686,6 +687,8 @@ const App = (() => {
     $("btn-practice").addEventListener("click", () => switchScreen("practice"));
     $("btn-practice-back").addEventListener("click", () => switchScreen("home"));
     $("btn-bookmark").addEventListener("click", toggleCurrentBookmark);
+    $("btn-ask").addEventListener("click", () => Chat.open(Study.currentCard()));
+    Chat.init();
 
     $("btn-flip").addEventListener("click", () => Study.flip());
     $("study-card").addEventListener("click", () => { if (!Study.isFlipped()) Study.flip(); });
@@ -751,7 +754,7 @@ const App = (() => {
 
     // keyboard support on desktop: space = flip, 1-4 = grade
     document.addEventListener("keydown", (e) => {
-      if (currentScreen !== "study" || e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+      if (currentScreen !== "study" || Chat.isOpen() || ["INPUT", "SELECT", "TEXTAREA"].includes(e.target.tagName)) return;
       if (e.code === "Space") { e.preventDefault(); Study.flip(); }
       if (["1", "2", "3", "4"].includes(e.key)) Study.gradeCurrent(Number(e.key) - 1);
       if (e.key === "b") toggleCurrentBookmark();

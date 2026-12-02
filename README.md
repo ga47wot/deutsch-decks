@@ -3,7 +3,9 @@
 A mobile-first, fully offline PWA for studying German A2.2 vocabulary flashcards
 with an SM-2-style spaced-repetition schedule. Plain HTML/CSS/JS — no framework,
 no build step, no backend, no accounts, no analytics. All learning data lives in
-your browser's `localStorage`, on your device only.
+your browser's `localStorage`, on your device only. The one optional online
+feature is **Ask Claude** (see below), which is off until you add your own
+Anthropic API key.
 
 ## Local development
 
@@ -29,7 +31,7 @@ Flashcards/
 ├── index.html            app shell (single page)
 ├── css/app.css
 ├── js/                   store, srs, tts, decks, study, grammar, browse,
-│                         sentcheck, sentences, app
+│                         sentcheck, sentences, chat, app
 ├── sw.js                 service worker (offline cache)
 ├── manifest.webmanifest  PWA manifest
 ├── icons/
@@ -64,6 +66,27 @@ offers **Resume session** at the sentence where you stopped.
 To add a theme: create `data/practice/<theme>.json` (item schema in
 [CLAUDE.md](CLAUDE.md), ids unique across the whole app), list it in
 `data/practice/index.json`, and bump `CACHE_VERSION`.
+
+## Ask Claude (optional AI chat about a flashcard)
+
+Tap **💬 Ask Claude about this card** after Show answer (or **💬 Ask Claude**
+on a card in Browse) to ask questions about that word and get the answer in
+the app.
+
+- It needs internet and **your own Anthropic API key**. The API is
+  pay-per-use and separate from a Claude app subscription. Create a key in the
+  Claude Console (platform.claude.com → API keys), add credit under Billing
+  and set a monthly spend limit there.
+- Paste the key once, in the chat itself or under **Settings → Ask Claude**.
+  It is stored only in this browser (`dd.apiKey.v1`), is sent only to
+  `api.anthropic.com`, and is not part of the progress backup. "Remove key
+  from this device" deletes it.
+- Only the card (word, plural, example sentences, lesson) and the messages you
+  type are sent, and only when you tap Send or a suggested question. Chats are
+  kept in memory and disappear when the app is closed.
+- Settings → Ask Claude → Model picks the model; the costs shown are rough
+  estimates.
+- Without a key, and offline, everything else in the app works as before.
 
 ## Adding a new chapter deck
 

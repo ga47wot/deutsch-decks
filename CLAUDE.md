@@ -11,6 +11,20 @@ stays in `localStorage` on the device. German audio uses only the on-device Web
 Speech API (`lang="de-DE"`), started only by a user tap; English is never
 spoken automatically. Do not add any dependency or feature that violates this.
 
+**One exception, decided by the user on 2026-12-02: "Ask Claude" (`js/chat.js`).**
+The in-app chat about a flashcard POSTs to `https://api.anthropic.com/v1/messages`
+with the user's own API key. Its limits are part of the rule:
+
+- A request is made only by the user's Send tap (or a suggested-question tap)
+  in the chat. Nothing on load, on opening the chat, or in the background.
+- Only the card text and the typed messages are sent. Never progress, settings,
+  bookmarks or anything else from `localStorage`.
+- The key is typed in by the user, stored only in `dd.apiKey.v1`, sent only to
+  `api.anthropic.com`, never exported, logged or put in a URL. Never ship a key
+  in the repo.
+- No other host, no SDK or CDN script (raw `fetch`; there is no build step).
+  Everything else in the app stays offline and must work without a key.
+
 ## Data files
 
 - Catalogue: `data/YGT_deck-index.json` — master index across all YGT books.
@@ -115,6 +129,31 @@ everything else is optional and displayed when present.
 - New themes are picked up from the index by both `js/sentences.js` and the
   service worker's install step; bump `CACHE_VERSION`.
 
+## Ask Claude (in-app chat about one flashcard)
+
+- Entry points: `#btn-ask` on the study screen (shown after the flip) and
+  "💬 Ask Claude" in a Browse card; both call `Chat.open(card)`.
+- Request (`streamReply` in `js/chat.js`): headers `x-api-key`,
+  `anthropic-version: 2026-10-21`, and
+  `anthropic-dangerous-direct-browser-access: true` (required for CORS from a
+  browser); body `model` (`settings.chatModel`, default `claude-opus-5-5`),
+  `max_tokens`, `stream: true`, `system`, `output_config.effort`, `messages`.
+  No sampling parameters, no `thinking` field, no prefill (the current models
+  reject them).
+- History is text only and append-only: the card goes into the first user
+  message, `system` is a constant, and thinking blocks are never replayed
+  (dropping all of them is allowed; editing earlier turns is not). No
+  `fallbacks` parameter: a `refusal` stop reason just shows a message.
+- A question that gets no answer (error, refusal, stop before any text) is
+  removed from the history and put back in the input box, so roles keep
+  alternating.
+- Chats live in memory per card id (`convos`), not in `localStorage`.
+- Answers are rendered by `renderMarkdown` with text nodes only — never
+  `innerHTML` with model output.
+- It could only be tested here against a simulated reply (no API key on the
+  development PC). After changing the request, ask the user to try one
+  question on the phone before calling it done.
+
 ## Storage keys (localStorage)
 
 - `dd.progress.v1` — `{ [cardId]: {st, step, ef, ivl, due, reps, lapses, last} }`
@@ -125,7 +164,9 @@ everything else is optional and displayed when present.
   (number; Settings → Study offers 10/20/30/50/100, `9999` = "No limit"; read it
   only via `Store.newPerDay()` / `Store.newAllowance()`), theme,
   practiceLevel (1–6), practiceThemes (ids; empty = all), speakAnswer,
-  speakOnFlip
+  speakOnFlip, chatModel (Ask Claude model id)
+- `dd.apiKey.v1` — the user's Anthropic API key as a JSON string (Ask Claude).
+  NOT in export/import; removed by "Remove key" and by Reset ALL
 - `dd.customDecks.v1` — manually imported decks
 - `dd.newCount.v1` — per-day new-card counter
 - `dd.bookmarks.v1` — array of bookmarked card ids (included in export/import)
@@ -207,3 +248,11 @@ and the site URL is unchanged.
     Review asks "Learn 20 more?" instead of "Nothing due", and the finished
     screen shows "+ Learn N more new cards" while unseen cards remain. The
     extra cards are a one-off; they don't change the setting.
+18. Ask Claude: the 💬 button appears only after Show answer and in Browse.
+    Without a key the chat asks for one and sends nothing; a wrong-looking key
+    is refused. With a key, a suggested question and a typed follow-up both
+    stream an answer (bold, lists render), Stop keeps the partial answer, a
+    failed request shows a plain message and puts the question back, New chat
+    clears it, ✕ Close returns to the same card and grading still works. The
+    exported backup contains no key. Opening the app and the chat makes no
+    request to any other host; without a key and offline, everything else works.

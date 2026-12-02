@@ -10,6 +10,7 @@ const Store = (() => {
     bookmarks: "dd.bookmarks.v1",
     practiceDone: "dd.practiceDone.v1",
     practiceSession: "dd.practiceSession.v1",
+    apiKey: "dd.apiKey.v1",            // Ask Claude: the user's own Anthropic key (never exported)
   };
 
   const DEFAULT_SETTINGS = {
@@ -23,6 +24,7 @@ const Store = (() => {
     practiceThemes: [],      // sentence practice: selected theme ids
     speakAnswer: true,       // sentence practice: speak correct German on Check tap
     speakOnFlip: true,       // flashcards: speak the German word on the Show-answer tap
+    chatModel: "claude-opus-5-5", // Ask Claude: model used by the in-app chat
   };
 
   function readJSON(key, fallback) {
@@ -110,6 +112,14 @@ const Store = (() => {
   function savePracticeSession(s) { writeJSON(KEYS.practiceSession, s); }
   function clearPracticeSession() { localStorage.removeItem(KEYS.practiceSession); }
 
+  // ---- Ask Claude: API key. Stays on this device; NOT part of exportAll(). ----
+  function getApiKey() {
+    const k = readJSON(KEYS.apiKey, "");
+    return typeof k === "string" ? k : "";
+  }
+  function setApiKey(key) { return writeJSON(KEYS.apiKey, String(key)); }
+  function clearApiKey() { localStorage.removeItem(KEYS.apiKey); }
+
   // ---- daily new-card counter ----
   function todayStr() {
     const d = new Date();
@@ -165,6 +175,7 @@ const Store = (() => {
     getBookmarks, isBookmarked, toggleBookmark, setBookmarks,
     getPracticeDone, isPracticeDone, setPracticeDone, addPracticeDone, removePracticeDone,
     getPracticeSession, savePracticeSession, clearPracticeSession,
+    getApiKey, setApiKey, clearApiKey,
     newIntroducedToday, bumpNewIntroduced, newPerDay, newAllowance, NO_LIMIT,
     exportAll, resetAll,
   };

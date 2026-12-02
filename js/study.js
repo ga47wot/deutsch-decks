@@ -275,6 +275,7 @@ const Study = (() => {
     $("card-back").hidden = true;
     $("btn-flip").hidden = false;
     $("grade-buttons").hidden = true;
+    $("btn-ask").hidden = true;
   }
 
   function flip() {
@@ -285,6 +286,7 @@ const Study = (() => {
     $("card-back").hidden = false;
     $("btn-flip").hidden = true;
     $("grade-buttons").hidden = false;
+    $("btn-ask").hidden = false;
     gradeLabels();
     // Speak the German word as part of the Show-answer tap itself (a user
     // gesture — keep this synchronous). Never the English. Settings can turn it off.

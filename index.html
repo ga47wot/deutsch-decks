@@ -116,6 +116,7 @@
         <button class="btn grade grade-good" data-grade="2">Good</button>
         <button class="btn grade grade-easy" data-grade="3">Easy</button>
       </div>
+      <button id="btn-ask" class="btn" hidden>💬 Ask Claude about this card</button>
     </div>
 
     <div id="study-done" class="card-panel center" hidden>
@@ -209,6 +210,23 @@
     </div>
 
     <div class="card-panel">
+      <h2>Ask Claude (AI chat)</h2>
+      <p class="muted">Chat with Claude about a flashcard: tap 💬 on a card after Show answer, or in Browse. It needs internet and your own Anthropic API key, which is pay-per-use and separate from a Claude app subscription. The card and your messages go straight from this phone to Anthropic, and only when you tap Send. The key is stored only on this device and is not part of the progress backup.</p>
+      <div class="field-row">
+        <label for="chat-key-input">Anthropic API key</label>
+        <input type="password" id="chat-key-input" class="input" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="sk-ant-…">
+      </div>
+      <button id="btn-chat-key-save" class="btn">Save key</button>
+      <button id="btn-chat-key-remove" class="btn btn-danger" hidden>Remove key from this device</button>
+      <p id="chat-key-note" class="muted"></p>
+      <div class="field-row">
+        <label for="chat-model-select">Model</label>
+        <select id="chat-model-select" class="input"></select>
+      </div>
+      <p class="muted">Create a key in the Claude Console (<a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener noreferrer">platform.claude.com</a> → API keys), add credit under Billing, and set a monthly spend limit there. The costs shown are rough estimates per question.</p>
+    </div>
+
+    <div class="card-panel">
       <h2>Progress backup</h2>
       <button id="btn-export" class="btn">Export progress (JSON)</button>
       <button id="btn-import-progress" class="btn">Import progress…</button>
@@ -226,7 +244,7 @@
 
     <div class="card-panel">
       <h2>About</h2>
-      <p class="muted">Deutsch Decks stores everything on this device. No accounts, no cloud, no tracking.</p>
+      <p class="muted">Deutsch Decks stores everything on this device. No accounts, no tracking. Nothing leaves this device except the card and messages you send in Ask Claude.</p>
       <p class="muted" id="about-version"></p>
     </div>
   </section>
@@ -242,6 +260,31 @@
       <button id="modal-ok" class="btn btn-primary">OK</button>
     </div>
   </div>
+</div>
+
+<!-- ============ ASK CLAUDE (chat about one flashcard) ============ -->
+<div id="chat" class="chat-overlay" role="dialog" aria-modal="true" aria-labelledby="chat-title" hidden>
+  <div class="chat-head">
+    <div class="chat-head-text">
+      <div id="chat-title" class="chat-title">💬 Ask Claude</div>
+      <div id="chat-card" class="chat-card muted"></div>
+    </div>
+    <button id="chat-new" class="btn btn-small" hidden>New chat</button>
+    <button id="chat-close" class="btn btn-small" aria-label="Close chat">✕ Close</button>
+  </div>
+  <div id="chat-log" class="chat-log" aria-live="polite"></div>
+  <div id="chat-setup" class="chat-setup" hidden>
+    <p>To chat here you need your own Anthropic API key (pay-per-use, separate from a Claude app subscription). It is stored only on this device. The card and your messages are sent to Anthropic only when you tap Send.</p>
+    <input type="password" id="chat-setup-key" class="input" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="sk-ant-…" aria-label="Anthropic API key">
+    <p id="chat-setup-error" class="chat-info error" hidden></p>
+    <button id="chat-setup-save" class="btn btn-primary">Save key</button>
+    <p class="muted">Where to get one, and the model choice: Settings → Ask Claude.</p>
+  </div>
+  <div id="chat-compose" class="chat-compose">
+    <textarea id="chat-input" class="input" rows="1" maxlength="2000" placeholder="Ask about this card…" aria-label="Your question"></textarea>
+    <button id="chat-send" class="btn btn-primary">Send</button>
+  </div>
+  <p id="chat-note" class="chat-note muted">Sent to Anthropic with your key: this card and your messages. Chats are not saved.</p>
 </div>
 
 <nav class="tab-bar">
@@ -262,6 +305,7 @@
 <script src="js/browse.js"></script>
 <script src="js/sentcheck.js"></script>
 <script src="js/sentences.js"></script>
+<script src="js/chat.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

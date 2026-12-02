@@ -66,6 +66,11 @@ const Browse = (() => {
       const star = d.parentElement && d.parentElement.querySelector(".browse-bm");
       if (star) star.hidden = !Store.isBookmarked(card.id);
     }));
+    const ask = document.createElement("button");
+    ask.className = "btn btn-small b-ask";
+    ask.textContent = "💬 Ask Claude";
+    ask.addEventListener("click", () => Chat.open(card));
+    d.appendChild(ask);
     const pl = Study.pluralLine(card);
     if (pl) d.appendChild(pl);
     for (const [de, en, hint] of [[card.s1_de, card.s1_en, card.s1_hint], [card.s2_de, card.s2_en, card.s2_hint]]) {
