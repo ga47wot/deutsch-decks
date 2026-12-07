@@ -28,20 +28,19 @@ with the user's own API key. Its limits are part of the rule:
 ## Data files
 
 - Catalogue: `data/YGT_deck-index.json` — master index across all YGT books.
-  Object with a `books` array (A2.1/A2.2/B1.1 complete, B1.2 pending) and a
+  Object with a `books` array (A2.1/A2.2/B1.1/B1.2 all complete) and a
   `decks` array. Load only deck entries with `status === "created"`, non-null
   `file`, and a `book_id` with a known directory. Resolve `file` relative to
   the per-book directory:
-  - `A2_1` → `data/A2.1_flaschcards/` (folder name spelling is intentional —
-    keep the typo, it's referenced everywhere)
+  - `A2_1` → `data/A2.1_flashcards/`
   - `A2_2` → `data/A2.2_flashcards/`
   - `B1_1` → `data/B1.1_flashcards/`
+  - `B1_2` → `data/B1.2_flashcards/`
   New books need a new entry in `BOOK_DIRS` in BOTH `js/decks.js` and `sw.js`.
-  Do not display `warnings` by default. (`data/A2.2_deck.json` is the old
-  A2.2-only catalogue, kept for reference; the app no longer reads it.)
+  Do not display `warnings` by default.
 - Decks: `*_deck.json` in the per-book folders, each a JSON **array** of cards.
 
-### Card schema (actual, verified against all 1,343 cards: 399 A2.1 + 425 A2.2 + 519 B1.1)
+### Card schema (actual, verified against all 1,883 cards: 399 A2.1 + 425 A2.2 + 519 B1.1 + 540 B1.2)
 
 ```json
 {
@@ -84,7 +83,7 @@ everything else is optional and displayed when present.
 - Bank: `data/practice/index.json` — `{ version, stages: [{n, label, grammar}],
   themes: [{id, title, title_de, icon, file}] }` — plus one JSON **array** per
   theme in the same folder. Stages are the coarse, cumulative grammar
-  progression 1–6 (A2.1 L1–5 … B1.1 L6–10); an item is offered when
+  progression 1–8 (A2.1 L1–5 … B1.2 L6–10); an item is offered when
   `item.stage <= settings.practiceLevel`.
 - Item: `{ id, stage, en, cue?, de, alt?: [..], pattern, why, vocab?: [[de, en]] }`.
   `id` (`SP-<THEME>-###`) must be unique across the whole app — it is the
@@ -163,7 +162,7 @@ everything else is optional and displayed when present.
   hides downloaded Enhanced/Premium voices from `getVoices()`), selectedDecks, newPerDay
   (number; Settings → Study offers 10/20/30/50/100, `9999` = "No limit"; read it
   only via `Store.newPerDay()` / `Store.newAllowance()`), theme,
-  practiceLevel (1–6), practiceThemes (ids; empty = all), speakAnswer,
+  practiceLevel (1–8), practiceThemes (ids; empty = all), speakAnswer,
   speakOnFlip, chatModel (Ask Claude model id)
 - `dd.apiKey.v1` — the user's Anthropic API key as a JSON string (Ask Claude).
   NOT in export/import; removed by "Remove key" and by Reset ALL
@@ -196,8 +195,8 @@ and the site URL is unchanged.
 ## Mandatory test checklist (run before calling any change done)
 
 1. `python -m http.server 8080` in this folder; open http://localhost:8080.
-2. All 30 decks appear in Decks tab with correct card counts; the
-   A2.1/A2.2/B1.1 level tabs filter the list and Select all only affects the
+2. All 40 decks appear in Decks tab with correct card counts; the
+   A2.1/A2.2/B1.1/B1.2 level tabs filter the list and Select all only affects the
    visible level.
 3. Review session: flip, all four grades work, due preview labels shown,
    progress persists across a reload.

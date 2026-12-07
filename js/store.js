@@ -20,7 +20,7 @@ const Store = (() => {
     selectedDecks: [],
     newPerDay: 20,
     theme: "system",
-    practiceLevel: 1,        // sentence practice: stage 1–6
+    practiceLevel: 1,        // sentence practice: stage 1–8
     practiceThemes: [],      // sentence practice: selected theme ids
     speakAnswer: true,       // sentence practice: speak correct German on Check tap
     speakOnFlip: true,       // flashcards: speak the German word on the Show-answer tap

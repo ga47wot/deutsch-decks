@@ -1,18 +1,26 @@
 {
-  "version": 1,
+  "version": 2,
   "stages": [
     { "n": 1, "label": "A2.1 · Lektion 1–5", "grammar": "Präsens, modal verbs, Akkusativ & Dativ basics, Perfekt, separable verbs, imperative, possessives" },
     { "n": 2, "label": "A2.1 · Lektion 6–10", "grammar": "Wechselpräpositionen, weil / dass clauses, comparative, reflexive verbs, verbs with Dativ" },
     { "n": 3, "label": "A2.2 · Lektion 1–5", "grammar": "wenn clauses, adjective endings, Präteritum of sein / haben / modals, indirect questions, polite Konjunktiv II" },
     { "n": 4, "label": "A2.2 · Lektion 6–10", "grammar": "relative clauses (Nom./Akk.), als vs. wenn, deshalb / trotzdem, verbs with prepositions" },
     { "n": 5, "label": "B1.1 · Lektion 1–5", "grammar": "obwohl, Konjunktiv II (unreal), Infinitiv mit zu / um … zu, relative clauses with prepositions" },
-    { "n": 6, "label": "B1.1 · Lektion 6–10", "grammar": "Passiv, Plusquamperfekt + nachdem, seitdem / während, je … desto" }
+    { "n": 6, "label": "B1.1 · Lektion 6–10", "grammar": "Passiv, Plusquamperfekt + nachdem, seitdem / während, je … desto" },
+    { "n": 7, "label": "B1.2 · Lektion 1–5", "grammar": "zwar … aber, da (= weil), damit, trotz / wegen + Genitiv, Passiv with modal verbs and in the past, Partizip as adjective, Futur I" },
+    { "n": 8, "label": "B1.2 · Lektion 6–10", "grammar": "ob, falls, bei + Dativ, als ob + Konjunktiv II, indem, Konjunktiv II in the past, ohne … zu / (an)statt … zu" }
   ],
   "themes": [
     { "id": "supermarket", "title": "Supermarket", "title_de": "Im Supermarkt", "icon": "🛒", "file": "supermarket.json" },
     { "id": "doctor", "title": "At the doctor", "title_de": "Beim Arzt", "icon": "🩺", "file": "doctor.json" },
     { "id": "directions", "title": "Asking for directions", "title_de": "Nach dem Weg fragen", "icon": "🧭", "file": "directions.json" },
     { "id": "engineering", "title": "At work: electronics & photonics", "title_de": "In der Firma (Elektronik / Photonik)", "icon": "🔬", "file": "engineering.json" },
-    { "id": "networking", "title": "Start-up networking event", "title_de": "Networking für Gründer", "icon": "🤝", "file": "networking.json" }
+    { "id": "networking", "title": "Start-up networking event", "title_de": "Networking für Gründer", "icon": "🤝", "file": "networking.json" },
+    { "id": "planning", "title": "Planning something together (telc B1 Sprechen 3)", "title_de": "Gemeinsam etwas planen", "icon": "🗓️", "file": "planning.json" },
+    { "id": "opinion", "title": "Giving your opinion on a topic (telc B1 Sprechen 2)", "title_de": "Über ein Thema sprechen", "icon": "🗣️", "file": "opinion.json" },
+    { "id": "introduction", "title": "Getting to know each other (telc B1 Sprechen 1)", "title_de": "Einander kennenlernen", "icon": "👋", "file": "introduction.json" },
+    { "id": "email", "title": "Writing an email (telc B1 Schreiben)", "title_de": "Eine E-Mail schreiben", "icon": "✉️", "file": "email.json" },
+    { "id": "jobinterview", "title": "Job interview", "title_de": "Das Vorstellungsgespräch", "icon": "💼", "file": "jobinterview.json" },
+    { "id": "bank", "title": "At the bank", "title_de": "Auf der Bank", "icon": "🏦", "file": "bank.json" }
   ]
 }

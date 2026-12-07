@@ -3,14 +3,15 @@
  */
 "use strict";
 
-const CACHE_VERSION = "dd-v1.6.4";
+const CACHE_VERSION = "dd-v1.6.5";
 const PRACTICE_DIR = "data/practice/";
 const PRACTICE_INDEX = PRACTICE_DIR + "index.json";
 const CATALOGUE = "data/YGT_deck-index.json";
 const BOOK_DIRS = {
-  A2_1: "data/A2.1_flaschcards/",
+  A2_1: "data/A2.1_flashcards/",
   A2_2: "data/A2.2_flashcards/",
   B1_1: "data/B1.1_flashcards/",
+  B1_2: "data/B1.2_flashcards/",
 };
 
 const SHELL = [

@@ -37,16 +37,17 @@ Flashcards/
 ├── icons/
 └── data/
     ├── YGT_deck-index.json       master deck catalogue (see below)
-    ├── A2.1_flaschcards/         A2.1 decks, one JSON array of cards per lesson
+    ├── A2.1_flashcards/          A2.1 decks, one JSON array of cards per lesson
     ├── A2.2_flashcards/          A2.2 decks
     ├── B1.1_flashcards/          B1.1 decks
+    ├── B1.2_flashcards/          B1.2 decks
     └── practice/                 sentence-practice bank (index.json + one file per theme)
 ```
 
 ## Sentence practice (EN → DE)
 
 Home → **Sentence practice**: pick everyday themes, set the level you have
-reached (six stages from A2.1 Lektion 1–5 to B1.1 Lektion 6–10), and translate
+reached (eight stages from A2.1 Lektion 1–5 to B1.2 Lektion 6–10), and translate
 up to 12 English sentences per session by typing the German. The app compares
 your sentence with the accepted answers **on the device** and points out word
 order, article/case, ending and spelling differences, shows the grammar pattern

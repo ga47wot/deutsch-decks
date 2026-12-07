@@ -1,6 +1,6 @@
 /* sentences.js — sentence practice (English → German, typed answers).
  * Static sentence bank from data/practice/, filtered by theme and by the
- * level the learner has reached (cumulative stages 1–6). Answers are checked
+ * level the learner has reached (cumulative stages, 1–8 in the current bank). Answers are checked
  * on-device by SentCheck; the correct German is spoken via the Web Speech API
  * as a direct result of the Check tap (can be switched off). Progress uses
  * the normal SRS records under the items' unique "SP-…" ids.

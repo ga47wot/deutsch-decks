@@ -3,14 +3,15 @@
 
 const Decks = (() => {
   const CATALOGUE_URL = "data/YGT_deck-index.json";
-  // per-book deck directories (A2.1 folder name keeps its original spelling)
+  // per-book deck directories
   const BOOK_DIRS = {
-    A2_1: "data/A2.1_flaschcards/",
+    A2_1: "data/A2.1_flashcards/",
     A2_2: "data/A2.2_flashcards/",
     B1_1: "data/B1.1_flashcards/",
+    B1_2: "data/B1.2_flashcards/",
   };
 
-  let catalogueDecks = [];       // deck meta from data/A2.2_deck.json
+  let catalogueDecks = [];       // deck meta from data/YGT_deck-index.json
   let catalogueError = null;
   const cardCache = new Map();   // deckId -> cards array
 

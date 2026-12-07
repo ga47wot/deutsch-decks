@@ -2,7 +2,7 @@
 "use strict";
 
 const App = (() => {
-  const VERSION = "1.6.4";
+  const VERSION = "1.6.5";
   const $ = (id) => document.getElementById(id);
 
   /* ================= modal ================= */

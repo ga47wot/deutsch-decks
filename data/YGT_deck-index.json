@@ -1,7 +1,7 @@
 {
   "generated": "2026-08-23",
   "phase": 1,
-  "note": "Master index across all YGT books (option 2a). A2.1, A2.2 and B1.1 complete; B1.2 batch pending.",
+  "note": "Master index across all YGT books (option 2a). All four books complete: A2.1, A2.2, B1.1, B1.2.",
   "books": [
     {
       "book_id": "A2_1",
@@ -29,7 +29,7 @@
       "book": "B1.2 YGT Kurs- und Arbeitsbuch",
       "cefr": "B1",
       "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
-      "status": "pending"
+      "status": "complete (L1-L10 created; L7 topics inferred)"
     }
   ],
   "decks": [
@@ -898,6 +898,303 @@
         "column runs verified: 13/13, 13/13 (2 inline + 10/10), 6/6, 6/6, 8/8, 8/8"
       ],
       "book_id": "B1_1"
+    },
+    {
+      "deck_id": "B1_2_L1",
+      "file": "B1_2_Lektion_1_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 1",
+      "lesson_number": 1,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 56,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "die Arbeitsbedingung prints inline de+en at the head of the left noun column; the rest are separated runs (14/14, 15/15 verified)",
+        "umlaut plural markers normalised: der Arbeitsunfall (ze) -> ¨e; das Loch (=er) -> ¨er",
+        "empty '()' -> '-' (der Kassenzettel, das Waschmittel); zero-plural '(-)' kept (die Kleidung)",
+        "passen / stehen print '[special dative verb]' and keep it in de",
+        "'(sich / jmdn.) kleiden' bracket form kept as printed",
+        "'zwar..., aber...' kept whole as one card; gloss \"it'strue that..., but...\" separated to \"it's true that..., but...\"",
+        "gloss OCR repairs: '‚production / manufacture', 'to exchange/ retum' -> 'return', 'to throwaway' -> 'to throw away'",
+        "stray captions excluded (die Größe / der Fleck / bequem banner; 'die Farbe (-n)' repeat; 'das Waschmittel () weg|werfen / entsorgen' row)",
+        "column runs verified: 15/15, 15/15, 6/6, 6/6, 7/7, 7/7"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L2",
+      "file": "B1_2_Lektion_2_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 2",
+      "lesson_number": 2,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 54,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "MISSING GLOSS: the printed English for 'sparen' does not survive in the text layer (12 right-column verbs, 11 glosses; the run starts at registrieren). Carded with en_source='claude' as 'to save (money)'. All other cards en_source='book'.",
+        "page title OCR-split ('Important phrases' ... '& vocabulary'); heading complete on page",
+        "inline de+en rows inside the left noun column: die Auslandserfahrung, das Bewerbungsgespräch; rest separated runs",
+        "'sich verstehen mit + Dat' and 'zurecht|kommen mit + Dat' are BOTH glossed 'to get along with' in print and remain two cards",
+        "governed cases kept in de (sich bewerben um + Akk, etw. erfahren über + Akk, sich erholen von + Dat, sich erinnern an + Akk, sich verlieben in + Akk, sich verstehen mit + Dat, zurecht|kommen mit + Dat)",
+        "umlaut plural marker 'der Abschluss (=e)' -> ¨e; zero-plural '(-)' kept (das Abitur, das Ausland, die Schulzeit); empty '()' -> '-' (der Abteilungsleiter)",
+        "stray speech-bubble noise excluded ('tojmake anrelioft' banner, 'Nebenbei habe ich auch viel über das Leben in Italien gelernt' bubble, 'als ob du mit Land und Leuten gut klarkommst' bubble with stray 'scheinen', 'Ah, ich weiß! ... sich verlieben in' bubble, 'zurecht|kommen' repeat)",
+        "column runs verified: 12/12, 11/11, 11/11, 12 de / 11 en (sparen repaired), 4/4, 4/4"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L3",
+      "file": "B1_2_Lektion_3_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 3",
+      "lesson_number": 3,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 54,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "three inline de+en rows at the head of the right noun column kept as cards: die KI (-s) [AI], die künstliche Intelligenz, das Kfz (-s)",
+        "'das alltägliche Leben' kept whole as one noun-phrase card (article die..das? printed with das; plural none)",
+        "'ab|nehmen # zulnehmen' printed as an antonym pair row ('#'='≠'); kept as ONE card 'ab|nehmen ≠ zu|nehmen' per the one-row-one-card rule",
+        "umlaut plural markers normalised: die Angst (=e) -> ¨e; der Weltmarkt (=e) -> ¨e; 'die Werkstatt (zen)' -> ¨en (Werkstätten)",
+        "empty '()' -> '-' (der Handwerker); zero-plural '(-)' kept (der Frieden, die Gewalt, die Hitze)",
+        "governed cases kept in de (führen zu + Dat, gelten für + Akk, etw. unternehmen gegen + Akk, übernehmen von + Dat, Angst haben vor + Dat, Angst machen + Dat, schuld sein an + Dat, sich Sorgen machen um + Akk)",
+        "stray speech-bubble noise excluded ('Das ist aber absolut nicht so...', 'Da hast du leider recht...', 'Krieg sterben sehr Menschen...' fragments, 'der Krieg (-e)' banner repeat, 'sich Sorgen machen um sterben zerstören beenden' caption row)",
+        "column runs verified: 14/14, 14/14 (3 inline + 11/11), 7/7, 7/7, 6/6, 6/6"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L4",
+      "file": "B1_2_Lektion_4_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 4",
+      "lesson_number": 4,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 55,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "ORPHAN GLOSS, no card created: the Weitere right column's gloss run has three glosses (wet / by phone / to have to do with) for two surviving German rows (telefonisch, zu tun haben mit + Dat). The headword belonging to 'wet' did not survive in the text layer; the chapter's Abschlusstest ('Gegenteil von nass machen') strongly suggests it was 'nass', but per the no-invented-headwords rule no card was created. Confirm from a print copy to add it.",
+        "stray 'der Bär (-en)' repeat at the head of the right noun column excluded (already carded from the left column)",
+        "umlaut plural markers normalised: der Bauernhof (=e) -> ¨e; die Kuh (ze) -> ¨e; der Vogel (=) -> ¨",
+        "empty '()' -> '-' (das Futter, das Taschenmesser-class rows: hier das Futter); zero-plural kept where printed",
+        "'die [Stech]mücke (-n)' bracket form kept as printed; gloss OCR 'f1y' -> 'fly'",
+        "column runs verified: 13/13, 13/13 (+1 stray), 12/12, 12/12, 3/3, 2 de / 3 en (orphan logged)"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L5",
+      "file": "B1_2_Lektion_5_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 5",
+      "lesson_number": 5,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 54,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "GARBAGE GLOSS LINE excluded: the left Weitere gloss run contains the OCR fragment 'BON > RO' between 'to give a speech' and 'quite/pretty + adjective'; 7 German rows pair unambiguously with the 7 clean glosses, the fragment maps to nothing and was dropped",
+        "gloss 'general common/ universal' read as 'general / common / universal'; 'in fact / infact' read as 'in fact'",
+        "'[der] Quatsch (-)' and 'wohl = wahrscheinlich' kept as printed; 'Also, ...' comma and ellipsis kept",
+        "umlaut plural markers normalised: der Kampf (ze), der Wahlkampf (ze) -> ¨e",
+        "empty '()' -> '-' (der Bundeskanzler, der Politiker, der Wähler, das Versprechen); zero-plural '(-)' kept (der Bundestag, die Politik)",
+        "stray captions excluded (die Demokratie / die Wahl / wählen / das Ergebnis banner; 'bekannt geben das Recht (-e) die Pflicht (-en)' row)",
+        "column runs verified: 13/13, 13/13, 7/7, 7/7, 7 de / 7 en + 1 garbage, 7/7"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L6",
+      "file": "B1_2_Lektion_6_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 6",
+      "lesson_number": 6,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 51,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "umlaut plural markers normalised: der Eindruck (ze) -> ¨e; der Lebenslauf (=e) -> ¨e; der Rand (zer) -> ¨er",
+        "empty '()' -> '-' (der Bewerber); zero-plural '(-)' kept (das Personal)",
+        "'der Rand' appears in this job-themed list as printed (gloss 'edge'); carded as printed",
+        "'erfahren' appears twice on the page: once as a stray caption near the verbs (excluded) and once as the adjective in Weitere (carded, gloss 'experienced')",
+        "governed cases kept in de (antworten auf + Akk, geeignet für + Akk, zuständig für + Akk, beschäftigt mit + Dat, auf der Suche nach + Dat, vor|stellen + Akk, möglichst + Adjektiv)",
+        "stray speech-bubble noise excluded ('jerantwortung.', die Verantwortung / eine Entscheidung treffen banner, 'aber wie erkennt man denn' bubble, stray mit|teilen and erfahren rows, 'geeignet', 'Eventuell kann die Person einfach gut', 'zuverlässig eventuell')",
+        "column runs verified: 7/7, 7/7, 7/7, 7/7, 12/12, 11/11"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L7",
+      "file": "B1_2_Lektion_7_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 7",
+      "lesson_number": 7,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 53,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "TOPICS INFERRED, NOT PRINTED-READABLE: no section headings survive in the text layer for this chapter (the page runs from 'Important phrases & vocabulary' straight into der Antrag). The page content falls into three blocks - nouns, verbs, other words - exactly matching the Nomen / Verben / Weitere wichtige Wörter trio printed in all nine other chapters of this book, so those topic values were assigned by inference and are flagged here rather than read from the page. Confirm from a print copy to clear this warning.",
+        "the entire page prints inline de+en pairs in both columns; pair counts verified 16, 15, 7, 7, 4, 4",
+        "'der Betrag (-e)' as OCR'd; the word's plural is Beträge, so the printed marker was almost certainly (=e) with the umlaut mark lost - recorded as ¨e with this note (same treatment NOT applied anywhere else: all other plain '-e' markers belong to genuinely non-umlauting nouns)",
+        "'der Antrag (=e)' -> ¨e as printed",
+        "die Geschäftsbedingungen (Plural) and die Unterlagen (Plural) recorded with plural='Plural'",
+        "governed cases kept in de (ein|zahlen auf + Akk, überweisen auf + Akk)",
+        "'die Einrichtung' glossed 'here: setup (e.g. of a computer)' as printed",
+        "stray speech-bubble noise excluded ('Hast du für deinen...', 'mit Euro zahlen', die Währung / überweisen / ab|heben / verlieren / beantragen / erledigen / erhalten banner)"
+      ],
+      "book_id": "B1_2",
+      "topics_source": "inferred"
+    },
+    {
+      "deck_id": "B1_2_L8",
+      "file": "B1_2_Lektion_8_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 8",
+      "lesson_number": 8,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 58,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "right column prints inline de+en pairs throughout; left column prints separated runs; both verified (13/13, 13 inline, 10/10, 10 inline, 6/6, 6 inline)",
+        "'so ein/eine + Nomen' prints appended to the 'gesellschaftlich' gloss line with its gloss OCR'd as 'such afan ...' two lines later; headword and gloss reattached, gloss recorded as 'such a/an + noun' (the OCR fragment suggests the printed example 'such a fan'); the only reconstructed gloss on this page and flagged here - en_source kept 'book' since both tokens are printed, only their layout was damaged",
+        "'der Trainer () / -in (nen)' printed as one row covering both forms; carded as ONE card 'der Trainer / die Trainerin' per the one-row-one-card rule",
+        "der/die Erwachsene and der/die Jugendliche: adjectival nouns, plural left EMPTY (standing policy)",
+        "umlaut plural markers normalised: die Kraft (ze), der Platz (=e) -> ¨e",
+        "zero-plural '(-)' kept (die Bedeutung, die Schuld, das Training); das Stadion (Stadien) irregular plural kept",
+        "'beweisen' glossed 'to proof' in print; recorded as 'to prove' (spelling repair only, meaning unchanged)",
+        "stray captions excluded (der Spieler / schlagen / der Platz banner, sich aus|ruhen springen, fangen werfen treffen)"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L9",
+      "file": "B1_2_Lektion_9_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 9",
+      "lesson_number": 9,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 53,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "RUN-TOGETHER HEADWORDS split: the text layer prints 'solchtagelang' as one token where the gloss run carries two glosses (such; for days); split into the two cards solch and tagelang - both tokens are printed text, only the line break was lost",
+        "umlaut plural markers normalised: der Einfluss (ze) -> ¨e; das Hochhaus (zer) -> ¨er; der Zufall (=e) -> ¨e",
+        "empty '()' -> '-' (der Chemiker, das Gebäude, der Knochen, das Mittel, der Wissenschaftler)",
+        "zero-plural '(-)' kept (der Bau, die Elektrizität, die Nutzung, die Vorsorge)",
+        "gloss OCR repairs: 'mostiy' -> 'mostly', 'frequentiy' -> 'frequently'",
+        "stray speech-bubble noise excluded ('Wir bauen eine neue Maschine', 'Es ist ein sehr modernes medizinisches Gerät', entwickeln / das Gerät / sichtbar banner, 'Es wird unser Leben definitiv verändern', 'Wenn es fertig ist...' bubble, stray ein|setzen and beeinflussen and auf den Markt kommen repeats)",
+        "column runs verified: 13/13, 13/13, 7/7, 6/6, 7/7, 7/7"
+      ],
+      "book_id": "B1_2"
+    },
+    {
+      "deck_id": "B1_2_L10",
+      "file": "B1_2_Lektion_10_deck.json",
+      "book": "B1.2 YGT Kurs- und Arbeitsbuch",
+      "cefr": "B1",
+      "lesson": "Lektion 10",
+      "lesson_number": 10,
+      "source_file": "B1_2_YGT_Kurs-_und_Arbeitsbuch_-_Print.pdf",
+      "source_page": null,
+      "heading": "Important phrases & vocabulary",
+      "topics": [
+        "Nomen",
+        "Verben",
+        "Weitere wichtige Wörter"
+      ],
+      "card_count": 52,
+      "status": "created",
+      "warnings": [
+        "source_page not printed on this page; text layer preserves no page number",
+        "the 'garbled heading region' flagged in the initial survey turned out to be a speech-bubble fragment ('sind nicht so wichtig./|') between sections; all three section headings are present and clean - nothing was skipped",
+        "'schwer|fallen + Da' OCR-truncated; completed to '+ Dat' (its printed pair leicht|fallen + Dat confirms the pattern)",
+        "'[sich etwas] überlegen' bracket form kept as printed",
+        "governed Dativ markers kept in de on six verbs (folgen, nach|sprechen, widersprechen, zu|stimmen, leicht|fallen, schwer|fallen, zu|hören)",
+        "empty '( )' -> '-' (das Hilfsmittel, das Level); zero-plural '(-)' kept (das Verständnis)",
+        "gloss OCR repairs: 'allat once' -> 'all at once', 'bynow' -> 'by now'",
+        "stray speech-bubble noise excluded (ein|fallen auf|fallen banner, 'viele Ausnahmen gibt', 'Aber in B1 muss man nicht auf jedes Detail achten' bubble, stray widersprechen and achten auf rows, 'Fürs Vokabeltraining gibt es z.B. Flashcard-Apps...' bubbles, 'das Hilfsmittel () eigen' row)",
+        "column runs verified: 5/5, 5/5, 12/12, 12/12, 9/9, 9/9"
+      ],
+      "book_id": "B1_2"
     }
   ]
 }
